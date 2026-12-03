@@ -1,0 +1,1649 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Compass: Market Breadth and Sector Rotation Report - December 3, 2026</title>
+  <meta name="description" content="Daily market breadth and sector rotation report for active investors: market regime, industry leadership, risk warnings, and technical screen matches.">
+  <style>
+    body {
+      color: #1f2933;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+      margin: 0 auto;
+      max-width: 1180px;
+      padding: 32px 20px;
+    }
+    :root { --sticky-title-height: 58px; }
+    h1, h2, h3 { color: #111827; line-height: 1.2; }
+    h2, h3 { scroll-margin-top: 150px; }
+    h1 {
+      background: #ffffff;
+      border-bottom: 1px solid #d9e2ec;
+      margin: 0;
+      padding: 12px 0;
+      position: sticky;
+      top: 0;
+      z-index: 11;
+    }
+    nav {
+      background: #f3f6f9;
+      border: 1px solid #d9e2ec;
+      border-radius: 6px;
+      font-size: 13px;
+      line-height: 2;
+      margin: 14px 0 28px;
+      padding: 10px 14px;
+      position: sticky;
+      top: var(--sticky-title-height);
+      z-index: 10;
+    }
+    nav strong { color: #111827; }
+    table {
+      border-collapse: collapse;
+      margin: 16px 0 28px;
+      table-layout: auto;
+      width: 100%;
+    }
+    th, td {
+      border: 1px solid #d9e2ec;
+      font-size: 13px;
+      padding: 6px 8px;
+      text-align: left;
+      overflow-wrap: anywhere;
+      vertical-align: top;
+      white-space: normal;
+    }
+    th:nth-child(n+4), td:nth-child(n+4) {
+      text-align: right;
+      white-space: nowrap;
+    }
+    th:first-child, td:first-child {
+      overflow-wrap: normal;
+      white-space: nowrap;
+      word-break: keep-all;
+    }
+    th { background: #f3f6f9; font-weight: 600; }
+    tr:nth-child(even) td { background: #fafbfc; }
+    .positive { color: #047857; font-weight: 600; }
+    .negative { color: #b91c1c; font-weight: 600; }
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .warning-callout {
+      background: #fff7ed;
+      border: 1px solid #fdba74;
+      border-left: 4px solid #ea580c;
+      border-radius: 6px;
+      margin: 14px 0 28px;
+      padding: 10px 16px;
+    }
+    .warning-callout ul { margin-bottom: 0; }
+    code {
+      background: #f3f6f9;
+      border-radius: 4px;
+      padding: 2px 4px;
+    }
+    a { color: #1d4ed8; }
+    @media print {
+      body {
+        max-width: none;
+        padding: 12px;
+      }
+      th, td {
+        font-size: 10px;
+        padding: 4px 5px;
+      }
+    }
+    @media (max-width: 760px) {
+      h1, nav {
+        position: static;
+      }
+      h2, h3 {
+        scroll-margin-top: 24px;
+      }
+    }
+    .leading-keywords {
+      background: #f8fafc;
+      border-left: 3px solid #3b82f6;
+      border-radius: 4px;
+      font-size: 0.85em;
+      line-height: 1.9;
+      margin: -8px 0 16px;
+      padding: 8px 12px;
+    }
+    .open-panel-btn {
+      background: #1d4ed8;
+      border: none;
+      border-radius: 6px;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.85em;
+      font-weight: 600;
+      margin: 6px 0 12px;
+      padding: 6px 14px;
+    }
+    .open-panel-btn:hover { background: #1e40af; }
+    .side-panel-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.25);
+      z-index: 99;
+    }
+    .side-panel-overlay.open { display: block; }
+    .side-panel {
+      background: #fff;
+      box-shadow: -4px 0 28px rgba(0,0,0,0.18);
+      box-sizing: border-box;
+      height: 100vh;
+      max-width: 92vw;
+      overflow-y: auto;
+      padding: 0 24px 32px;
+      position: fixed;
+      right: -520px;
+      top: 0;
+      transition: right 0.25s ease;
+      width: 500px;
+      z-index: 100;
+    }
+    .side-panel.open { right: 0; }
+    .side-panel-header {
+      align-items: center;
+      background: #fff;
+      border-bottom: 1px solid #e5e7eb;
+      display: flex;
+      justify-content: space-between;
+      margin: 0 -24px 16px;
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
+    .side-panel-header h3 { font-size: 1em; margin: 0; color: #111827; }
+    .side-panel-close {
+      background: #f3f4f6;
+      border: none;
+      border-radius: 6px;
+      color: #374151;
+      cursor: pointer;
+      font-size: 0.85em;
+      font-weight: 600;
+      padding: 5px 12px;
+      white-space: nowrap;
+    }
+    .side-panel-close:hover { background: #e5e7eb; }
+    .side-panel h4 { color: #1d4ed8; font-size: 0.95em; margin: 20px 0 4px; }
+    .side-panel p { color: #374151; font-size: 0.875em; margin: 5px 0; }
+    .side-panel hr { border: none; border-top: 1px solid #e5e7eb; margin: 16px 0; }
+  </style>
+</head>
+<body>
+<h1 id="market-compass-december-3-2026">Market Compass — December 3, 2026</h1>
+<nav><strong>Today's Snapshot:</strong> <a href="#todays-read">Today's Read</a> &nbsp;·&nbsp; <a href="#market-regime">Market Regime</a> &nbsp;·&nbsp; <a href="#risk-warnings">Risk Warnings</a> &nbsp;·&nbsp; <a href="#what-changed-since-prior-report">What Changed</a><br><strong>Sectors &amp; Setups:</strong> <a href="#research-review-checklist">Action Checklist</a> &nbsp;·&nbsp; <a href="#top-industry-moves">Industry Moves</a> &nbsp;·&nbsp; <a href="#leading-industries">Leading Industries</a> &nbsp;·&nbsp; <a href="#long-term-research-candidates">Research Candidates</a> &nbsp;·&nbsp; <a href="#technical-screen-matches">Technical Screens</a></nav>
+
+<p><em>A daily market breadth and sector rotation report for active investors</em></p>
+<div style="margin:16px 0 24px;padding:14px 18px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;">
+<strong>Get this market breadth and sector rotation report every trading day.</strong><br>
+<a href="https://breadth-and-rotation.beehiiv.com/subscribe">Subscribe free</a> to receive market regime, industry leadership, risk warnings, and technical screens in your inbox.
+<div style="margin-top:8px;font-size:0.9em;color:#4b5563;">Know someone who tracks market breadth or sector rotation? Forward this report to them.</div>
+</div>
+
+<div style="background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 14px;margin:12px 0;font-size:12px;color:#664d03;"><strong>Disclaimer:</strong> This report is generated from automated technical screens and is for informational and research purposes only. It is not investment advice, a solicitation, or a recommendation to buy or sell any security. Past performance is not indicative of future results. You are solely responsible for your own investment decisions. Consult a licensed financial advisor before acting on any information herein.</div>
+
+<div style="background:#eef6ff;border:1px solid #bfdbfe;border-radius:6px;padding:10px 14px;margin:12px 0;font-size:12px;color:#1e3a8a;"><strong>Data note:</strong> Data is as of the December 3, 2026 market close unless otherwise noted. Prices, signals, liquidity, and rankings may be stale and should be refreshed before any use. Version 1 uses local CSV outputs from the existing stock universe and technical screens; fundamentals, valuation, earnings dates, tax considerations, account constraints, and personal suitability are not evaluated. Trading and investing involve risk, including loss of principal. Technical screens can be wrong, delayed, incomplete, or unsuitable for your objectives, time horizon, account type, or risk tolerance. <strong>Published:</strong> 2026-12-03 17:49 ET.</div>
+
+<h2 id="todays-read">Today's Read</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Regime</td>
+<td>Neutral</td>
+</tr>
+<tr>
+<td>Risk posture</td>
+<td>Cautious</td>
+</tr>
+<tr>
+<td>Universe</td>
+<td>1,308 stocks tracked · 56 new 52-week highs · 30 active swing setups</td>
+</tr>
+<tr>
+<td>Breadth</td>
+<td>only 48.2% of tracked stocks are above SMA50, new highs exceed new lows (56 vs 22)</td>
+</tr>
+<tr>
+<td>Leadership</td>
+<td>Advertising Agencies, Household &amp; Personal Products, and Restaurants</td>
+</tr>
+<tr>
+<td>Weakest groups</td>
+<td>Other Industrial Metals &amp; Mining, Uranium, and Copper</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Use this report to prioritize research and chart review; validate entries, stops, liquidity, earnings, and risk before acting.</em></p>
+<h2 id="investor-read">Investor Read</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary read</td>
+<td>Neutral regime with Cautious risk posture.</td>
+</tr>
+<tr>
+<td>Research queue</td>
+<td>STGW, APP, MGNI, EVC, TTD</td>
+</tr>
+<tr>
+<td>Leadership focus</td>
+<td>Advertising Agencies, Household &amp; Personal Products, and Restaurants</td>
+</tr>
+<tr>
+<td>Caution list</td>
+<td>Other Industrial Metals &amp; Mining, Uranium, and Copper</td>
+</tr>
+<tr>
+<td>Review prompt</td>
+<td>Check extension risk, chart location, fundamentals, valuation, and earnings before using any research row.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="trader-read">Trader Read</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary read</td>
+<td>3 active risk warnings; use screen output as watchlist input only.</td>
+</tr>
+<tr>
+<td>Bullish screens</td>
+<td>TXNM, XEL, PG, AMRX, ELAN</td>
+</tr>
+<tr>
+<td>Bearish screens</td>
+<td>COIN, HTZ, FLO, TKC, PONY</td>
+</tr>
+<tr>
+<td>Alerts / levels</td>
+<td>Automated trigger, stop, ATR, liquidity, reward/risk, and event-risk levels are pending future enrichment.</td>
+</tr>
+<tr>
+<td>Review prompt</td>
+<td>Open the linked chart, define trigger and invalidation, then check liquidity and event risk independently.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="market-regime">Market Regime</h2>
+<p>Risk Posture: <strong>Cautious</strong> — screen backdrop is selective; prioritize research in top-ranked groups</p>
+<p>Metric context: McClellan below -50 = elevated selling pressure; below -100 = washout territory. Range Expansion = share of stocks with daily range above their 20-day average. Signal Density = share of tracked names appearing in signal screens.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Breadth Date</th>
+<th>% &gt; SMA50</th>
+<th>% &gt; SMA200</th>
+<th>New Highs</th>
+<th>New Lows</th>
+<th>McClellan</th>
+<th>Median Range</th>
+<th>Avg Range</th>
+<th>Median ATR14</th>
+<th>Range Expansion</th>
+<th>Signal Density</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-12-03</td>
+<td>48.2%</td>
+<td>46.0%</td>
+<td>56</td>
+<td>22</td>
+<td>59.3</td>
+<td>3.3%</td>
+<td>4.1%</td>
+<td>4.2%</td>
+<td>26.4%</td>
+<td>2.2%</td>
+</tr>
+</tbody>
+</table></div>
+<p><img src="breadth_20261203.png" alt="Breadth Chart" style="max-width:1000px;width:100%;"></p>
+<h2 id="risk-warnings">Risk Warnings</h2>
+<div class="warning-callout">
+<ul>
+<li>Less than half of tracked stocks are above SMA50.</li>
+<li>Qualified momentum pullbacks are sparse (8).</li>
+<li>Three-day downside patterns are elevated (113).</li>
+</ul>
+</div>
+
+<h2 id="screen-quality-warnings">Screen Quality Warnings</h2>
+<div class="warning-callout">
+<ul>
+<li>Missing ETF mapping for industry rows: -, Advertising Agencies, Agricultural Inputs, Drug Manufacturers - Specialty & Generic, Engineering & Construction.</li>
+<li>Missing market cap for research candidates: STGW, APP, MGNI, EVC, TTD, COTY, CLX, ELF.</li>
+<li>Extreme historical returns may require split/data sanity review: STGW, EVC, COTY, ELF, SG, CBRL.</li>
+</ul>
+</div>
+
+<h2 id="what-changed-since-prior-report">What Changed Since Prior Report</h2>
+<p>Prior comparison date: December 2, 2026</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Prior</th>
+<th>Current</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Regime</td>
+<td>Neutral</td>
+<td>Neutral</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>Risk Posture</td>
+<td>Cautious</td>
+<td>Cautious</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>% &gt; SMA50</td>
+<td>47.5%</td>
+<td>48.2%</td>
+<td class="positive">+0.7 pts</td>
+</tr>
+<tr>
+<td>% &gt; SMA200</td>
+<td>46.5%</td>
+<td>46.0%</td>
+<td class="negative">-0.5 pts</td>
+</tr>
+<tr>
+<td>New Highs</td>
+<td>54</td>
+<td>56</td>
+<td class="positive">+2</td>
+</tr>
+<tr>
+<td>New Lows</td>
+<td>16</td>
+<td>22</td>
+<td class="negative">-6</td>
+</tr>
+</tbody>
+</table></div>
+<p>Top-10 industries entering: Engineering &amp; Construction, REIT - Healthcare Facilities, and Utilities - Regulated Electric.
+Top-10 industries leaving: Apparel Manufacturing, Drug Manufacturers - General, and Insurance - Property &amp; Casualty.
+New multi-signal long setups: AHR, CCEP, ELAN, GMAB, LTH, NTSK, OGE.
+New multi-signal short setups: COIN, HTZ, MSTR.</p>
+<h3 id="technical-screen-continuity">Technical Screen Continuity</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Tickers</th>
+<th>Read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Added</td>
+<td>AHR, CCEP, CHD, COIN, ELAN, GMAB, HTZ, LTH</td>
+<td>New technical screen matches vs prior report.</td>
+</tr>
+<tr>
+<td>Removed</td>
+<td>ABR, AER, AMPL, ARHS, CHYM, CME, DIS, EVC</td>
+<td>No longer present in today's technical screen matches.</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td>AMRX, FHB, FLO, HLN, PCOR, ROIV, TXNM, UPS</td>
+<td>Appeared in both current and prior reports.</td>
+</tr>
+<tr>
+<td>Promoted</td>
+<td>TXNM, XEL</td>
+<td>Model Screen Score improved by at least 15 points.</td>
+</tr>
+<tr>
+<td>Downgraded</td>
+<td>none</td>
+<td>Model Screen Score declined by at least 15 points.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="research-review-checklist">Research Review Checklist</h2>
+<ol>
+<li>Screen interpretation: market conditions appear cautious in a Neutral regime.</li>
+<li>Prioritize research review in leading groups: Advertising Agencies, Household &amp; Personal Products, and Restaurants.</li>
+<li>Flag Other Industrial Metals &amp; Mining (-14.0% 20D) and Uranium (-11.0% 20D) for additional caution in independent research; these are the weakest-ranked groups today.</li>
+<li>Top-scored technical setups in today's screens (not recommendations): TXNM, XEL (Utilities - Regulated Electric); PG (Household &amp; Personal Products). Independently verify chart, stop, liquidity, and event risk before acting.</li>
+<li>Review risk warnings before using any screen output in a trading or investing process.</li>
+</ol>
+<h2 id="top-industry-moves">Top Industry Moves</h2>
+<h3 id="top-rising-industries">Top Rising Industries</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Direction</th>
+<th>Industry</th>
+<th>ETF</th>
+<th>Prior Rank</th>
+<th>Current Rank</th>
+<th>Days</th>
+<th>Rank Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rose</td>
+<td>REIT - Healthcare Facilities</td>
+<td>XLRE</td>
+<td>60</td>
+<td>9</td>
+<td>35</td>
+<td class="positive">+51</td>
+</tr>
+<tr>
+<td>Rose</td>
+<td>Utilities - Renewable</td>
+<td>N/A</td>
+<td>80</td>
+<td>30</td>
+<td>35</td>
+<td class="positive">+50</td>
+</tr>
+<tr>
+<td>Rose</td>
+<td>Airlines</td>
+<td>N/A</td>
+<td>74</td>
+<td>26</td>
+<td>42</td>
+<td class="positive">+48</td>
+</tr>
+<tr>
+<td>Rose</td>
+<td>Advertising Agencies</td>
+<td>N/A</td>
+<td>48</td>
+<td>1</td>
+<td>35</td>
+<td class="positive">+47</td>
+</tr>
+<tr>
+<td>Rose</td>
+<td>Engineering &amp; Construction</td>
+<td>N/A</td>
+<td>52</td>
+<td>6</td>
+<td>42</td>
+<td class="positive">+46</td>
+</tr>
+</tbody>
+</table></div>
+<p><button class="open-panel-btn" onclick="openPanel('panel-rising')">Why are these industries rising? &#8594;</button><div id="panel-rising" class="side-panel"><div class="side-panel-header"><h3>Why are these industries rising?</h3><button class="side-panel-close" onclick="closeAllPanels()">&#x2715; Close panel</button></div><h4>REIT - Healthcare Facilities</h4><p><strong>Bull:</strong> The rising relative strength of the Healthcare Facilities REIT sector can be attributed to increasing investor confidence in the long-term stability and growth potential of healthcare real estate, as highlighted by multiple positive analyses from sources like Morningstar and The Motley Fool, which emphasize the sector&#x27;s resilience and attractiveness for retirement portfolios. Additionally, the broader trend of real estate stocks outperforming suggests a favorable macroeconomic environment for REITs, driven by demographic shifts such as an aging population and heightened demand for healthcare services, further solidifying the appeal of healthcare facilities as a robust investment choice.</p><p><strong>Bear:</strong> While the rising relative strength of Healthcare Facilities REITs may suggest investor confidence, it is crucial to consider the potential headwinds that could undermine this optimism. The sector faces significant risks from rising interest rates, which can increase borrowing costs and diminish the attractiveness of REIT dividends. Additionally, the ongoing pressures from healthcare policy changes, reimbursement rate adjustments, and competition from alternative care models could negatively impact occupancy rates and rental income, challenging the long-term stability and growth potential that bullish analysts tout.</p><p><strong>Verdict:</strong> The Healthcare Facilities REIT sector is experiencing rising strength primarily due to increasing investor confidence fueled by demographic trends, such as an aging population, and a favorable macroeconomic environment that supports real estate performance. However, key risks remain, particularly from rising interest rates that could elevate borrowing costs and pressure dividend yields, alongside potential disruptions from healthcare policy changes and competition from alternative care models that may affect occupancy and rental income. Investors should closely monitor these factors to assess the sustainability of the sector&#x27;s growth.</p><p><em>Sources: Google News</em></p><hr><h4>Utilities - Renewable</h4><p><strong>Bull:</strong> The Utilities - Renewable sector is experiencing a rising relative strength due to increasing investor interest in sustainable energy solutions, as highlighted by the positive stock performance noted in Yahoo Finance Australia and the identification of top energy stocks for 2026 by The Motley Fool. Additionally, the Morningstar analysis points to key industry trends shaping growth, such as regulatory support and technological advancements, which are likely driving capital inflows into renewable utilities, further enhancing their market position relative to other industries.</p><p><strong>Bear:</strong> While the Utilities - Renewable sector may currently exhibit rising relative strength, this trend could be misleading as it may be driven more by speculative investor enthusiasm rather than sustainable fundamentals. The positive headlines and stock performance could be short-lived, especially given the potential for regulatory changes, rising interest rates, and increasing competition from traditional energy sources that could undermine profitability. Moreover, the technological advancements touted may not materialize as quickly or effectively as anticipated, leaving investors vulnerable to volatility in an already uncertain market environment.</p><p><strong>Verdict:</strong> The Utilities - Renewable sector&#x27;s rising relative strength is fundamentally driven by increasing investor interest in sustainable energy, bolstered by regulatory support and technological advancements that promise long-term growth. However, investors should remain cautious of potential risks, including regulatory changes, rising interest rates, and competition from traditional energy sources, which could undermine profitability and lead to market volatility. It is advisable to conduct thorough due diligence on individual companies within this sector to assess their resilience against these risks.</p><p><em>Sources: Google News</em></p><hr><h4>Airlines</h4><p><strong>Bull:</strong> The airline industry is experiencing a rising relative strength due to a combination of recovering demand for air travel and strategic positioning for future growth, as highlighted by optimistic projections in articles like &quot;Best Airline Stocks to Buy in 2026&quot; and &quot;Investing in Airlines: Top UK Airline Shares of 2026.&quot; Despite short-term challenges such as oil price spikes impacting shares, the positive market reaction to United Airlines&#x27; earnings report, as noted in Barron&#x27;s, suggests investor confidence in the sector&#x27;s resilience and potential for profitability in the coming years. This bullish sentiment is further supported by the industry&#x27;s ability to adapt and resume operations, even in the face of external pressures, as seen in the cautious resumption of Gulf flights reported by Reuters.</p><p><strong>Bear:</strong> While the airline industry may currently exhibit a rising relative strength, this trend is misleading given the underlying volatility and persistent challenges. The recent spike in oil prices poses a significant threat to profitability, as higher fuel costs can quickly erode margins, especially for carriers like United Airlines, which has already reported disappointing earnings. Furthermore, the optimistic projections for 2026 do not account for potential economic downturns or geopolitical tensions that could dampen travel demand, making the current investor confidence appear overly optimistic and potentially precarious.</p><p><strong>Verdict:</strong> The airline industry&#x27;s rising relative strength is primarily driven by a robust recovery in travel demand and strategic positioning for future growth, as evidenced by positive earnings reports and optimistic projections for 2026. However, key risks remain, particularly the volatility of oil prices, which could significantly impact profitability and erode margins if fuel costs continue to rise, potentially undermining investor confidence. Investors should closely monitor fuel price trends and broader economic indicators before making decisions in this sector.</p><p><em>Sources: Google News</em></p><hr><h4>Advertising Agencies</h4><p><strong>Bull:</strong> The Advertising Agencies sector is experiencing a bullish trend due to its strategic adaptation to emerging technologies, particularly artificial intelligence, which is highlighted in Bloomberg&#x27;s coverage of ad agency stocks leveraging AI disruption to enhance efficiency and targeting. Additionally, the positive outlook for advertising technology stocks, as noted by The Motley Fool, underscores a growing investment interest in innovative solutions that drive engagement and ROI, further solidifying the industry&#x27;s relative strength against others. This combination of technological advancement and favorable market sentiment positions advertising agencies for robust growth in the coming years.</p><p><strong>Bear:</strong> While the advertising agencies sector may appear to be benefiting from technological advancements like AI, the reality is that these innovations can lead to increased competition and margin compression as more players enter the market. Additionally, the industry&#x27;s reliance on economic cycles makes it vulnerable to downturns, and as companies tighten budgets during uncertain times, advertising spending is often one of the first areas to be cut, potentially undermining the bullish outlook. Furthermore, the hype surrounding AI may not translate into immediate, tangible results, leaving agencies struggling to adapt and implement these technologies effectively.</p><p><strong>Verdict:</strong> The advertising agencies sector is likely experiencing a bullish trend driven by strategic investments in artificial intelligence and innovative advertising technologies that enhance efficiency and targeting, leading to improved engagement and ROI. However, a key risk lies in the potential for increased competition and margin compression as more players adopt these technologies, along with the industry&#x27;s vulnerability to economic downturns that could lead to reduced advertising budgets. Investors should monitor economic indicators closely to gauge potential impacts on advertising spending.</p><p><em>Sources: Google News</em></p><hr><h4>Engineering &amp; Construction</h4><p><strong>Bull:</strong> The Engineering &amp; Construction sector is experiencing rising relative strength due to a robust outlook for infrastructure development, as highlighted in the Deloitte 2027 Engineering and Construction Industry Outlook, which anticipates increased investment in infrastructure projects. Additionally, the positive sentiment reflected in articles from The Motley Fool regarding the best construction and infrastructure stocks for 2026 suggests a growing investor confidence in the sector&#x27;s potential for growth, further supported by broader market gains indicated by the KOSPI&#x27;s recovery. These factors collectively position the Engineering &amp; Construction industry favorably for sustained performance.</p><p><strong>Bear:</strong> While the bullish outlook for the Engineering &amp; Construction sector is supported by anticipated infrastructure investments, it overlooks significant headwinds such as rising material costs, labor shortages, and potential interest rate hikes that could dampen project financing. Furthermore, the positive sentiment from articles may not account for the cyclical nature of the industry, which is prone to downturns, especially in a potentially slowing global economy. Investors should remain cautious, as the current relative strength may not be sustainable amid these underlying challenges.</p><p><strong>Verdict:</strong> The Engineering &amp; Construction sector is likely experiencing rising relative strength due to increased infrastructure investment driven by government initiatives and positive investor sentiment, as evidenced by favorable projections from industry reports and market performance indicators. However, investors should remain cautious of key risks, including rising material costs, labor shortages, and potential interest rate hikes, which could undermine project financing and the industry&#x27;s long-term sustainability.</p><p><em>Sources: Google News</em></p></div></p>
+<h3 id="top-declining-industries">Top Declining Industries</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Direction</th>
+<th>Industry</th>
+<th>ETF</th>
+<th>Prior Rank</th>
+<th>Current Rank</th>
+<th>Days</th>
+<th>Rank Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fell</td>
+<td>Oil &amp; Gas Refining &amp; Marketing</td>
+<td>CRAK</td>
+<td>1</td>
+<td>66</td>
+<td>42</td>
+<td class="negative">-65</td>
+</tr>
+<tr>
+<td>Fell</td>
+<td>Oil &amp; Gas Integrated</td>
+<td>XLE</td>
+<td>4</td>
+<td>65</td>
+<td>42</td>
+<td class="negative">-61</td>
+</tr>
+<tr>
+<td>Fell</td>
+<td>Oil &amp; Gas E&amp;P</td>
+<td>XOP</td>
+<td>3</td>
+<td>58</td>
+<td>35</td>
+<td class="negative">-55</td>
+</tr>
+<tr>
+<td>Fell</td>
+<td>Steel</td>
+<td>SLX</td>
+<td>24</td>
+<td>76</td>
+<td>42</td>
+<td class="negative">-52</td>
+</tr>
+<tr>
+<td>Fell</td>
+<td>Healthcare Plans</td>
+<td>IHF</td>
+<td>5</td>
+<td>57</td>
+<td>42</td>
+<td class="negative">-52</td>
+</tr>
+</tbody>
+</table></div>
+<p><button class="open-panel-btn" onclick="openPanel('panel-declining')">Why are these industries falling? &#8594;</button><div id="panel-declining" class="side-panel"><div class="side-panel-header"><h3>Why are these industries falling?</h3><button class="side-panel-close" onclick="closeAllPanels()">&#x2715; Close panel</button></div><h4>Oil &amp; Gas Refining &amp; Marketing</h4><p><strong>Bear:</strong> While the bull analyst points to strong earnings from select companies, it&#x27;s crucial to note that these results may be anomalies rather than indicative of a healthy sector. The broader trend of declining relative strength, highlighted by the underperformance of the worst energy stocks, suggests systemic issues within the industry, such as oversupply, declining demand, and increasing regulatory scrutiny that could further compress refining margins. Moreover, with the ongoing transition to renewable energy sources, the long-term viability of traditional refining operations remains in question, potentially leading to further investor skepticism and market volatility.</p><p><strong>Bull:</strong> The Oil &amp; Gas Refining &amp; Marketing sector is experiencing a decline in relative strength primarily due to recent underperformance highlighted by headlines such as &quot;Ten worst-performing energy stocks in November,&quot; indicating broader market weakness. Additionally, while some companies have reported strong earnings, as noted in &quot;5 Oil and Gas Stocks That Crushed Third-Quarter Earnings Estimates,&quot; the overall sentiment may be dampened by macroeconomic factors, such as fluctuating crude oil prices and potential regulatory pressures, which can negatively impact refining margins and investor confidence.</p><p><strong>Verdict:</strong> The Oil &amp; Gas Refining &amp; Marketing sector&#x27;s decline is primarily driven by systemic issues such as oversupply, declining demand, and increasing regulatory scrutiny, which are compressing refining margins and dampening investor confidence. The key risk highlighted by the bear case is the ongoing transition to renewable energy sources, which poses a long-term threat to the viability of traditional refining operations, potentially leading to increased market volatility and skepticism among investors. It is advisable for investors to closely monitor these macroeconomic factors and regulatory developments before making investment decisions in this sector.</p><p><em>Sources: Google News</em></p><hr><h4>Oil &amp; Gas Integrated</h4><p><strong>Bear:</strong> While geopolitical tensions may create short-term volatility, they also highlight the inherent risks and uncertainties in the oil and gas sector, which can deter long-term investment. Furthermore, the competitive landscape among major players like Chevron and ExxonMobil indicates that even if some companies are performing well, the overall sector is grappling with declining demand due to a global shift toward renewable energy and increasing regulatory pressures, which could further suppress growth and profitability in the coming years.</p><p><strong>Bull:</strong> The Oil &amp; Gas Integrated sector is experiencing a decline in relative strength primarily due to geopolitical tensions, particularly in the Middle East, which have created volatility and uncertainty in oil prices, as highlighted in the NerdWallet article about surging stocks amid regional news. Additionally, competition among major players like Chevron and ExxonMobil, as discussed in the Benzinga analysis, suggests that while some companies may perform well, the overall sector is facing challenges that impact investor sentiment and relative performance against other industries.</p><p><strong>Verdict:</strong> The Oil &amp; Gas Integrated sector is likely experiencing a decline in relative strength due to heightened geopolitical tensions that create price volatility, combined with a broader shift toward renewable energy and increasing regulatory pressures that threaten long-term demand. Key risks include the potential for sustained competition among major players, which may limit profitability and hinder growth as investor sentiment shifts away from fossil fuels. Investors should closely monitor geopolitical developments and regulatory changes while considering reallocating resources toward more sustainable energy sectors.</p><p><em>Sources: Google News</em></p><hr><h4>Oil &amp; Gas E&amp;P</h4><p><strong>Bear:</strong> While geopolitical tensions, such as the Iran War, may indeed contribute to volatility, the fundamental issues plaguing the Oil &amp; Gas E&amp;P sector run deeper. Declining relative strength is indicative of a broader trend of diminishing investor confidence, exacerbated by persistent regulatory pressures, rising production costs, and an accelerating shift towards renewable energy sources that threaten long-term demand for fossil fuels. Furthermore, the notion of a &quot;brightening&quot; international E&amp;P outlook is undermined by the reality of oversupply concerns and the potential for further economic headwinds, which could significantly dampen any short-term optimism.</p><p><strong>Bull:</strong> The recent decline in relative strength for the Oil &amp; Gas E&amp;P sector can be attributed to geopolitical tensions, particularly the Iran War, which has led to increased stock sales from U.S. shale companies as investors react to heightened risks and volatility in the market. Additionally, while the international E&amp;P outlook appears to brighten, as highlighted in Yahoo Finance, the overall sentiment may be tempered by concerns over supply chain disruptions and regulatory pressures, overshadowing the potential for growth in the sector. This combination of factors is likely causing a cautious approach among investors, impacting the sector&#x27;s relative performance against others.</p><p><strong>Verdict:</strong> The recent decline in relative strength for the Oil &amp; Gas E&amp;P sector can be attributed to geopolitical tensions, particularly the Iran War, which has led to increased stock sales from U.S. shale companies as investors react to heightened risks and volatility in the market. Additionally, while the international E&amp;P outlook appears to brighten, as highlighted in Yahoo Finance, the overall sentiment may be tempered by concerns over supply chain disruptions and regulatory pressures, overshadowing the potential for growth in the sector. This combination of factors is likely causing a cautious approach among investors, impacting the sector&#x27;s relative performance against others.</p><p><em>Sources: Google News</em></p><hr><h4>Steel</h4><p><strong>Bear:</strong> While the bull analyst attributes the recent decline in the steel industry&#x27;s relative strength primarily to external factors like the U.S.-Canada trade war and sector-wide selling, it overlooks the fundamental issues plaguing the industry, such as overcapacity, rising input costs, and increasing competition from lower-cost producers, particularly in emerging markets. Furthermore, the rebound in Vietnam&#x27;s steel sector may not be sustainable, as it could be driven by short-term market dynamics rather than long-term demand growth, raising concerns about the overall viability of the steel market in the face of persistent economic uncertainties and geopolitical tensions.</p><p><strong>Bull:</strong> The recent decline in the relative strength of the steel industry can be attributed to heightened volatility stemming from the U.S.-Canada trade war, which has created uncertainty for steel producers and impacted pricing dynamics. Additionally, sector-wide selling, as noted by AlphaStreet, indicates investor caution amid broader economic challenges, despite some positive signals like the rebound in Vietnam&#x27;s steel sector, suggesting that while there are opportunities, the overall sentiment remains cautious due to geopolitical tensions and market fluctuations.</p><p><strong>Verdict:</strong> The steel industry&#x27;s recent decline is primarily driven by fundamental issues such as overcapacity and rising input costs, compounded by increasing competition from lower-cost producers in emerging markets. While geopolitical tensions, like the U.S.-Canada trade war, contribute to market volatility, the key risk lies in the sustainability of demand, particularly as short-term rebounds, like that in Vietnam&#x27;s steel sector, may not translate into long-term growth. Investors should be cautious and consider these underlying challenges when assessing future opportunities in the steel market.</p><p><em>Sources: Google News</em></p><hr><h4>Healthcare Plans</h4><p><strong>Bear:</strong> While the bull analyst highlights potential growth opportunities, the persistent regulatory headwinds, particularly the Medicare Advantage audit proposal and Bernie Sanders&#x27; Medicare for All plan, pose significant risks to the profitability and operational viability of health insurers. The falling relative strength trend in the sector indicates a lack of investor confidence, suggesting that the challenges facing healthcare plans are not merely temporary setbacks but rather indicative of a broader structural shift that could undermine the sector&#x27;s long-term stability and growth potential.</p><p><strong>Bull:</strong> The relative weakness in the Healthcare Plans sector can be attributed to heightened regulatory concerns, particularly surrounding proposals like Bernie Sanders’ Medicare for All plan and the recent Medicare Advantage audit proposal, which have created uncertainty about future profitability and operational frameworks for health insurers. Additionally, negative sentiment stemming from these regulatory challenges has been exacerbated by broader market trends, as highlighted by the headlines discussing the decline of health insurance stocks amidst these proposals. However, the presence of articles identifying top-performing healthcare stocks suggests that there are still opportunities for growth within the sector, indicating potential for recovery as the market stabilizes.</p><p><strong>Verdict:</strong> The healthcare plans industry is experiencing a downturn primarily due to heightened regulatory scrutiny, including proposals like Medicare for All and the Medicare Advantage audit, which create uncertainty around profitability and operational frameworks for insurers. The key risk highlighted by the bear thesis is that these regulatory challenges may signal a broader structural shift in the industry, undermining long-term investor confidence and growth potential. Investors should closely monitor regulatory developments and consider diversifying into sectors less affected by such uncertainties.</p><p><em>Sources: Google News</em></p></div></p>
+<h2 id="leading-industries">Leading Industries</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Industry</th>
+<th>Rank</th>
+<th>ETF</th>
+<th>7d</th>
+<th>14d</th>
+<th>28d</th>
+<th>42d</th>
+<th>Chg 42d</th>
+<th>Size</th>
+<th>20D</th>
+<th>60D</th>
+<th>Composite</th>
+<th>Active Setups</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Advertising Agencies</td>
+<td>1</td>
+<td>N/A</td>
+<td>1</td>
+<td>1</td>
+<td>10</td>
+<td>41</td>
+<td class="positive">+40</td>
+<td>6</td>
+<td>21.1%</td>
+<td>21.5%</td>
+<td>0.990</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Household &amp; Personal Products</td>
+<td>2</td>
+<td>XLP</td>
+<td>6</td>
+<td>16</td>
+<td>6</td>
+<td>2</td>
+<td>0</td>
+<td>11</td>
+<td>3.9%</td>
+<td>18.9%</td>
+<td>0.900</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Restaurants</td>
+<td>3</td>
+<td>N/A</td>
+<td>5</td>
+<td>7</td>
+<td>12</td>
+<td>19</td>
+<td class="positive">+16</td>
+<td>16</td>
+<td>2.9%</td>
+<td>20.8%</td>
+<td>0.865</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Insurance Brokers</td>
+<td>4</td>
+<td>N/A</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>6</td>
+<td class="positive">+2</td>
+<td>6</td>
+<td>0.3%</td>
+<td>13.1%</td>
+<td>0.835</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Drug Manufacturers - Specialty &amp; Generic</td>
+<td>5</td>
+<td>N/A</td>
+<td>22</td>
+<td>14</td>
+<td>22</td>
+<td>31</td>
+<td class="positive">+26</td>
+<td>17</td>
+<td>3.3%</td>
+<td>8.9%</td>
+<td>0.831</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Engineering &amp; Construction</td>
+<td>6</td>
+<td>N/A</td>
+<td>30</td>
+<td>15</td>
+<td>39</td>
+<td>52</td>
+<td class="positive">+46</td>
+<td>7</td>
+<td>5.4%</td>
+<td>10.0%</td>
+<td>0.814</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Beverages - Non-Alcoholic</td>
+<td>7</td>
+<td>XLP</td>
+<td>9</td>
+<td>8</td>
+<td>8</td>
+<td>20</td>
+<td class="positive">+13</td>
+<td>7</td>
+<td>1.4%</td>
+<td>10.9%</td>
+<td>0.787</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Discount Stores</td>
+<td>8</td>
+<td>XRT</td>
+<td>3</td>
+<td>2</td>
+<td>4</td>
+<td>3</td>
+<td class="negative">-5</td>
+<td>7</td>
+<td class="negative">-0.0%</td>
+<td>19.0%</td>
+<td>0.786</td>
+<td>0</td>
+</tr>
+<tr>
+<td>REIT - Healthcare Facilities</td>
+<td>9</td>
+<td>XLRE</td>
+<td>27</td>
+<td>34</td>
+<td>40</td>
+<td>59</td>
+<td class="positive">+50</td>
+<td>10</td>
+<td>2.7%</td>
+<td class="negative">-0.4%</td>
+<td>0.755</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Utilities - Regulated Electric</td>
+<td>10</td>
+<td>XLU</td>
+<td>18</td>
+<td>13</td>
+<td>23</td>
+<td>26</td>
+<td class="positive">+16</td>
+<td>29</td>
+<td>1.2%</td>
+<td>4.4%</td>
+<td>0.750</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Rank columns (7d–42d) show the industry's rank that many trading days ago — lower is stronger. Chg 42d = rank change vs 42 trading days ago — positive means the industry moved up. 20D and 60D are the mean stock return within the industry over that period. Active Setups: count of today's swing-trade candidates from this industry appearing across all signal screens.</em></p>
+<div class='leading-keywords'><strong>Advertising Agencies</strong> — AI disruption · growth potential · technology integration · market resilience · investment opportunities<br><strong>Household &amp; Personal Products</strong> — consumer staples · dividend growth · value stocks · industry resilience · investment potential<br><strong>Restaurants</strong> — strong recovery · consumer spending · investment opportunities · sector resilience · market growth<br><strong>Insurance Brokers</strong> — thriving industry · growth potential · investment opportunities · market resilience · competitive landscape<br><strong>Drug Manufacturers - Specialty &amp; Generic</strong> — healthcare stocks · leadership changes · growth drivers · specialty pharmacies · investment opportunities<br><strong>Engineering &amp; Construction</strong> — infrastructure investment · market recovery · stock performance · industry growth · data center demand<br><strong>Beverages - Non-Alcoholic</strong> — innovation growth · market expansion · consumer trends · health consciousness · Gen Z influence<br><strong>Discount Stores</strong> — sector gains traction · top discount stocks · retail performance · dividend opportunities · market resilience<br><strong>REIT - Healthcare Facilities</strong> — strong demand · aging population · stable income · healthcare growth · investment potential<br><strong>Utilities - Regulated Electric</strong> — dividend stability · regulatory support · consistent demand · infrastructure investment · low volatility</div>
+
+<h2 id="deteriorating-industries">Deteriorating Industries</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Industry</th>
+<th>Rank</th>
+<th>ETF</th>
+<th>7d</th>
+<th>14d</th>
+<th>28d</th>
+<th>42d</th>
+<th>Chg 42d</th>
+<th>Size</th>
+<th>20D</th>
+<th>60D</th>
+<th>Composite</th>
+<th>Active Setups</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Other Industrial Metals &amp; Mining</td>
+<td>87</td>
+<td>N/A</td>
+<td>87</td>
+<td>87</td>
+<td>86</td>
+<td>85</td>
+<td class="negative">-2</td>
+<td>21</td>
+<td class="negative">-14.0%</td>
+<td class="negative">-43.1%</td>
+<td>0.033</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Uranium</td>
+<td>86</td>
+<td>URA</td>
+<td>86</td>
+<td>86</td>
+<td>87</td>
+<td>87</td>
+<td class="positive">+1</td>
+<td>6</td>
+<td class="negative">-11.0%</td>
+<td class="negative">-43.8%</td>
+<td>0.036</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Copper</td>
+<td>85</td>
+<td>COPX</td>
+<td>84</td>
+<td>84</td>
+<td>76</td>
+<td>63</td>
+<td class="negative">-22</td>
+<td>6</td>
+<td class="negative">-16.3%</td>
+<td class="negative">-32.9%</td>
+<td>0.055</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Solar</td>
+<td>84</td>
+<td>TAN</td>
+<td>76</td>
+<td>75</td>
+<td>44</td>
+<td>76</td>
+<td class="negative">-8</td>
+<td>8</td>
+<td class="negative">-27.7%</td>
+<td class="negative">-24.2%</td>
+<td>0.056</td>
+<td>0</td>
+</tr>
+<tr>
+<td>REIT - Mortgage</td>
+<td>83</td>
+<td>N/A</td>
+<td>67</td>
+<td>80</td>
+<td>68</td>
+<td>84</td>
+<td class="positive">+1</td>
+<td>11</td>
+<td class="negative">-10.2%</td>
+<td class="negative">-26.0%</td>
+<td>0.133</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Electrical Equipment &amp; Parts</td>
+<td>82</td>
+<td>XLI</td>
+<td>85</td>
+<td>85</td>
+<td>84</td>
+<td>86</td>
+<td class="positive">+4</td>
+<td>12</td>
+<td class="negative">-11.0%</td>
+<td class="negative">-32.5%</td>
+<td>0.135</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Gambling</td>
+<td>81</td>
+<td>N/A</td>
+<td>72</td>
+<td>82</td>
+<td>65</td>
+<td>81</td>
+<td>0</td>
+<td>5</td>
+<td class="negative">-8.9%</td>
+<td class="negative">-28.5%</td>
+<td>0.149</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Agricultural Inputs</td>
+<td>80</td>
+<td>N/A</td>
+<td>66</td>
+<td>70</td>
+<td>56</td>
+<td>78</td>
+<td class="negative">-2</td>
+<td>5</td>
+<td class="negative">-12.6%</td>
+<td class="negative">-28.6%</td>
+<td>0.165</td>
+<td>0</td>
+</tr>
+<tr>
+<td>-</td>
+<td>79</td>
+<td>N/A</td>
+<td>68</td>
+<td>67</td>
+<td>66</td>
+<td>62</td>
+<td class="negative">-17</td>
+<td>21</td>
+<td class="negative">-10.9%</td>
+<td class="negative">-21.0%</td>
+<td>0.186</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Internet Content &amp; Information</td>
+<td>78</td>
+<td>N/A</td>
+<td>71</td>
+<td>79</td>
+<td>69</td>
+<td>54</td>
+<td class="negative">-24</td>
+<td>24</td>
+<td class="negative">-11.7%</td>
+<td class="negative">-15.1%</td>
+<td>0.187</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Rank columns (7d–42d) show the industry's rank that many trading days ago — lower is stronger. Chg 42d = rank change vs 42 trading days ago — positive means the industry moved up. 20D and 60D are the mean stock return within the industry over that period. Active Setups: count of today's swing-trade candidates from this industry appearing across all signal screens.</em></p>
+<h2 id="long-term-research-candidates">Long-Term Research Candidates</h2>
+<p>These are research candidates from top-ranked stocks, capped at five names per industry to avoid over-concentration. Returns shown (60D, 120D, 250D) are historical — they reflect where prices have already moved, not forward expectations. Extension Risk flags names that may require extra patience or a better entry point. They are not buy signals.</p>
+<p><em>Chart: <strong>TV</strong> = TradingView chart (opens in browser); <strong>PDF</strong> = local chart file (if downloaded).</em></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Ticker</th>
+<th>Name</th>
+<th>Industry</th>
+<th>Industry Rank</th>
+<th>Market Cap</th>
+<th>60D Hist</th>
+<th>120D Hist</th>
+<th>250D Hist</th>
+<th>Extension Risk</th>
+<th>Research Reason</th>
+<th>Chart</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>STGW</td>
+<td>Stagwell</td>
+<td>Advertising Agencies</td>
+<td>1</td>
+<td>N/A</td>
+<td>36.4%</td>
+<td>75.3%</td>
+<td>106.8%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=STGW">TV</a></td>
+</tr>
+<tr>
+<td>APP</td>
+<td>Applovin</td>
+<td>Advertising Agencies</td>
+<td>1</td>
+<td>N/A</td>
+<td>31.4%</td>
+<td class="negative">-19.3%</td>
+<td class="negative">-41.4%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=APP">TV</a></td>
+</tr>
+<tr>
+<td>MGNI</td>
+<td>Magnite</td>
+<td>Advertising Agencies</td>
+<td>1</td>
+<td>N/A</td>
+<td>19.3%</td>
+<td>73.2%</td>
+<td>95.7%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=MGNI">TV</a></td>
+</tr>
+<tr>
+<td>EVC</td>
+<td>Entravision Communications</td>
+<td>Advertising Agencies</td>
+<td>1</td>
+<td>N/A</td>
+<td>16.2%</td>
+<td>1.3%</td>
+<td>262.2%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=EVC">TV</a></td>
+</tr>
+<tr>
+<td>TTD</td>
+<td>The Trade Desk</td>
+<td>Advertising Agencies</td>
+<td>1</td>
+<td>N/A</td>
+<td>6.5%</td>
+<td class="negative">-23.3%</td>
+<td class="negative">-62.4%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=TTD">TV</a></td>
+</tr>
+<tr>
+<td>COTY</td>
+<td>Coty Inc</td>
+<td>Household &amp; Personal Products</td>
+<td>2</td>
+<td>N/A</td>
+<td>69.1%</td>
+<td>119.8%</td>
+<td>34.2%</td>
+<td>Extended</td>
+<td>Top-ranked in industry; extended</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=COTY">TV</a></td>
+</tr>
+<tr>
+<td>CLX</td>
+<td>Clorox</td>
+<td>Household &amp; Personal Products</td>
+<td>2</td>
+<td>N/A</td>
+<td>26.8%</td>
+<td>18.7%</td>
+<td>12.0%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=CLX">TV</a></td>
+</tr>
+<tr>
+<td>ELF</td>
+<td>e.l.f. Beauty</td>
+<td>Household &amp; Personal Products</td>
+<td>2</td>
+<td>N/A</td>
+<td>25.1%</td>
+<td>104.8%</td>
+<td>53.4%</td>
+<td>Extended</td>
+<td>Top-ranked in industry; extended</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=ELF">TV</a></td>
+</tr>
+<tr>
+<td>PG</td>
+<td>Procter &amp; Gamble</td>
+<td>Household &amp; Personal Products</td>
+<td>2</td>
+<td>N/A</td>
+<td>23.6%</td>
+<td>18.7%</td>
+<td>24.0%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=PG">TV</a></td>
+</tr>
+<tr>
+<td>NWL</td>
+<td>Newell Brands</td>
+<td>Household &amp; Personal Products</td>
+<td>2</td>
+<td>N/A</td>
+<td>12.6%</td>
+<td>38.9%</td>
+<td>91.9%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=NWL">TV</a></td>
+</tr>
+<tr>
+<td>SG</td>
+<td>Sweetgreen</td>
+<td>Restaurants</td>
+<td>3</td>
+<td>N/A</td>
+<td>103.3%</td>
+<td>50.6%</td>
+<td>98.0%</td>
+<td>Very extended</td>
+<td>Top-ranked in industry; very extended</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=SG">TV</a></td>
+</tr>
+<tr>
+<td>CBRL</td>
+<td>Cracker Barrel Old Country Store Inc</td>
+<td>Restaurants</td>
+<td>3</td>
+<td>N/A</td>
+<td>41.8%</td>
+<td>56.1%</td>
+<td>160.8%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=CBRL">TV</a></td>
+</tr>
+<tr>
+<td>WEN</td>
+<td>The Wendy's Co</td>
+<td>Restaurants</td>
+<td>3</td>
+<td>N/A</td>
+<td>27.5%</td>
+<td>42.8%</td>
+<td>17.8%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=WEN">TV</a></td>
+</tr>
+<tr>
+<td>SHAK</td>
+<td>Shake Shack</td>
+<td>Restaurants</td>
+<td>3</td>
+<td>N/A</td>
+<td>23.0%</td>
+<td>33.1%</td>
+<td class="negative">-3.3%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=SHAK">TV</a></td>
+</tr>
+<tr>
+<td>CMG</td>
+<td>Chipotle Mexican Grill</td>
+<td>Restaurants</td>
+<td>3</td>
+<td>N/A</td>
+<td>7.1%</td>
+<td>19.8%</td>
+<td>13.0%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=CMG">TV</a></td>
+</tr>
+<tr>
+<td>MRSH</td>
+<td>Marsh</td>
+<td>Insurance Brokers</td>
+<td>4</td>
+<td>N/A</td>
+<td>21.4%</td>
+<td>28.0%</td>
+<td>19.1%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=MRSH">TV</a></td>
+</tr>
+<tr>
+<td>AJG</td>
+<td>Arthur J. Gallagher</td>
+<td>Insurance Brokers</td>
+<td>4</td>
+<td>N/A</td>
+<td>17.8%</td>
+<td>31.9%</td>
+<td>18.6%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=AJG">TV</a></td>
+</tr>
+<tr>
+<td>BWIN</td>
+<td>Baldwin Insurance Group</td>
+<td>Insurance Brokers</td>
+<td>4</td>
+<td>N/A</td>
+<td>14.2%</td>
+<td>77.9%</td>
+<td>24.5%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=BWIN">TV</a></td>
+</tr>
+<tr>
+<td>BRO</td>
+<td>Brown &amp; Brown</td>
+<td>Insurance Brokers</td>
+<td>4</td>
+<td>N/A</td>
+<td>13.9%</td>
+<td>26.7%</td>
+<td class="negative">-4.1%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=BRO">TV</a></td>
+</tr>
+<tr>
+<td>ARX</td>
+<td>Accelerant Holdings</td>
+<td>Insurance Brokers</td>
+<td>4</td>
+<td>N/A</td>
+<td>0.8%</td>
+<td>53.5%</td>
+<td>32.9%</td>
+<td>Constructive</td>
+<td>Top-ranked in industry</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=ARX">TV</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="technical-screen-matches">Technical Screen Matches</h2>
+<p>These are technical screen matches from existing signal files. They are not trade recommendations. Trigger, stop, ATR, liquidity, reward/risk, and event risk still require separate validation until those inputs are available.</p>
+<p>Model Screen Score is weighted by signal count, industry rank, freshness, and setup type. It is not a probability of profit, expected return, or suitability rating. Industry cap: max 3 candidates per industry.</p>
+<p><em>Signal glossary: <strong>Momentum Pullback</strong> = stock in an uptrend that has pulled back 10–30% and shows re-entry conditions. <strong>MA Compression</strong> = short- and long-term moving averages converging, often preceding a directional move. <strong>Three-Day Up/Down</strong> = three consecutive closes in the same direction. <strong>New 52Wk High/Low</strong> = price reached a new annual extreme.</em></p>
+<p><em>Chart: <strong>TV</strong> = TradingView chart (opens in browser); <strong>PDF</strong> = local chart file (if downloaded).</em></p>
+<h3 id="bullish-technical-screen-matches">Bullish Technical Screen Matches</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Ticker</th>
+<th>Industry</th>
+<th>Setups</th>
+<th>Close</th>
+<th>Industry Rank</th>
+<th>Signal Count</th>
+<th>Model Screen Score</th>
+<th>Reason</th>
+<th>Chart</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TXNM</td>
+<td>Utilities - Regulated Electric</td>
+<td>MA Compression; New 52Wk High; Three-Day Up</td>
+<td>59.21</td>
+<td>10</td>
+<td>3</td>
+<td>105</td>
+<td>Multi-signal; top industry breakout</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=TXNM">TV</a></td>
+</tr>
+<tr>
+<td>XEL</td>
+<td>Utilities - Regulated Electric</td>
+<td>MA Compression; New 52Wk High; Three-Day Up</td>
+<td>82.41</td>
+<td>10</td>
+<td>3</td>
+<td>105</td>
+<td>Multi-signal; top industry breakout</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=XEL">TV</a></td>
+</tr>
+<tr>
+<td>PG</td>
+<td>Household &amp; Personal Products</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>175.15</td>
+<td>2</td>
+<td>2</td>
+<td>100</td>
+<td>Multi-signal; top industry breakout</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=PG">TV</a></td>
+</tr>
+<tr>
+<td>AMRX</td>
+<td>Drug Manufacturers - Specialty &amp; Generic</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>23.46</td>
+<td>5</td>
+<td>2</td>
+<td>93</td>
+<td>Multi-signal; top industry breakout</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=AMRX">TV</a></td>
+</tr>
+<tr>
+<td>ELAN</td>
+<td>Drug Manufacturers - Specialty &amp; Generic</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>27.27</td>
+<td>5</td>
+<td>2</td>
+<td>93</td>
+<td>Multi-signal; top industry breakout</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=ELAN">TV</a></td>
+</tr>
+<tr>
+<td>CCEP</td>
+<td>Beverages - Non-Alcoholic</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>121.00</td>
+<td>7</td>
+<td>2</td>
+<td>93</td>
+<td>Multi-signal; top industry breakout</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=CCEP">TV</a></td>
+</tr>
+<tr>
+<td>AHR</td>
+<td>REIT - Healthcare Facilities</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>60.65</td>
+<td>9</td>
+<td>2</td>
+<td>85</td>
+<td>Multi-signal; top industry breakout</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=AHR">TV</a></td>
+</tr>
+<tr>
+<td>OGE</td>
+<td>Utilities - Regulated Electric</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>52.09</td>
+<td>10</td>
+<td>2</td>
+<td>85</td>
+<td>Multi-signal; top industry breakout</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=OGE">TV</a></td>
+</tr>
+<tr>
+<td>SHO</td>
+<td>REIT - Hotel &amp; Motel</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>13.28</td>
+<td>11</td>
+<td>2</td>
+<td>85</td>
+<td>Multi-signal; new-high strength</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=SHO">TV</a></td>
+</tr>
+<tr>
+<td>LTH</td>
+<td>Leisure</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>49.62</td>
+<td>13</td>
+<td>2</td>
+<td>85</td>
+<td>Multi-signal; new-high strength</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=LTH">TV</a></td>
+</tr>
+<tr>
+<td>UPS</td>
+<td>Integrated Freight &amp; Logistics</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>119.13</td>
+<td>14</td>
+<td>2</td>
+<td>85</td>
+<td>Multi-signal; new-high strength</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=UPS">TV</a></td>
+</tr>
+<tr>
+<td>GMAB</td>
+<td>Biotechnology</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>59.94</td>
+<td>16</td>
+<td>2</td>
+<td>77</td>
+<td>Multi-signal; new-high strength</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=GMAB">TV</a></td>
+</tr>
+<tr>
+<td>ROIV</td>
+<td>Biotechnology</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>47.19</td>
+<td>16</td>
+<td>2</td>
+<td>77</td>
+<td>Multi-signal; new-high strength</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=ROIV">TV</a></td>
+</tr>
+<tr>
+<td>RPRX</td>
+<td>Biotechnology</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>72.30</td>
+<td>16</td>
+<td>2</td>
+<td>77</td>
+<td>Multi-signal; new-high strength</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=RPRX">TV</a></td>
+</tr>
+<tr>
+<td>NTSK</td>
+<td>Software - Infrastructure</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>37.03</td>
+<td>22</td>
+<td>2</td>
+<td>77</td>
+<td>Multi-signal; new-high strength</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=NTSK">TV</a></td>
+</tr>
+<tr>
+<td>ULCC</td>
+<td>Airlines</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>8.58</td>
+<td>26</td>
+<td>2</td>
+<td>70</td>
+<td>Multi-signal; new-high strength</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=ULCC">TV</a></td>
+</tr>
+<tr>
+<td>PCOR</td>
+<td>Software - Application</td>
+<td>New 52Wk High; Three-Day Up</td>
+<td>81.31</td>
+<td>45</td>
+<td>2</td>
+<td>65</td>
+<td>Multi-signal; new-high strength</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=PCOR">TV</a></td>
+</tr>
+<tr>
+<td>CHD</td>
+<td>Household &amp; Personal Products</td>
+<td>Three-Day Up</td>
+<td>113.48</td>
+<td>2</td>
+<td>1</td>
+<td>55</td>
+<td>Single-signal; top industry setup</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=CHD">TV</a></td>
+</tr>
+<tr>
+<td>MCD</td>
+<td>Restaurants</td>
+<td>Three-Day Up</td>
+<td>281.00</td>
+<td>3</td>
+<td>1</td>
+<td>55</td>
+<td>Single-signal; top industry setup</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=MCD">TV</a></td>
+</tr>
+<tr>
+<td>YUM</td>
+<td>Restaurants</td>
+<td>Three-Day Up</td>
+<td>166.93</td>
+<td>3</td>
+<td>1</td>
+<td>55</td>
+<td>Single-signal; top industry setup</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=YUM">TV</a></td>
+</tr>
+<tr>
+<td>HLN</td>
+<td>Drug Manufacturers - Specialty &amp; Generic</td>
+<td>MA Compression</td>
+<td>9.49</td>
+<td>5</td>
+<td>1</td>
+<td>53</td>
+<td>Single-signal; top industry setup</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=HLN">TV</a></td>
+</tr>
+<tr>
+<td>VTR</td>
+<td>REIT - Healthcare Facilities</td>
+<td>Momentum Pullback</td>
+<td>88.89</td>
+<td>9</td>
+<td>1</td>
+<td>50</td>
+<td>Single-signal; top industry pullback</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=VTR">TV</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="bearish-technical-screen-matches">Bearish Technical Screen Matches</h3>
+<p><em>Bearish setups — stocks making new lows or showing persistent downside patterns. Validate carefully before acting.</em></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Ticker</th>
+<th>Industry</th>
+<th>Setups</th>
+<th>Close</th>
+<th>Industry Rank</th>
+<th>Signal Count</th>
+<th>Model Screen Score</th>
+<th>Reason</th>
+<th>Chart</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COIN</td>
+<td>Financial Data &amp; Stock Exchanges</td>
+<td>New 52Wk Low; Three-Day Down</td>
+<td>97.38</td>
+<td>19</td>
+<td>2</td>
+<td>47</td>
+<td>Multi-signal; new-low weakness</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=COIN">TV</a></td>
+</tr>
+<tr>
+<td>HTZ</td>
+<td>Rental &amp; Leasing Services</td>
+<td>New 52Wk Low; Three-Day Down</td>
+<td>1.03</td>
+<td>21</td>
+<td>2</td>
+<td>47</td>
+<td>Multi-signal; new-low weakness</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=HTZ">TV</a></td>
+</tr>
+<tr>
+<td>FLO</td>
+<td>Packaged Foods</td>
+<td>New 52Wk Low; Three-Day Down</td>
+<td>4.46</td>
+<td>24</td>
+<td>2</td>
+<td>47</td>
+<td>Multi-signal; new-low weakness</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=FLO">TV</a></td>
+</tr>
+<tr>
+<td>TKC</td>
+<td>Telecom Services</td>
+<td>New 52Wk Low; Three-Day Down</td>
+<td>4.28</td>
+<td>38</td>
+<td>2</td>
+<td>40</td>
+<td>Multi-signal; new-low weakness</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=TKC">TV</a></td>
+</tr>
+<tr>
+<td>PONY</td>
+<td>Information Technology Services</td>
+<td>New 52Wk Low; Three-Day Down</td>
+<td>3.20</td>
+<td>43</td>
+<td>2</td>
+<td>35</td>
+<td>Multi-signal; new-low weakness</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=PONY">TV</a></td>
+</tr>
+<tr>
+<td>VRRM</td>
+<td>Information Technology Services</td>
+<td>New 52Wk Low; Three-Day Down</td>
+<td>1.39</td>
+<td>43</td>
+<td>2</td>
+<td>35</td>
+<td>Multi-signal; new-low weakness</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=VRRM">TV</a></td>
+</tr>
+<tr>
+<td>MSTR</td>
+<td>Software - Application</td>
+<td>New 52Wk Low; Three-Day Down</td>
+<td>70.96</td>
+<td>45</td>
+<td>2</td>
+<td>35</td>
+<td>Multi-signal; new-low weakness</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=MSTR">TV</a></td>
+</tr>
+<tr>
+<td>FHB</td>
+<td>Banks - Regional</td>
+<td>New 52Wk Low; Three-Day Down</td>
+<td>22.33</td>
+<td>67</td>
+<td>2</td>
+<td>25</td>
+<td>Multi-signal; new-low weakness</td>
+<td><a href="https://www.tradingview.com/chart/?symbol=FHB">TV</a></td>
+</tr>
+</tbody>
+</table></div>
+<details>
+<summary><strong>How To Use This Report / What This Report Is Not</strong></summary>
+
+<p><strong>How To Use This Report</strong></p>
+<div class="table-scroll"><table><thead><tr><th>Use</th><th>Purpose</th></tr></thead><tbody><tr><td>Market map</td><td>Start with breadth, regime, risk warnings, and what changed since the prior report.</td></tr><tr><td>Industry scan</td><td>Use leading, deteriorating, rising, and declining industries to focus research.</td></tr><tr><td>Research queue</td><td>Treat long-term candidates as names for deeper fundamental, valuation, and chart review.</td></tr><tr><td>Technical review</td><td>Treat bullish and bearish screen matches as watchlist inputs that require independent trigger, stop, liquidity, and event-risk checks.</td></tr><tr><td>Source follow-up</td><td>Use chart links and source files to verify raw inputs before relying on any row.</td></tr></tbody></table></div>
+
+<p><strong>What This Report Is Not</strong></p>
+<div class="table-scroll"><table><thead><tr><th>Not</th><th>Meaning</th></tr></thead><tbody><tr><td>Investment advice</td><td>The report does not evaluate personal objectives, risk tolerance, tax situation, account type, or suitability.</td></tr><tr><td>Buy/sell recommendation</td><td>Named tickers are research candidates or screen matches, not recommendations to transact.</td></tr><tr><td>Price target</td><td>The report does not provide fair value estimates, targets, or expected returns.</td></tr><tr><td>Trade plan</td><td>Trigger, stop, sizing, reward/risk, liquidity, and event-risk review remain separate user work.</td></tr><tr><td>Performance claim</td><td>Model Screen Score is not validated historical performance or a forecast of future results.</td></tr></tbody></table></div>
+
+</details>
+
+<h2 id="methodology-and-score-notes">Methodology And Score Notes</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Version</td>
+<td>Daily Report Methodology v1</td>
+</tr>
+<tr>
+<td>Model Screen Score</td>
+<td>Screen-fit rank based on signal count, industry rank, freshness, and setup type.</td>
+</tr>
+<tr>
+<td>Not predictive proof</td>
+<td>The score is not expected return, probability of profit, historical validation, or suitability analysis.</td>
+</tr>
+<tr>
+<td>Industry ranks</td>
+<td>Composite industry ranks use existing daily ranking outputs and historical rank columns when available.</td>
+</tr>
+<tr>
+<td>Research candidates</td>
+<td>Long-term rows are research candidates from ranked stocks and leading industries, with historical returns labeled as historical only.</td>
+</tr>
+<tr>
+<td>Technical matches</td>
+<td>Bullish and bearish rows are screen matches requiring independent chart, trigger, stop, liquidity, and event-risk review.</td>
+</tr>
+</tbody>
+</table></div>
+<details>
+<summary><strong>Source Files</strong></summary>
+
+<div class="table-scroll"><table><thead><tr><th>Source</th><th>Status</th><th>Rows</th><th>Path</th></tr></thead><tbody><tr><td>Market breadth</td><td>present</td><td>1254</td><td>breadth_20261203.csv</td></tr><tr><td>Industry composite rankings</td><td>present</td><td>87</td><td>all_industry_composite_20261203.csv</td></tr><tr><td>Top ranked stocks</td><td>present</td><td>116</td><td>top_ranked_composite_20261203.csv</td></tr><tr><td>All ranked stocks</td><td>present</td><td>1308</td><td>all_stocks_composite_sorted_20261203.csv</td></tr><tr><td>Top momentum pullbacks</td><td>present</td><td>1460</td><td>top_momentum_pullbacks_20261203.csv</td></tr><tr><td>MA compression</td><td>present</td><td>1460</td><td>ma_compression_stocks_20261203.csv</td></tr><tr><td>Three-day up/down</td><td>present</td><td>197</td><td>three_day_up_down_stocks_20261203.csv</td></tr><tr><td>New 52-week members</td><td>present</td><td>78</td><td>breadth_new_52wk_members_20261203.csv</td></tr></tbody></table></div>
+
+</details>
+<div style="margin-top:48px;padding:20px 24px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;text-align:center;">
+  <strong style="color:#1e3a5f;">Get this market breadth and sector rotation report every trading day.</strong><br>
+  <span style="display:inline-block;margin-top:4px;color:#374151;font-size:14px;">Market regime, industry leadership, risk warnings, and technical screens delivered to your inbox.</span><br>
+  <a href="https://breadth-and-rotation.beehiiv.com/subscribe" style="display:inline-block;margin-top:8px;padding:8px 20px;background:#1d4ed8;color:#fff;text-decoration:none;font-size:14px;font-weight:600;border-radius:6px;">Subscribe free &rarr;</a>
+  <div style="margin-top:10px;color:#6b7280;font-size:12px;">Know someone who tracks market breadth or sector rotation? Forward this report to them.</div>
+</div>
+<hr style="margin-top:32px;border:none;border-top:1px solid #d9e2ec;">
+<p style="font-size:11px;color:#6b7280;margin:12px 0 24px;">This report is generated from automated technical screens and is for informational and research purposes only. It is not investment advice, a solicitation, or a recommendation to buy or sell any security. Past performance is not indicative of future results. You are solely responsible for your own investment decisions. Consult a licensed financial advisor before acting on any information herein.</p>
+<div id="panel-overlay" class="side-panel-overlay" onclick="closeAllPanels()"></div>
+<script>
+var _openId = null;
+function openPanel(id) {
+  if (_openId && _openId !== id) document.getElementById(_openId).classList.remove('open');
+  _openId = id;
+  document.getElementById(id).classList.add('open');
+  document.getElementById('panel-overlay').classList.add('open');
+}
+function closeAllPanels() {
+  if (_openId) document.getElementById(_openId).classList.remove('open');
+  _openId = null;
+  document.getElementById('panel-overlay').classList.remove('open');
+}
+document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeAllPanels(); });
+</script>
+</body>
+</html>
