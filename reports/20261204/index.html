@@ -194,7 +194,7 @@
 
 <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 14px;margin:12px 0;font-size:12px;color:#664d03;"><strong>Disclaimer:</strong> This report is generated from automated technical screens and is for informational and research purposes only. It is not investment advice, a solicitation, or a recommendation to buy or sell any security. Past performance is not indicative of future results. You are solely responsible for your own investment decisions. Consult a licensed financial advisor before acting on any information herein.</div>
 
-<div style="background:#eef6ff;border:1px solid #bfdbfe;border-radius:6px;padding:10px 14px;margin:12px 0;font-size:12px;color:#1e3a8a;"><strong>Data note:</strong> Data is as of the December 4, 2026 market close unless otherwise noted. Prices, signals, liquidity, and rankings may be stale and should be refreshed before any use. Version 1 uses local CSV outputs from the existing stock universe and technical screens; fundamentals, valuation, earnings dates, tax considerations, account constraints, and personal suitability are not evaluated. Trading and investing involve risk, including loss of principal. Technical screens can be wrong, delayed, incomplete, or unsuitable for your objectives, time horizon, account type, or risk tolerance. <strong>Published:</strong> 2026-12-06 21:24 ET.</div>
+<div style="background:#eef6ff;border:1px solid #bfdbfe;border-radius:6px;padding:10px 14px;margin:12px 0;font-size:12px;color:#1e3a8a;"><strong>Data note:</strong> Data is as of the December 4, 2026 market close unless otherwise noted. Prices, signals, liquidity, and rankings may be stale and should be refreshed before any use. Version 1 uses local CSV outputs from the existing stock universe and technical screens; fundamentals, valuation, earnings dates, tax considerations, account constraints, and personal suitability are not evaluated. Trading and investing involve risk, including loss of principal. Technical screens can be wrong, delayed, incomplete, or unsuitable for your objectives, time horizon, account type, or risk tolerance. <strong>Published:</strong> 2026-12-04 (updated 2026-12-06).</div>
 
 <h2 id="todays-read">Today's Read</h2>
 <div class="table-scroll"><table>
@@ -1880,7 +1880,7 @@ New multi-signal short setups: BANC, BULL, CNM.</p>
 </tr>
 </tbody>
 </table></div>
-<p>The early-move screen was inspired by James Muninn’s research on how Martin Luk and Qullamaggie track emerging themes. <a href="https://x.com/Muninn/status/2128860406135337299">Read Muninn’s original post on X</a>.</p>
+<p>The early-move screen uses the scan described in James Muninn’s article on how Martin Luk and Qullamaggie track emerging themes. The implementation and backtest results are my own. <a href="https://x.com/Muninn/status/2128860406135337299">Read Muninn’s original post on X</a>.</p>
 <h2 id="leading-industries">Leading Industries</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -2918,6 +2918,14 @@ New multi-signal short setups: BANC, BULL, CNM.</p>
 <tr>
 <td>Industry ranks</td>
 <td>Composite industry ranks use existing daily ranking outputs and historical rank columns when available.</td>
+</tr>
+<tr>
+<td>Short-Term Industry Ranking</td>
+<td>70% momentum and 30% breadth. Momentum weights industry mean-return percentiles over 5, 10, and 20 sessions at 30%, 40%, and 30%. Breadth averages the shares of members with positive 5- and 10-session returns.</td>
+</tr>
+<tr>
+<td>Theme Watch</td>
+<td>At least three stocks from the prior session’s ranked industry basket must pass. Qualifiers gained at least 4% in three sessions, closed above SMA21, and averaged at least $100M in daily dollar volume over the prior 20 sessions. Tickers are ordered by three-session return. <a href="https://x.com/Muninn/status/2128860406135337299">Read Muninn’s original post on X</a>. In my 2024–2026 historical replay, 196 of 795 eligible $100M alert episodes were followed by a composite top-five entry within 36 trading sessions (24.7%). The calculation used complete 36-session forward windows and excluded industries already in the top five at the alert.</td>
 </tr>
 <tr>
 <td>Research candidates</td>
