@@ -136,6 +136,12 @@
         padding: 6px 5px;
         text-align: left;
       }
+      :is(#leading-industries, #deteriorating-industries) + .has-column-toggle:not(.show-all-columns) [data-label="Industry"] {
+        width: 46%;
+        overflow-wrap: normal;
+      }
+      :is(#leading-industries, #deteriorating-industries) + .has-column-toggle:not(.show-all-columns) [data-label="Rank"] { width: 13%; }
+      :is(#leading-industries, #deteriorating-industries) + .has-column-toggle:not(.show-all-columns) [data-label="20D"] { width: 16%; }
       .show-all-columns .mobile-wide { min-width: max-content; }
       .show-all-columns .mobile-wide :is(th, td) { max-width: 240px; }
 
