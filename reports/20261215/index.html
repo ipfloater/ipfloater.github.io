@@ -1,0 +1,3023 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Compass: Market Breadth and Sector Rotation Report - December 15, 2026</title>
+  <meta name="description" content="Daily market breadth and sector rotation report for active investors: market regime, industry leadership, risk warnings, and technical screen matches.">
+  <style>
+    body {
+      color: #1f2933;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+      margin: 0 auto;
+      max-width: 1180px;
+      padding: 32px 20px;
+    }
+    :root { --sticky-title-height: 58px; }
+    h1, h2, h3 { color: #111827; line-height: 1.2; }
+    h2, h3 { scroll-margin-top: 150px; }
+    h1 {
+      background: #ffffff;
+      border-bottom: 1px solid #d9e2ec;
+      margin: 0;
+      padding: 12px 0;
+      position: sticky;
+      top: 0;
+      z-index: 11;
+    }
+    nav {
+      background: #f3f6f9;
+      border: 1px solid #d9e2ec;
+      border-radius: 6px;
+      font-size: 13px;
+      line-height: 2;
+      margin: 14px 0 28px;
+      padding: 10px 14px;
+      position: sticky;
+      top: var(--sticky-title-height);
+      z-index: 10;
+    }
+    nav strong { color: #111827; }
+    table {
+      border-collapse: collapse;
+      margin: 16px 0 28px;
+      table-layout: auto;
+      width: 100%;
+    }
+    th, td {
+      border: 1px solid #d9e2ec;
+      font-size: 13px;
+      padding: 6px 8px;
+      text-align: left;
+      overflow-wrap: anywhere;
+      vertical-align: top;
+      white-space: normal;
+    }
+    th:nth-child(n+4), td:nth-child(n+4) {
+      text-align: right;
+      white-space: nowrap;
+    }
+    th:first-child, td:first-child {
+      overflow-wrap: normal;
+      white-space: nowrap;
+      word-break: keep-all;
+    }
+    th { background: #f3f6f9; font-weight: 600; }
+    tr:nth-child(even) td { background: #fafbfc; }
+    .positive { color: #047857; font-weight: 600; }
+    .negative { color: #b91c1c; font-weight: 600; }
+    .mobile-column-toggle { display: none; }
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    img[src="theme-watch-heatmap.png"] { display: block; max-width: 100%; height: auto; }
+    .warning-callout {
+      background: #fff7ed;
+      border: 1px solid #fdba74;
+      border-left: 4px solid #ea580c;
+      border-radius: 6px;
+      margin: 14px 0 28px;
+      padding: 10px 16px;
+    }
+    .warning-callout ul { margin-bottom: 0; }
+    code {
+      background: #f3f6f9;
+      border-radius: 4px;
+      padding: 2px 4px;
+    }
+    a { color: #1d4ed8; }
+    @media print {
+      body {
+        max-width: none;
+        padding: 12px;
+      }
+      th, td {
+        font-size: 10px;
+        padding: 4px 5px;
+      }
+    }
+    @media (max-width: 760px) {
+      h1, nav {
+        position: static;
+      }
+      h2, h3 {
+        scroll-margin-top: 24px;
+      }
+      .table-scroll th, .table-scroll td {
+        white-space: normal;
+        overflow-wrap: break-word;
+      }
+      .report-item-table { table-layout: fixed; }
+      .report-item-table :is(th, td):first-child {
+        width: 34%;
+        overflow-wrap: normal;
+      }
+      .theme-watch-table { table-layout: fixed; }
+      .theme-watch-table th, .theme-watch-table td { padding: 6px 5px; text-align: left; }
+      .theme-watch-table th:nth-child(1) { width: 29%; }
+      .theme-watch-table th:nth-child(2) { width: 16%; }
+      .theme-watch-table th:nth-child(3) { width: 33%; }
+      .theme-watch-table th:nth-child(4) { width: 22%; }
+      .mobile-column-toggle {
+        display: inline-block;
+        margin: 0 0 6px;
+        padding: 5px 9px;
+        min-height: 32px;
+        color: #1d4ed8;
+        background: #f5f8fb;
+        border: 1px solid #d9e2ec;
+        border-radius: 5px;
+        font: inherit;
+        cursor: pointer;
+      }
+      .table-scroll.has-column-toggle table { margin-top: 2px; }
+      .has-column-toggle:not(.show-all-columns) .mobile-wide { table-layout: fixed; }
+      .has-column-toggle:not(.show-all-columns) .mobile-wide .mobile-extra { display: none; }
+      .has-column-toggle:not(.show-all-columns) .mobile-wide :is(th, td) {
+        padding: 6px 5px;
+        text-align: left;
+      }
+      :is(#leading-industries, #deteriorating-industries) + .has-column-toggle:not(.show-all-columns) [data-label="Industry"] {
+        width: 46%;
+        overflow-wrap: normal;
+      }
+      :is(#leading-industries, #deteriorating-industries) + .has-column-toggle:not(.show-all-columns) [data-label="Rank"] { width: 13%; }
+      :is(#leading-industries, #deteriorating-industries) + .has-column-toggle:not(.show-all-columns) [data-label="20D"] { width: 16%; }
+      .show-all-columns .mobile-wide { min-width: max-content; }
+      .show-all-columns .mobile-wide :is(th, td) { max-width: 240px; }
+
+    }
+    .leading-keywords {
+      background: #f8fafc;
+      border-left: 3px solid #3b82f6;
+      border-radius: 4px;
+      font-size: 0.85em;
+      line-height: 1.9;
+      margin: -8px 0 16px;
+      padding: 8px 12px;
+    }
+    .open-panel-btn {
+      background: #1d4ed8;
+      border: none;
+      border-radius: 6px;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.85em;
+      font-weight: 600;
+      margin: 6px 0 12px;
+      padding: 6px 14px;
+    }
+    .open-panel-btn:hover { background: #1e40af; }
+    .side-panel-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.25);
+      z-index: 99;
+    }
+    .side-panel-overlay.open { display: block; }
+    .side-panel {
+      background: #fff;
+      box-shadow: -4px 0 28px rgba(0,0,0,0.18);
+      box-sizing: border-box;
+      height: 100vh;
+      max-width: 92vw;
+      overflow-y: auto;
+      padding: 0 24px 32px;
+      position: fixed;
+      right: -520px;
+      top: 0;
+      transition: right 0.25s ease;
+      width: 500px;
+      z-index: 100;
+    }
+    .side-panel.open { right: 0; }
+    .side-panel-header {
+      align-items: center;
+      background: #fff;
+      border-bottom: 1px solid #e5e7eb;
+      display: flex;
+      justify-content: space-between;
+      margin: 0 -24px 16px;
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
+    .side-panel-header h3 { font-size: 1em; margin: 0; color: #111827; }
+    .side-panel-close {
+      background: #f3f4f6;
+      border: none;
+      border-radius: 6px;
+      color: #374151;
+      cursor: pointer;
+      font-size: 0.85em;
+      font-weight: 600;
+      padding: 5px 12px;
+      white-space: nowrap;
+    }
+    .side-panel-close:hover { background: #e5e7eb; }
+    .side-panel h4 { color: #1d4ed8; font-size: 0.95em; margin: 20px 0 4px; }
+    .side-panel p { color: #374151; font-size: 0.875em; margin: 5px 0; }
+    .sortable-industry-table { max-height: 440px; overflow: auto; }
+    .sortable-industry-table th { position: sticky; top: 0; background: #f3f6f9; }
+    .sortable-industry-table button { font: inherit; color: inherit; cursor: pointer; }
+    .sortable-industry-table [aria-sort="ascending"] button::after { content: " ↑"; }
+    .sortable-industry-table [aria-sort="descending"] button::after { content: " ↓"; }
+    .side-panel hr { border: none; border-top: 1px solid #e5e7eb; margin: 16px 0; }
+  </style>
+</head>
+<body>
+<h1 id="market-compass-december-15-2026">Market Compass — December 15, 2026</h1>
+<nav><strong>Today's Snapshot:</strong> <a href="#todays-read">Today's Read</a> &nbsp;·&nbsp; <a href="#market-regime">Market Regime</a> &nbsp;·&nbsp; <a href="#risk-warnings">Risk Warnings</a> &nbsp;·&nbsp; <a href="#what-changed-since-prior-report">What Changed</a><br><strong>Sectors &amp; Setups:</strong> <a href="#research-review-checklist">Action Checklist</a> &nbsp;·&nbsp; <a href="#top-industry-moves">Industry Moves</a> &nbsp;·&nbsp; <a href="#short-term-industry-ranking">Short-Term Industry Ranking</a> &nbsp;·&nbsp; <a href="#theme-watch">Theme Watch</a> &nbsp;·&nbsp; <a href="#leading-industries">Leading Industries</a> &nbsp;·&nbsp; <a href="#long-term-research-candidates">Research Candidates</a> &nbsp;·&nbsp; <a href="#technical-screen-matches">Technical Screens</a></nav>
+
+<p><em>A daily market breadth and sector rotation report for active investors</em></p>
+<div style="margin:16px 0 24px;padding:14px 18px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;">
+<strong>Get this market breadth and sector rotation report every trading day.</strong><br>
+<a href="https://breadth-and-rotation.beehiiv.com/subscribe">Subscribe free</a> to receive market regime, industry leadership, risk warnings, and technical screens in your inbox.
+<div style="margin-top:8px;font-size:0.9em;color:#4b5563;">Know someone who tracks market breadth or sector rotation? Forward this report to them.</div>
+</div>
+
+<div style="background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 14px;margin:12px 0;font-size:12px;color:#664d03;"><strong>Disclaimer:</strong> This report is generated from automated technical screens and is for informational and research purposes only. It is not investment advice, a solicitation, or a recommendation to buy or sell any security. Past performance is not indicative of future results. You are solely responsible for your own investment decisions. Consult a licensed financial advisor before acting on any information herein.</div>
+
+<div style="background:#eef6ff;border:1px solid #bfdbfe;border-radius:6px;padding:10px 14px;margin:12px 0;font-size:12px;color:#1e3a8a;"><strong>Data note:</strong> Data is as of the December 15, 2026 market close unless otherwise noted. Prices, signals, liquidity, and rankings may be stale and should be refreshed before any use. Version 1 uses local CSV outputs from the existing stock universe and technical screens; fundamentals, valuation, earnings dates, tax considerations, account constraints, and personal suitability are not evaluated. Trading and investing involve risk, including loss of principal. Technical screens can be wrong, delayed, incomplete, or unsuitable for your objectives, time horizon, account type, or risk tolerance. <strong>Published:</strong> 2026-12-15 17:42 ET.</div>
+
+<h2 id="todays-read">Today's Read</h2>
+<div class="table-scroll"><table class="report-item-table">
+<thead>
+<tr>
+<th>Item</th>
+<th>Read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Regime downgraded</strong></td>
+<td><strong>Defensive → Washout</strong></td>
+</tr>
+<tr>
+<td>Regime</td>
+<td>Washout</td>
+</tr>
+<tr>
+<td>Risk posture</td>
+<td>Defensive</td>
+</tr>
+<tr>
+<td>Universe</td>
+<td>1,306 stocks tracked · 6 new 52-week highs · 30 active swing setups</td>
+</tr>
+<tr>
+<td>Breadth</td>
+<td>only 25.0% of tracked stocks are above SMA50, new lows exceed new highs (150 vs 6), McClellan oscillator (breadth momentum) is negative at -79.3</td>
+</tr>
+<tr>
+<td>Leadership</td>
+<td>Advertising Agencies, REIT - Healthcare Facilities, and REIT - Residential</td>
+</tr>
+<tr>
+<td>Weakest groups</td>
+<td>Other Industrial Metals &amp; Mining, Solar, and Copper</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Use this report to prioritize research and chart review; validate entries, stops, liquidity, earnings, and risk before acting.</em></p>
+<h2 id="investor-read">Investor Read</h2>
+<div class="table-scroll"><table class="report-item-table">
+<thead>
+<tr>
+<th>Item</th>
+<th>Read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary read</td>
+<td>Washout regime with Defensive risk posture.</td>
+</tr>
+<tr>
+<td>Research queue</td>
+<td>APP, MGNI, EVC, OMC, TTD</td>
+</tr>
+<tr>
+<td>Leadership focus</td>
+<td>Advertising Agencies, REIT - Healthcare Facilities, and REIT - Residential</td>
+</tr>
+<tr>
+<td>Caution list</td>
+<td>Other Industrial Metals &amp; Mining, Solar, and Copper</td>
+</tr>
+<tr>
+<td>Review prompt</td>
+<td>Check extension risk, chart location, fundamentals, valuation, and earnings before using any research row.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="trader-read">Trader Read</h2>
+<div class="table-scroll"><table class="report-item-table">
+<thead>
+<tr>
+<th>Item</th>
+<th>Read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary read</td>
+<td>5 active risk warnings; use screen output as watchlist input only.</td>
+</tr>
+<tr>
+<td>Bullish screens</td>
+<td>AMC, RLAY, VRDN, TAC, CTRE</td>
+</tr>
+<tr>
+<td>Bearish screens</td>
+<td>HIMS, GIS, AI, COIN, XRAY</td>
+</tr>
+<tr>
+<td>Alerts / levels</td>
+<td>Automated trigger, stop, ATR, liquidity, reward/risk, and event-risk levels are pending future enrichment.</td>
+</tr>
+<tr>
+<td>Review prompt</td>
+<td>Open the linked chart, define trigger and invalidation, then check liquidity and event risk independently.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="market-regime">Market Regime</h2>
+<p>Risk Posture: <strong>Defensive</strong> — screen backdrop favors caution; require independent risk review before new exposure</p>
+<p>Metric context: McClellan below -50 = elevated selling pressure; below -100 = washout territory. Range Expansion = share of stocks with daily range above their 20-day average. Signal Density = share of tracked names appearing in signal screens.</p>
+<div class="table-scroll"><table class="mobile-wide">
+<thead>
+<tr>
+<th data-label="Breadth Date">Breadth Date</th>
+<th data-label="% &gt; SMA50">% &gt; SMA50</th>
+<th data-label="% &gt; SMA200">% &gt; SMA200</th>
+<th class="mobile-extra" data-label="New Highs">New Highs</th>
+<th class="mobile-extra" data-label="New Lows">New Lows</th>
+<th data-label="McClellan">McClellan</th>
+<th class="mobile-extra" data-label="Median Range">Median Range</th>
+<th class="mobile-extra" data-label="Avg Range">Avg Range</th>
+<th class="mobile-extra" data-label="Median ATR14">Median ATR14</th>
+<th class="mobile-extra" data-label="Range Expansion">Range Expansion</th>
+<th class="mobile-extra" data-label="Signal Density">Signal Density</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Breadth Date">2026-12-15</td>
+<td data-label="% &gt; SMA50">25.0%</td>
+<td data-label="% &gt; SMA200">33.5%</td>
+<td class="mobile-extra" data-label="New Highs">6</td>
+<td class="mobile-extra" data-label="New Lows">150</td>
+<td class="negative" data-label="McClellan">-79.3</td>
+<td class="mobile-extra" data-label="Median Range">3.5%</td>
+<td class="mobile-extra" data-label="Avg Range">4.2%</td>
+<td class="mobile-extra" data-label="Median ATR14">4.2%</td>
+<td class="mobile-extra" data-label="Range Expansion">39.0%</td>
+<td class="mobile-extra" data-label="Signal Density">1.1%</td>
+</tr>
+</tbody>
+</table></div>
+<p><img src="breadth_20261215.png" alt="Breadth Chart" style="max-width:1000px;width:100%;"></p>
+<h2 id="risk-warnings">Risk Warnings</h2>
+<div class="warning-callout">
+<ul>
+<li>Less than half of tracked stocks are above SMA50.</li>
+<li>New 52-week lows exceed new highs (150 lows vs 6 highs).</li>
+<li>McClellan oscillator is negative (-79.3).</li>
+<li>Qualified momentum pullbacks are sparse (6).</li>
+<li>Three-day downside patterns are elevated (270).</li>
+</ul>
+</div>
+
+<h2 id="screen-quality-warnings">Screen Quality Warnings</h2>
+<div class="warning-callout">
+<ul>
+<li>Missing ETF mapping for industry rows: Advertising Agencies, Agricultural Inputs, Chemicals, Drug Manufacturers - Specialty & Generic, Entertainment.</li>
+<li>Missing market cap for research candidates: APP, MGNI, EVC, OMC, TTD, AHR, HR, SBRA.</li>
+<li>Extreme historical returns may require split/data sanity review: EVC.</li>
+</ul>
+</div>
+
+<h2 id="what-changed-since-prior-report">What Changed Since Prior Report</h2>
+<p><strong>Regime downgraded: Defensive → Washout</strong></p>
+<p>Prior comparison date: December 14, 2026</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Prior</th>
+<th>Current</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Regime</td>
+<td>Defensive</td>
+<td>Washout</td>
+<td>changed</td>
+</tr>
+<tr>
+<td>Risk Posture</td>
+<td>Defensive</td>
+<td>Defensive</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>% &gt; SMA50</td>
+<td>30.6%</td>
+<td>25.0%</td>
+<td class="negative">-5.6 pts</td>
+</tr>
+<tr>
+<td>% &gt; SMA200</td>
+<td>36.2%</td>
+<td>33.5%</td>
+<td class="negative">-2.7 pts</td>
+</tr>
+<tr>
+<td>New Highs</td>
+<td>7</td>
+<td>6</td>
+<td class="negative">-1</td>
+</tr>
+<tr>
+<td>New Lows</td>
+<td>113</td>
+<td>150</td>
+<td class="negative">-37</td>
+</tr>
+</tbody>
+</table></div>
+<p>Top-10 industries entering: Drug Manufacturers - Specialty &amp; Generic and Telecom Services.
+Top-10 industries leaving: Engineering &amp; Construction and REIT - Hotel &amp; Motel.
+New multi-signal long setups: AMC.
+New multi-signal short setups: AAP, ABR, ACHR, APTV, ASTS, BA, BLDR, CI, COIN.</p>
+<h3 id="technical-screen-continuity">Technical Screen Continuity</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Tickers</th>
+<th>Read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Added</td>
+<td>AAP, ABR, ACHR, AMC, APTV, ASTS, BA, BLDR</td>
+<td>New technical screen matches vs prior report.</td>
+</tr>
+<tr>
+<td>Removed</td>
+<td>AHR, AMH, APLD, BANC, BRUN, BTBT, BTDR, CORZ</td>
+<td>No longer present in today's technical screen matches.</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td>AI, CTRE, DNUT, HIMS, MSTR, ONDS, SYF, UA</td>
+<td>Appeared in both current and prior reports.</td>
+</tr>
+<tr>
+<td>Promoted</td>
+<td>none</td>
+<td>Model Screen Score improved by at least 15 points.</td>
+</tr>
+<tr>
+<td>Downgraded</td>
+<td>CTRE</td>
+<td>Model Screen Score declined by at least 15 points.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="research-review-checklist">Research Review Checklist</h2>
+<ol>
+<li>Screen interpretation: market conditions appear defensive in a Washout regime.</li>
+<li>Prioritize research review in leading groups: Advertising Agencies, REIT - Healthcare Facilities, and REIT - Residential.</li>
+<li>Flag Other Industrial Metals &amp; Mining (-20.1% 20D) and Solar (-23.6% 20D) for additional caution in independent research; these are the weakest-ranked groups today.</li>
+<li>Top-scored technical setups in today's screens (not recommendations): AMC (Entertainment); RLAY, VRDN (Biotechnology). Independently verify chart, stop, liquidity, and event risk before acting.</li>
+<li>Review risk warnings before using any screen output in a trading or investing process.</li>
+</ol>
+<h2 id="top-industry-moves">Top Industry Moves</h2>
+<h3 id="top-rising-industries">Top Rising Industries</h3>
+<div class="table-scroll"><table class="mobile-wide">
+<thead>
+<tr>
+<th class="mobile-extra" data-label="Direction">Direction</th>
+<th data-label="Industry">Industry</th>
+<th class="mobile-extra" data-label="ETF">ETF</th>
+<th data-label="Prior Rank">Prior Rank</th>
+<th data-label="Current Rank">Current Rank</th>
+<th class="mobile-extra" data-label="Days">Days</th>
+<th data-label="Rank Change">Rank Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="mobile-extra" data-label="Direction">Rose</td>
+<td data-label="Industry">Telecom Services</td>
+<td class="mobile-extra" data-label="ETF">N/A</td>
+<td data-label="Prior Rank">65</td>
+<td data-label="Current Rank">10</td>
+<td class="mobile-extra" data-label="Days">42</td>
+<td class="positive" data-label="Rank Change">+55</td>
+</tr>
+<tr>
+<td class="mobile-extra" data-label="Direction">Rose</td>
+<td data-label="Industry">Utilities - Renewable</td>
+<td class="mobile-extra" data-label="ETF">N/A</td>
+<td data-label="Prior Rank">72</td>
+<td data-label="Current Rank">21</td>
+<td class="mobile-extra" data-label="Days">42</td>
+<td class="positive" data-label="Rank Change">+51</td>
+</tr>
+<tr>
+<td class="mobile-extra" data-label="Direction">Rose</td>
+<td data-label="Industry">REIT - Healthcare Facilities</td>
+<td class="mobile-extra" data-label="ETF">XLRE</td>
+<td data-label="Prior Rank">47</td>
+<td data-label="Current Rank">2</td>
+<td class="mobile-extra" data-label="Days">42</td>
+<td class="positive" data-label="Rank Change">+45</td>
+</tr>
+<tr>
+<td class="mobile-extra" data-label="Direction">Rose</td>
+<td data-label="Industry">Biotechnology</td>
+<td class="mobile-extra" data-label="ETF">XBI</td>
+<td data-label="Prior Rank">59</td>
+<td data-label="Current Rank">17</td>
+<td class="mobile-extra" data-label="Days">28</td>
+<td class="positive" data-label="Rank Change">+42</td>
+</tr>
+<tr>
+<td class="mobile-extra" data-label="Direction">Rose</td>
+<td data-label="Industry">REIT - Residential</td>
+<td class="mobile-extra" data-label="ETF">XLRE</td>
+<td data-label="Prior Rank">42</td>
+<td data-label="Current Rank">3</td>
+<td class="mobile-extra" data-label="Days">42</td>
+<td class="positive" data-label="Rank Change">+39</td>
+</tr>
+</tbody>
+</table></div>
+<p><button class="open-panel-btn" onclick="openPanel('panel-rising')">Why are these industries rising? &#8594;</button><div id="panel-rising" class="side-panel"><div class="side-panel-header"><h3>Why are these industries rising?</h3><button class="side-panel-close" onclick="closeAllPanels()">&#x2715; Close panel</button></div><h4>Telecom Services</h4><p><strong>Bull:</strong> The Telecom Services sector is experiencing rising relative strength primarily due to increasing demand for connectivity and communication solutions, driven by the ongoing expansion of 5G networks and digital services. As highlighted by the Motley Fool, the largest communications companies are poised for growth, while Yahoo Finance notes that AT&amp;T&#x27;s stock performance is outperforming its peers, indicating a positive sentiment in the sector. Additionally, despite uncertainties introduced by competitors like SpaceX, the overall resilience and innovation within telecom services are attracting investor interest, as suggested by Kiplinger&#x27;s recommendations for the best communication stocks to buy.</p><p><strong>Bear:</strong> While the bull thesis highlights rising demand driven by 5G and digital services, it underestimates the significant competitive pressures and market saturation within the telecom sector, particularly from disruptive players like SpaceX, which could undermine traditional telecom revenue streams. Moreover, the substantial capital expenditures required for 5G infrastructure may not yield proportional returns, leading to increased debt levels and potential financial instability for established players, including AT&amp;T, which could dampen investor sentiment in the long run.</p><p><strong>Verdict:</strong> The Telecom Services sector is experiencing rising relative strength due to heightened demand for connectivity driven by the expansion of 5G networks and digital services, positioning major players like AT&amp;T for potential growth. However, investors should remain cautious of the significant competitive pressures from disruptive entrants like SpaceX and the high capital expenditures associated with 5G infrastructure, which could strain financial stability and dampen long-term profitability.</p><p><em>Sources: Google News</em></p><hr><h4>Utilities - Renewable</h4><p><strong>Bull:</strong> The Utilities - Renewable sector is experiencing a rising relative strength primarily due to increasing investor interest in renewable energy stocks, as highlighted by multiple sources identifying top performers and growth potential through 2026. Key trends shaping this growth include a focus on profitability among leading companies like Duke Energy and Southern Company, as well as broader industry shifts towards sustainable energy solutions, which are underscored by the positive outlook presented in recent analyses from The Motley Fool and Morningstar. This momentum is further supported by the overall market&#x27;s shift towards environmentally responsible investments, driving demand for renewable utilities.</p><p><strong>Bear:</strong> While the rising relative strength of the Utilities - Renewable sector may appear promising, it is essential to consider that much of this enthusiasm is driven by speculative investor sentiment rather than fundamental improvements. The sector faces significant headwinds, including regulatory uncertainties, rising interest rates that could increase financing costs for capital-intensive renewable projects, and potential overvaluation as investors chase growth stories without fully accounting for the inherent risks and volatility associated with the transition to renewable energy. Additionally, the profitability of leading companies like Duke Energy and Southern Company may be overstated due to accounting practices or short-term gains that do not reflect sustainable long-term performance.</p><p><strong>Verdict:</strong> The Utilities - Renewable sector&#x27;s rising strength is fundamentally driven by increasing investor interest in sustainable energy solutions and the profitability focus of major players like Duke Energy and Southern Company. However, investors should remain cautious of the significant risks posed by regulatory uncertainties and rising interest rates, which could impact financing costs and overall sector valuations. It is crucial to conduct thorough due diligence to differentiate between genuine growth potential and speculative trends.</p><p><em>Sources: Google News</em></p><hr><h4>REIT - Healthcare Facilities</h4><p><strong>Bull:</strong> The rising relative strength of the Healthcare Facilities REIT sector can be attributed to increasing investor confidence in the long-term growth potential of healthcare real estate, as highlighted by recent articles from Morningstar and The Motley Fool, which identify top-performing REITs for the coming years. Additionally, Mizuho&#x27;s recognition of specific healthcare REIT stocks for above-average growth suggests a favorable outlook driven by demographic trends, such as an aging population and heightened demand for healthcare services, further bolstering the attractiveness of this sector compared to others.</p><p><strong>Bear:</strong> While the rising relative strength of Healthcare Facilities REITs may seem promising, it is crucial to consider the potential headwinds facing the sector, such as rising interest rates that could increase borrowing costs and compress margins. Additionally, the healthcare real estate market is highly sensitive to regulatory changes and reimbursement pressures, which could undermine profitability. Furthermore, the demographic trends cited may not translate into sustainable growth if the underlying economic conditions deteriorate, leading to reduced healthcare spending and occupancy rates in facilities.</p><p><strong>Verdict:</strong> The Healthcare Facilities REIT sector is experiencing rising relative strength due to increasing investor confidence driven by demographic trends, such as an aging population and growing demand for healthcare services, which are expected to support long-term growth. However, investors should remain cautious of potential headwinds, particularly rising interest rates that could elevate borrowing costs and compress margins, as well as regulatory changes that may impact profitability. It is advisable to closely monitor economic conditions that could affect healthcare spending and occupancy rates in facilities.</p><p><em>Sources: Google News</em></p><hr><h4>Biotechnology</h4><p><strong>Bull:</strong> The biotechnology sector is experiencing a rising relative strength primarily due to a wave of innovation and increased merger and acquisition (M&amp;A) activity, as highlighted by Goldman Sachs. This momentum is further supported by positive sentiment from analysts, with multiple reports from Investor&#x27;s Business Daily and Zacks emphasizing the potential for significant returns in biotech stocks, particularly as the industry gears up for advancements in drug development and therapeutic solutions. Additionally, the prospect of new treatments and technologies is driving investor interest, positioning biotech as a compelling investment opportunity for the coming years.</p><p><strong>Bear:</strong> While the biotechnology sector may currently exhibit rising relative strength, this momentum could be misleading as it often reflects speculative enthusiasm rather than sustainable growth. The industry faces significant headwinds, including regulatory hurdles, high research and development costs, and the risk of clinical trial failures, which can lead to sharp declines in stock prices. Furthermore, the reliance on M&amp;A activity may indicate a lack of organic growth and innovation, suggesting that the current rally could be more of a temporary bubble rather than a solid foundation for long-term investment.</p><p><strong>Verdict:</strong> The biotechnology sector&#x27;s rising relative strength is fundamentally driven by a surge in innovation and M&amp;A activity, which is attracting investor interest and optimism about future drug development and therapeutic advancements. However, key risks remain, including regulatory challenges and the high likelihood of clinical trial failures, which could undermine the sustainability of this growth and lead to significant volatility in stock prices. Investors should remain cautious and consider these risks when evaluating biotech opportunities.</p><p><em>Sources: Google News</em></p><hr><h4>REIT - Residential</h4><p><strong>Bull:</strong> The rising relative strength of Residential REITs can be attributed to the current environment of higher mortgage rates, which is driving more individuals towards renting rather than buying homes, thereby boosting demand for rental properties. As highlighted in the Seeking Alpha article, this trend is likely to enhance occupancy rates and rental income for Residential REITs, making them increasingly attractive investments, as noted in multiple publications like Morningstar and The Motley Fool that emphasize the strong outlook for these REITs through 2026 and beyond.</p><p><strong>Bear:</strong> While the rising relative strength of Residential REITs may seem promising due to higher mortgage rates pushing individuals towards renting, this trend could be short-lived as economic pressures such as inflation and potential job losses may lead to decreased consumer spending and rising delinquencies in rent payments. Additionally, the influx of new rental supply in many markets could outpace demand, leading to increased vacancy rates and downward pressure on rental income, ultimately undermining the bullish outlook presented by analysts.</p><p><strong>Verdict:</strong> The rising strength of Residential REITs is fundamentally driven by higher mortgage rates, which are pushing more individuals towards renting, thereby increasing demand for rental properties and enhancing occupancy rates. However, a key risk lies in potential economic pressures, such as inflation and job losses, which could lead to decreased consumer spending and rising rent delinquencies, ultimately challenging the sustainability of this bullish trend. Investors should closely monitor economic indicators and rental supply dynamics to assess the ongoing viability of Residential REIT investments.</p><p><em>Sources: Google News</em></p></div></p>
+<h3 id="top-declining-industries">Top Declining Industries</h3>
+<div class="table-scroll"><table class="mobile-wide">
+<thead>
+<tr>
+<th class="mobile-extra" data-label="Direction">Direction</th>
+<th data-label="Industry">Industry</th>
+<th class="mobile-extra" data-label="ETF">ETF</th>
+<th data-label="Prior Rank">Prior Rank</th>
+<th data-label="Current Rank">Current Rank</th>
+<th class="mobile-extra" data-label="Days">Days</th>
+<th data-label="Rank Change">Rank Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="mobile-extra" data-label="Direction">Fell</td>
+<td data-label="Industry">Oil &amp; Gas E&amp;P</td>
+<td class="mobile-extra" data-label="ETF">XOP</td>
+<td data-label="Prior Rank">17</td>
+<td data-label="Current Rank">76</td>
+<td class="mobile-extra" data-label="Days">42</td>
+<td class="negative" data-label="Rank Change">-59</td>
+</tr>
+<tr>
+<td class="mobile-extra" data-label="Direction">Fell</td>
+<td data-label="Industry">Specialty Retail</td>
+<td class="mobile-extra" data-label="ETF">XRT</td>
+<td data-label="Prior Rank">4</td>
+<td data-label="Current Rank">63</td>
+<td class="mobile-extra" data-label="Days">35</td>
+<td class="negative" data-label="Rank Change">-59</td>
+</tr>
+<tr>
+<td class="mobile-extra" data-label="Direction">Fell</td>
+<td data-label="Industry">Footwear &amp; Accessories</td>
+<td class="mobile-extra" data-label="ETF">N/A</td>
+<td data-label="Prior Rank">15</td>
+<td data-label="Current Rank">67</td>
+<td class="mobile-extra" data-label="Days">42</td>
+<td class="negative" data-label="Rank Change">-52</td>
+</tr>
+<tr>
+<td class="mobile-extra" data-label="Direction">Fell</td>
+<td data-label="Industry">Healthcare Plans</td>
+<td class="mobile-extra" data-label="ETF">IHF</td>
+<td data-label="Prior Rank">21</td>
+<td data-label="Current Rank">70</td>
+<td class="mobile-extra" data-label="Days">35</td>
+<td class="negative" data-label="Rank Change">-49</td>
+</tr>
+<tr>
+<td class="mobile-extra" data-label="Direction">Fell</td>
+<td data-label="Industry">Oil &amp; Gas Integrated</td>
+<td class="mobile-extra" data-label="ETF">XLE</td>
+<td data-label="Prior Rank">20</td>
+<td data-label="Current Rank">68</td>
+<td class="mobile-extra" data-label="Days">42</td>
+<td class="negative" data-label="Rank Change">-48</td>
+</tr>
+</tbody>
+</table></div>
+<p><button class="open-panel-btn" onclick="openPanel('panel-declining')">Why are these industries falling? &#8594;</button><div id="panel-declining" class="side-panel"><div class="side-panel-header"><h3>Why are these industries falling?</h3><button class="side-panel-close" onclick="closeAllPanels()">&#x2715; Close panel</button></div><h4>Oil &amp; Gas E&amp;P</h4><p><strong>Bear:</strong> While the bull analyst highlights individual stock potential and broader economic uncertainties, the fundamental reality is that the Oil &amp; Gas E&amp;P sector is grappling with long-term structural challenges, including increasing regulatory pressures, a shift towards renewable energy, and the potential for demand destruction as economies transition to greener alternatives. Furthermore, the persistent pricing in of sub-$70 oil indicates that even with positive headlines, the market remains skeptical about sustained profitability in the sector, suggesting that the current rally may be short-lived and driven more by speculation than by solid fundamentals.</p><p><strong>Bull:</strong> The Oil &amp; Gas E&amp;P sector is experiencing a decline in relative strength primarily due to market concerns about oil prices remaining subdued, as highlighted by Seeking Alpha&#x27;s mention of the sector pricing in sub-$70 oil. Additionally, while there are positive outlooks for specific companies, as noted by Yahoo Finance and Nasdaq, the overall industry sentiment may be tempered by broader economic uncertainties and shifts towards renewable energy, leading to cautious investor sentiment. This juxtaposition of positive individual stock potential against a backdrop of cautious macroeconomic forecasts contributes to the sector&#x27;s relative weakness.</p><p><strong>Verdict:</strong> The Oil &amp; Gas E&amp;P sector&#x27;s decline is fundamentally driven by persistent concerns over subdued oil prices, currently priced in at sub-$70, which reflects market skepticism about sustained profitability amidst increasing regulatory pressures and a global shift towards renewable energy sources. The key risk from the bear case is the potential for demand destruction as economies accelerate their transition to greener alternatives, which could further undermine long-term growth prospects for the sector. Investors should approach with caution, focusing on companies with strong fundamentals that can weather these structural challenges.</p><p><em>Sources: Google News</em></p><hr><h4>Specialty Retail</h4><p><strong>Bear:</strong> While the bull analyst points to potential growth opportunities within the Specialty Retail sector, the persistent decline in relative strength and the recent headlines underscore a broader, more concerning trend. The significant drop in stocks like Ulta Beauty and the classification of apparel stores as sector laggards indicate that consumer sentiment is weakening, particularly for discretionary spending, which is unlikely to rebound in the face of ongoing inflationary pressures. Furthermore, the notion that some companies may still thrive does not account for the overall environment of reduced consumer confidence and spending, which could lead to a protracted downturn for the sector as a whole.</p><p><strong>Bull:</strong> The recent decline in the relative strength of Specialty Retail stocks can be attributed to a combination of sector reassessment due to inflationary pressures and shifting consumer spending patterns, as highlighted by the headlines. Notably, Ulta Beauty&#x27;s drop and the mention of apparel stores as sector laggards suggest that investors are reacting to concerns about discretionary spending amidst high inflation, which may be impacting sales forecasts. However, the optimism in articles like &quot;5 Solid Retail Stocks to Grab as Sales Roar Despite High Inflation&quot; indicates that certain companies within the sector are still poised for growth, suggesting that the overall decline may present a buying opportunity for fundamentally strong players.</p><p><strong>Verdict:</strong> The Specialty Retail sector&#x27;s decline is primarily driven by inflationary pressures that are eroding consumer confidence and discretionary spending, leading to lower sales forecasts for key players like Ulta Beauty. While there may be select opportunities for growth among fundamentally strong companies, the key risk remains the potential for a prolonged downturn as consumers tighten their budgets in response to ongoing economic uncertainty. Investors should proceed with caution, focusing on companies with robust fundamentals and resilience in their business models.</p><p><em>Sources: Google News</em></p><hr><h4>Footwear &amp; Accessories</h4><p><strong>Bear:</strong> While the bull analyst points to a cautious consumer sentiment and potential recovery opportunities, the reality is that the Footwear &amp; Accessories industry is grappling with fundamental issues that could hinder any meaningful rebound. Rising raw material costs, supply chain disruptions, and increasing competition from both established brands and emerging players are squeezing margins and limiting growth potential. Additionally, as consumers prioritize essential spending in a tightening economic environment, discretionary purchases like footwear may continue to decline, exacerbating the industry&#x27;s relative weakness.</p><p><strong>Bull:</strong> The Footwear &amp; Accessories industry is currently experiencing a decline in relative strength, likely due to broader economic pressures affecting consumer spending and discretionary purchases. Recent headlines indicate that companies like American Rebel Holdings and Shoe Station Group are facing challenges, which may reflect a cautious consumer sentiment, while the focus on stocks like Wolverine suggests a search for stability amid volatility. Additionally, with analysts highlighting the best shoe stocks for 2026, it appears that investors are looking ahead for recovery opportunities rather than immediate growth, contributing to the industry&#x27;s current underperformance compared to others.</p><p><strong>Verdict:</strong> The Footwear &amp; Accessories industry&#x27;s decline is primarily driven by a combination of cautious consumer sentiment and rising operational costs, which are limiting growth potential and squeezing margins. The key risk from the bear case is the persistent economic pressures that may lead consumers to prioritize essential spending over discretionary purchases, further exacerbating the industry&#x27;s challenges and hindering any potential recovery. Investors should closely monitor economic indicators and consumer behavior trends to identify opportunities for strategic repositioning within the sector.</p><p><em>Sources: Google News</em></p><hr><h4>Healthcare Plans</h4><p><strong>Bear:</strong> While the bull analyst acknowledges regulatory pressures and legislative uncertainties, they underestimate the long-term implications of these factors on the healthcare plans sector. The potential for increased government scrutiny and the threat of sweeping reforms like Medicare for All could significantly disrupt revenue models and profitability for health insurers, leading to heightened volatility and investor skepticism. Furthermore, the lapse of Obamacare subsidies may exacerbate enrollment challenges, particularly for plans reliant on these subsidies, further straining the sector&#x27;s growth prospects.</p><p><strong>Bull:</strong> The Healthcare Plans sector is experiencing a decline in relative strength primarily due to growing regulatory pressures and uncertainty surrounding Medicare Advantage audits, as highlighted in the recent headlines. Additionally, concerns about potential legislative changes, such as Bernie Sanders’ Medicare for All proposal and the lapse of Obamacare subsidies, are creating a negative sentiment among investors, leading to a sell-off in health insurance stocks. These factors contribute to a cautious outlook for the sector, overshadowing potential long-term growth opportunities.</p><p><strong>Verdict:</strong> The healthcare plans sector is experiencing a decline due to increasing regulatory pressures and uncertainty surrounding Medicare Advantage audits, which have led to negative investor sentiment and a sell-off in health insurance stocks. The key risk highlighted by the bear case is that potential legislative changes, such as Medicare for All and the lapse of Obamacare subsidies, could disrupt revenue models and profitability for insurers, creating heightened volatility and further straining growth prospects. Investors should closely monitor regulatory developments and legislative proposals to assess their impact on the sector&#x27;s long-term viability.</p><p><em>Sources: Google News</em></p><hr><h4>Oil &amp; Gas Integrated</h4><p><strong>Bear:</strong> While the bull analyst highlights macroeconomic factors and a selective rally within the sector, it’s crucial to recognize that the overall decline in relative strength for the Oil &amp; Gas Integrated sector signals deeper, systemic issues. The persistent volatility in oil prices, driven by geopolitical tensions and an accelerating shift towards renewable energy, raises significant concerns about the long-term viability of traditional oil and gas investments. Furthermore, as investor sentiment continues to pivot towards sustainable energy solutions, the potential for capital flight from fossil fuel stocks could further exacerbate the underperformance of the sector, making it a risky bet for investors seeking stability and growth.</p><p><strong>Bull:</strong> The Oil &amp; Gas Integrated sector is currently experiencing a decline in relative strength primarily due to macroeconomic factors such as fluctuating oil prices and concerns over energy demand amid a global transition to renewable energy sources. Recent headlines highlight the lagging performance of specific stocks like Vaalco Energy (EGY) and emphasize a broader rally among select energy stocks, indicating that while some companies are thriving, the overall sector is struggling to keep pace with other industries, potentially due to investor sentiment shifting towards cleaner energy alternatives. Additionally, the focus on long-term investment strategies, as suggested by articles discussing the best oil and gas stocks to buy through 2026, reflects a cautious outlook on immediate sector performance amidst these macro trends.</p><p><strong>Verdict:</strong> The Oil &amp; Gas Integrated sector&#x27;s decline is fundamentally driven by macroeconomic uncertainties, including volatile oil prices and a growing investor preference for renewable energy, which threatens the long-term viability of traditional fossil fuel investments. The key risk highlighted by the bear thesis is the potential for capital flight from oil and gas stocks as the energy landscape shifts, making it imperative for investors to carefully assess their exposure to this sector and consider diversifying into more sustainable alternatives.</p><p><em>Sources: Google News</em></p></div></p>
+<h2 id="short-term-industry-ranking">Short-Term Industry Ranking</h2>
+<p>Ranks combine 5-, 10-, and 20-session industry returns with the share of stocks rising over 5 and 10 sessions. Top tickers are ordered by 10-session return.</p>
+<p>Choose a column to sort. Scroll to see all ranked industries.</p><div class="table-scroll sortable-industry-table" tabindex="0" role="region" aria-label="Short-Term Industry Ranking"><table class="mobile-wide">
+<thead>
+<tr>
+<th data-label="Rank">Rank</th>
+<th data-label="Industry">Industry</th>
+<th class="mobile-extra" data-label="Composite Rank">Composite Rank</th>
+<th class="mobile-extra" data-label="Stocks">Stocks</th>
+<th class="mobile-extra" data-label="5D">5D</th>
+<th data-label="10D">10D</th>
+<th class="mobile-extra" data-label="20D">20D</th>
+<th data-label="5D/10D Breadth">5D/10D Breadth</th>
+<th class="mobile-extra" data-label="5D Rank">5D Rank</th>
+<th class="mobile-extra" data-label="10D Rank">10D Rank</th>
+<th class="mobile-extra" data-label="20D Rank">20D Rank</th>
+<th class="mobile-extra" data-label="Top 5 Tickers">Top 5 Tickers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Rank">1</td>
+<td data-label="Industry">REIT - Healthcare Facilities</td>
+<td class="mobile-extra" data-label="Composite Rank">2</td>
+<td class="mobile-extra" data-label="Stocks">10</td>
+<td class="mobile-extra positive" data-label="5D">+0.4%</td>
+<td class="positive" data-label="10D">+2.8%</td>
+<td class="mobile-extra positive" data-label="20D">+6.8%</td>
+<td data-label="5D/10D Breadth">60%</td>
+<td class="mobile-extra" data-label="5D Rank">8</td>
+<td class="mobile-extra" data-label="10D Rank">1</td>
+<td class="mobile-extra" data-label="20D Rank">1</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">DHC, AHR, OHI, WELL, SBRA</td>
+</tr>
+<tr>
+<td data-label="Rank">2</td>
+<td data-label="Industry">REIT - Diversified</td>
+<td class="mobile-extra" data-label="Composite Rank">28</td>
+<td class="mobile-extra" data-label="Stocks">5</td>
+<td class="mobile-extra positive" data-label="5D">+0.9%</td>
+<td class="negative" data-label="10D">-1.2%</td>
+<td class="mobile-extra negative" data-label="20D">-1.9%</td>
+<td data-label="5D/10D Breadth">70%</td>
+<td class="mobile-extra" data-label="5D Rank">5</td>
+<td class="mobile-extra" data-label="10D Rank">11</td>
+<td class="mobile-extra" data-label="20D Rank">21</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">BNL, ESRT, WPC, VICI, GNL</td>
+</tr>
+<tr>
+<td data-label="Rank">3</td>
+<td data-label="Industry">Medical Care Facilities</td>
+<td class="mobile-extra" data-label="Composite Rank">5</td>
+<td class="mobile-extra" data-label="Stocks">9</td>
+<td class="mobile-extra positive" data-label="5D">+0.1%</td>
+<td class="positive" data-label="10D">+1.4%</td>
+<td class="mobile-extra positive" data-label="20D">+0.1%</td>
+<td data-label="5D/10D Breadth">56%</td>
+<td class="mobile-extra" data-label="5D Rank">11</td>
+<td class="mobile-extra" data-label="10D Rank">4</td>
+<td class="mobile-extra" data-label="20D Rank">8</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">BKD, AVAH, LFST, THC, HCA</td>
+</tr>
+<tr>
+<td data-label="Rank">4</td>
+<td data-label="Industry">Telecom Services</td>
+<td class="mobile-extra" data-label="Composite Rank">10</td>
+<td class="mobile-extra" data-label="Stocks">19</td>
+<td class="mobile-extra negative" data-label="5D">-0.5%</td>
+<td class="positive" data-label="10D">+0.9%</td>
+<td class="mobile-extra negative" data-label="20D">-0.6%</td>
+<td data-label="5D/10D Breadth">47%</td>
+<td class="mobile-extra" data-label="5D Rank">13</td>
+<td class="mobile-extra" data-label="10D Rank">5</td>
+<td class="mobile-extra" data-label="20D Rank">9</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">CHTR, VOD, LBTYA, LBTYK, SKM</td>
+</tr>
+<tr>
+<td data-label="Rank">5</td>
+<td data-label="Industry">Entertainment</td>
+<td class="mobile-extra" data-label="Composite Rank">8</td>
+<td class="mobile-extra" data-label="Stocks">14</td>
+<td class="mobile-extra positive" data-label="5D">+0.8%</td>
+<td class="positive" data-label="10D">+2.0%</td>
+<td class="mobile-extra negative" data-label="20D">-0.9%</td>
+<td data-label="5D/10D Breadth">43%</td>
+<td class="mobile-extra" data-label="5D Rank">6</td>
+<td class="mobile-extra" data-label="10D Rank">2</td>
+<td class="mobile-extra" data-label="20D Rank">16</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">AMC, IQ, LYV, FOXA, NWS</td>
+</tr>
+<tr>
+<td data-label="Rank">6</td>
+<td data-label="Industry">Airlines</td>
+<td class="mobile-extra" data-label="Composite Rank">32</td>
+<td class="mobile-extra" data-label="Stocks">8</td>
+<td class="mobile-extra positive" data-label="5D">+4.5%</td>
+<td class="negative" data-label="10D">-2.1%</td>
+<td class="mobile-extra negative" data-label="20D">-3.9%</td>
+<td data-label="5D/10D Breadth">62%</td>
+<td class="mobile-extra" data-label="5D Rank">1</td>
+<td class="mobile-extra" data-label="10D Rank">14</td>
+<td class="mobile-extra" data-label="20D Rank">31</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">ULCC, RYAAY, UAL, ALK, AAL</td>
+</tr>
+<tr>
+<td data-label="Rank">7</td>
+<td data-label="Industry">REIT - Residential</td>
+<td class="mobile-extra" data-label="Composite Rank">3</td>
+<td class="mobile-extra" data-label="Stocks">7</td>
+<td class="mobile-extra negative" data-label="5D">-0.9%</td>
+<td class="positive" data-label="10D">+0.1%</td>
+<td class="mobile-extra positive" data-label="20D">+1.0%</td>
+<td data-label="5D/10D Breadth">43%</td>
+<td class="mobile-extra" data-label="5D Rank">14</td>
+<td class="mobile-extra" data-label="10D Rank">7</td>
+<td class="mobile-extra" data-label="20D Rank">5</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">JAN, IRT, UDR, AMH, INVH</td>
+</tr>
+<tr>
+<td data-label="Rank">8</td>
+<td data-label="Industry">Utilities - Renewable</td>
+<td class="mobile-extra" data-label="Composite Rank">21</td>
+<td class="mobile-extra" data-label="Stocks">6</td>
+<td class="mobile-extra positive" data-label="5D">+1.8%</td>
+<td class="negative" data-label="10D">-4.3%</td>
+<td class="mobile-extra positive" data-label="20D">+5.3%</td>
+<td data-label="5D/10D Breadth">58%</td>
+<td class="mobile-extra" data-label="5D Rank">4</td>
+<td class="mobile-extra" data-label="10D Rank">32</td>
+<td class="mobile-extra" data-label="20D Rank">2</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">FRVO, BEPC, RNW, MWH, FLNC</td>
+</tr>
+<tr>
+<td data-label="Rank">9</td>
+<td data-label="Industry">Medical Devices</td>
+<td class="mobile-extra" data-label="Composite Rank">16</td>
+<td class="mobile-extra" data-label="Stocks">20</td>
+<td class="mobile-extra negative" data-label="5D">-1.7%</td>
+<td class="negative" data-label="10D">-1.1%</td>
+<td class="mobile-extra negative" data-label="20D">-0.8%</td>
+<td data-label="5D/10D Breadth">38%</td>
+<td class="mobile-extra" data-label="5D Rank">15</td>
+<td class="mobile-extra" data-label="10D Rank">10</td>
+<td class="mobile-extra" data-label="20D Rank">15</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">PRCT, NVCR, GMED, BSX, PODD</td>
+</tr>
+<tr>
+<td data-label="Rank">10</td>
+<td data-label="Industry">Utilities - Independent Power Producers</td>
+<td class="mobile-extra" data-label="Composite Rank">41</td>
+<td class="mobile-extra" data-label="Stocks">5</td>
+<td class="mobile-extra positive" data-label="5D">+0.7%</td>
+<td class="negative" data-label="10D">-3.5%</td>
+<td class="mobile-extra negative" data-label="20D">-2.3%</td>
+<td data-label="5D/10D Breadth">40%</td>
+<td class="mobile-extra" data-label="5D Rank">7</td>
+<td class="mobile-extra" data-label="10D Rank">26</td>
+<td class="mobile-extra" data-label="20D Rank">22</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">TAC, NRG, VST, CEG, OKLO</td>
+</tr>
+<tr>
+<td data-label="Rank">11</td>
+<td data-label="Industry">Internet Retail</td>
+<td class="mobile-extra" data-label="Composite Rank">42</td>
+<td class="mobile-extra" data-label="Stocks">17</td>
+<td class="mobile-extra positive" data-label="5D">+0.1%</td>
+<td class="positive" data-label="10D">+0.2%</td>
+<td class="mobile-extra negative" data-label="20D">-4.6%</td>
+<td data-label="5D/10D Breadth">32%</td>
+<td class="mobile-extra" data-label="5D Rank">12</td>
+<td class="mobile-extra" data-label="10D Rank">6</td>
+<td class="mobile-extra" data-label="20D Rank">35</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">JMIA, CHWY, CPNG, SE, JD</td>
+</tr>
+<tr>
+<td data-label="Rank">12</td>
+<td data-label="Industry">Gambling</td>
+<td class="mobile-extra" data-label="Composite Rank">61</td>
+<td class="mobile-extra" data-label="Stocks">5</td>
+<td class="mobile-extra negative" data-label="5D">-3.1%</td>
+<td class="positive" data-label="10D">+1.5%</td>
+<td class="mobile-extra negative" data-label="20D">-4.8%</td>
+<td data-label="5D/10D Breadth">40%</td>
+<td class="mobile-extra" data-label="5D Rank">27</td>
+<td class="mobile-extra" data-label="10D Rank">3</td>
+<td class="mobile-extra" data-label="20D Rank">38</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">RSI, SGHC, FLUT, BRSL, DKNG</td>
+</tr>
+<tr>
+<td data-label="Rank">13</td>
+<td data-label="Industry">Drug Manufacturers - Specialty &amp; Generic</td>
+<td class="mobile-extra" data-label="Composite Rank">7</td>
+<td class="mobile-extra" data-label="Stocks">17</td>
+<td class="mobile-extra negative" data-label="5D">-3.4%</td>
+<td class="negative" data-label="10D">-1.0%</td>
+<td class="mobile-extra negative" data-label="20D">-1.7%</td>
+<td data-label="5D/10D Breadth">32%</td>
+<td class="mobile-extra" data-label="5D Rank">29</td>
+<td class="mobile-extra" data-label="10D Rank">9</td>
+<td class="mobile-extra" data-label="20D Rank">19</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">LQDA, IRWD, ALKS, ELAN, BHC</td>
+</tr>
+<tr>
+<td data-label="Rank">14</td>
+<td data-label="Industry">REIT - Office</td>
+<td class="mobile-extra" data-label="Composite Rank">45</td>
+<td class="mobile-extra" data-label="Stocks">8</td>
+<td class="mobile-extra positive" data-label="5D">+1.9%</td>
+<td class="negative" data-label="10D">-3.7%</td>
+<td class="mobile-extra negative" data-label="20D">-6.0%</td>
+<td data-label="5D/10D Breadth">50%</td>
+<td class="mobile-extra" data-label="5D Rank">3</td>
+<td class="mobile-extra" data-label="10D Rank">27</td>
+<td class="mobile-extra" data-label="20D Rank">46</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">VNO, DEI, BXP, CUZ, KRC</td>
+</tr>
+<tr>
+<td data-label="Rank">15</td>
+<td data-label="Industry">REIT - Mortgage</td>
+<td class="mobile-extra" data-label="Composite Rank">49</td>
+<td class="mobile-extra" data-label="Stocks">11</td>
+<td class="mobile-extra positive" data-label="5D">+0.1%</td>
+<td class="negative" data-label="10D">-4.5%</td>
+<td class="mobile-extra negative" data-label="20D">-2.6%</td>
+<td data-label="5D/10D Breadth">45%</td>
+<td class="mobile-extra" data-label="5D Rank">10</td>
+<td class="mobile-extra" data-label="10D Rank">35</td>
+<td class="mobile-extra" data-label="20D Rank">27</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">ORC, IVR, ARR, AGNC, NLY</td>
+</tr>
+<tr>
+<td data-label="Rank">16</td>
+<td data-label="Industry">Biotechnology</td>
+<td class="mobile-extra" data-label="Composite Rank">17</td>
+<td class="mobile-extra" data-label="Stocks">89</td>
+<td class="mobile-extra negative" data-label="5D">-1.8%</td>
+<td class="negative" data-label="10D">-5.4%</td>
+<td class="mobile-extra positive" data-label="20D">+4.0%</td>
+<td data-label="5D/10D Breadth">35%</td>
+<td class="mobile-extra" data-label="5D Rank">16</td>
+<td class="mobile-extra" data-label="10D Rank">41</td>
+<td class="mobile-extra" data-label="20D Rank">3</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">NUVB, VKTX, RLAY, DNLI, ARQT</td>
+</tr>
+<tr>
+<td data-label="Rank">17</td>
+<td data-label="Industry">Packaged Foods</td>
+<td class="mobile-extra" data-label="Composite Rank">12</td>
+<td class="mobile-extra" data-label="Stocks">20</td>
+<td class="mobile-extra negative" data-label="5D">-3.2%</td>
+<td class="negative" data-label="10D">-3.2%</td>
+<td class="mobile-extra negative" data-label="20D">-1.0%</td>
+<td data-label="5D/10D Breadth">32%</td>
+<td class="mobile-extra" data-label="5D Rank">28</td>
+<td class="mobile-extra" data-label="10D Rank">23</td>
+<td class="mobile-extra" data-label="20D Rank">17</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">BRBR, JBS, MICC, PPC, NOMD</td>
+</tr>
+<tr>
+<td data-label="Rank">18</td>
+<td data-label="Industry">Beverages - Non-Alcoholic</td>
+<td class="mobile-extra" data-label="Composite Rank">15</td>
+<td class="mobile-extra" data-label="Stocks">7</td>
+<td class="mobile-extra negative" data-label="5D">-3.7%</td>
+<td class="negative" data-label="10D">-0.4%</td>
+<td class="mobile-extra negative" data-label="20D">-3.4%</td>
+<td data-label="5D/10D Breadth">29%</td>
+<td class="mobile-extra" data-label="5D Rank">33</td>
+<td class="mobile-extra" data-label="10D Rank">8</td>
+<td class="mobile-extra" data-label="20D Rank">28</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">CELH, MNST, CCEP, KO, PEP</td>
+</tr>
+<tr>
+<td data-label="Rank">19</td>
+<td data-label="Industry">REIT - Retail</td>
+<td class="mobile-extra" data-label="Composite Rank">14</td>
+<td class="mobile-extra" data-label="Stocks">11</td>
+<td class="mobile-extra negative" data-label="5D">-2.1%</td>
+<td class="negative" data-label="10D">-1.9%</td>
+<td class="mobile-extra negative" data-label="20D">-2.5%</td>
+<td data-label="5D/10D Breadth">14%</td>
+<td class="mobile-extra" data-label="5D Rank">18</td>
+<td class="mobile-extra" data-label="10D Rank">12</td>
+<td class="mobile-extra" data-label="20D Rank">26</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">NTST, REG, O, NNN, EPRT</td>
+</tr>
+<tr>
+<td data-label="Rank">20</td>
+<td data-label="Industry">Advertising Agencies</td>
+<td class="mobile-extra" data-label="Composite Rank">1</td>
+<td class="mobile-extra" data-label="Stocks">6</td>
+<td class="mobile-extra negative" data-label="5D">-4.4%</td>
+<td class="negative" data-label="10D">-2.2%</td>
+<td class="mobile-extra negative" data-label="20D">-0.6%</td>
+<td data-label="5D/10D Breadth">17%</td>
+<td class="mobile-extra" data-label="5D Rank">39</td>
+<td class="mobile-extra" data-label="10D Rank">16</td>
+<td class="mobile-extra" data-label="20D Rank">10</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">MGNI, APP, EVC, OMC, TTD</td>
+</tr>
+<tr>
+<td data-label="Rank">21</td>
+<td data-label="Industry">Discount Stores</td>
+<td class="mobile-extra" data-label="Composite Rank">9</td>
+<td class="mobile-extra" data-label="Stocks">7</td>
+<td class="mobile-extra negative" data-label="5D">-3.8%</td>
+<td class="negative" data-label="10D">-2.3%</td>
+<td class="mobile-extra negative" data-label="20D">-3.6%</td>
+<td data-label="5D/10D Breadth">29%</td>
+<td class="mobile-extra" data-label="5D Rank">34</td>
+<td class="mobile-extra" data-label="10D Rank">17</td>
+<td class="mobile-extra" data-label="20D Rank">30</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">OLLI, DG, DLTR, BJ, WMT</td>
+</tr>
+<tr>
+<td data-label="Rank">22</td>
+<td data-label="Industry">Credit Services</td>
+<td class="mobile-extra" data-label="Composite Rank">48</td>
+<td class="mobile-extra" data-label="Stocks">15</td>
+<td class="mobile-extra negative" data-label="5D">-2.8%</td>
+<td class="negative" data-label="10D">-2.8%</td>
+<td class="mobile-extra negative" data-label="20D">-4.0%</td>
+<td data-label="5D/10D Breadth">23%</td>
+<td class="mobile-extra" data-label="5D Rank">23</td>
+<td class="mobile-extra" data-label="10D Rank">20</td>
+<td class="mobile-extra" data-label="20D Rank">32</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">QFIN, LU, KLAR, V, AFRM</td>
+</tr>
+<tr>
+<td data-label="Rank">23</td>
+<td data-label="Industry">Resorts &amp; Casinos</td>
+<td class="mobile-extra" data-label="Composite Rank">30</td>
+<td class="mobile-extra" data-label="Stocks">6</td>
+<td class="mobile-extra negative" data-label="5D">-2.5%</td>
+<td class="negative" data-label="10D">-2.4%</td>
+<td class="mobile-extra negative" data-label="20D">-1.8%</td>
+<td data-label="5D/10D Breadth">8%</td>
+<td class="mobile-extra" data-label="5D Rank">21</td>
+<td class="mobile-extra" data-label="10D Rank">18</td>
+<td class="mobile-extra" data-label="20D Rank">20</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">CZR, PENN, WYNN, MLCO, LVS</td>
+</tr>
+<tr>
+<td data-label="Rank">24</td>
+<td data-label="Industry">Diagnostics &amp; Research</td>
+<td class="mobile-extra" data-label="Composite Rank">13</td>
+<td class="mobile-extra" data-label="Stocks">15</td>
+<td class="mobile-extra negative" data-label="5D">-5.8%</td>
+<td class="negative" data-label="10D">-2.7%</td>
+<td class="mobile-extra positive" data-label="20D">+2.1%</td>
+<td data-label="5D/10D Breadth">20%</td>
+<td class="mobile-extra" data-label="5D Rank">56</td>
+<td class="mobile-extra" data-label="10D Rank">19</td>
+<td class="mobile-extra" data-label="20D Rank">4</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">GH, SHC, IQV, ILMN, ADPT</td>
+</tr>
+<tr>
+<td data-label="Rank">25</td>
+<td data-label="Industry">Software - Infrastructure</td>
+<td class="mobile-extra" data-label="Composite Rank">19</td>
+<td class="mobile-extra" data-label="Stocks">61</td>
+<td class="mobile-extra negative" data-label="5D">-5.2%</td>
+<td class="negative" data-label="10D">-4.0%</td>
+<td class="mobile-extra positive" data-label="20D">+0.6%</td>
+<td data-label="5D/10D Breadth">25%</td>
+<td class="mobile-extra" data-label="5D Rank">47</td>
+<td class="mobile-extra" data-label="10D Rank">29</td>
+<td class="mobile-extra" data-label="20D Rank">6</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">NTSK, S, XNDU, FTNT, RZLV</td>
+</tr>
+<tr>
+<td data-label="Rank">26</td>
+<td data-label="Industry">Auto Manufacturers</td>
+<td class="mobile-extra" data-label="Composite Rank">54</td>
+<td class="mobile-extra" data-label="Stocks">10</td>
+<td class="mobile-extra positive" data-label="5D">+3.3%</td>
+<td class="negative" data-label="10D">-6.3%</td>
+<td class="mobile-extra negative" data-label="20D">-4.7%</td>
+<td data-label="5D/10D Breadth">30%</td>
+<td class="mobile-extra" data-label="5D Rank">2</td>
+<td class="mobile-extra" data-label="10D Rank">45</td>
+<td class="mobile-extra" data-label="20D Rank">37</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">XPEV, HMC, LI, NIO, LCID</td>
+</tr>
+<tr>
+<td data-label="Rank">27</td>
+<td data-label="Industry">Restaurants</td>
+<td class="mobile-extra" data-label="Composite Rank">4</td>
+<td class="mobile-extra" data-label="Stocks">16</td>
+<td class="mobile-extra negative" data-label="5D">-4.4%</td>
+<td class="negative" data-label="10D">-4.8%</td>
+<td class="mobile-extra negative" data-label="20D">-0.6%</td>
+<td data-label="5D/10D Breadth">28%</td>
+<td class="mobile-extra" data-label="5D Rank">38</td>
+<td class="mobile-extra" data-label="10D Rank">38</td>
+<td class="mobile-extra" data-label="20D Rank">11</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">QSR, MCD, FWRG, YUM, WEN</td>
+</tr>
+<tr>
+<td data-label="Rank">28</td>
+<td data-label="Industry">Insurance Brokers</td>
+<td class="mobile-extra" data-label="Composite Rank">6</td>
+<td class="mobile-extra" data-label="Stocks">6</td>
+<td class="mobile-extra negative" data-label="5D">-3.5%</td>
+<td class="negative" data-label="10D">-2.2%</td>
+<td class="mobile-extra negative" data-label="20D">-2.4%</td>
+<td data-label="5D/10D Breadth">8%</td>
+<td class="mobile-extra" data-label="5D Rank">31</td>
+<td class="mobile-extra" data-label="10D Rank">15</td>
+<td class="mobile-extra" data-label="20D Rank">25</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">ARX, BWIN, BRO, AJG, MRSH</td>
+</tr>
+<tr>
+<td data-label="Rank">29</td>
+<td data-label="Industry">REIT - Specialty</td>
+<td class="mobile-extra" data-label="Composite Rank">58</td>
+<td class="mobile-extra" data-label="Stocks">11</td>
+<td class="mobile-extra negative" data-label="5D">-2.3%</td>
+<td class="negative" data-label="10D">-3.5%</td>
+<td class="mobile-extra negative" data-label="20D">-8.2%</td>
+<td data-label="5D/10D Breadth">32%</td>
+<td class="mobile-extra" data-label="5D Rank">19</td>
+<td class="mobile-extra" data-label="10D Rank">25</td>
+<td class="mobile-extra" data-label="20D Rank">55</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">AMT, CCI, OUT, GLPI, IRM</td>
+</tr>
+<tr>
+<td data-label="Rank">30</td>
+<td data-label="Industry">Engineering &amp; Construction</td>
+<td class="mobile-extra" data-label="Composite Rank">11</td>
+<td class="mobile-extra" data-label="Stocks">7</td>
+<td class="mobile-extra negative" data-label="5D">-4.5%</td>
+<td class="negative" data-label="10D">-3.5%</td>
+<td class="mobile-extra negative" data-label="20D">-0.8%</td>
+<td data-label="5D/10D Breadth">14%</td>
+<td class="mobile-extra" data-label="5D Rank">40</td>
+<td class="mobile-extra" data-label="10D Rank">24</td>
+<td class="mobile-extra" data-label="20D Rank">14</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">KBR, FER, PRIM, ACM, FLR</td>
+</tr>
+<tr>
+<td data-label="Rank">31</td>
+<td data-label="Industry">Semiconductors</td>
+<td class="mobile-extra" data-label="Composite Rank">53</td>
+<td class="mobile-extra" data-label="Stocks">37</td>
+<td class="mobile-extra positive" data-label="5D">+0.3%</td>
+<td class="negative" data-label="10D">-8.6%</td>
+<td class="mobile-extra negative" data-label="20D">-0.8%</td>
+<td data-label="5D/10D Breadth">26%</td>
+<td class="mobile-extra" data-label="5D Rank">9</td>
+<td class="mobile-extra" data-label="10D Rank">60</td>
+<td class="mobile-extra" data-label="20D Rank">13</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">LAES, LSCC, RMBS, AVGO, MU</td>
+</tr>
+<tr>
+<td data-label="Rank">32</td>
+<td data-label="Industry">Auto &amp; Truck Dealerships</td>
+<td class="mobile-extra" data-label="Composite Rank">18</td>
+<td class="mobile-extra" data-label="Stocks">6</td>
+<td class="mobile-extra negative" data-label="5D">-5.1%</td>
+<td class="negative" data-label="10D">-3.2%</td>
+<td class="mobile-extra negative" data-label="20D">-0.7%</td>
+<td data-label="5D/10D Breadth">8%</td>
+<td class="mobile-extra" data-label="5D Rank">45</td>
+<td class="mobile-extra" data-label="10D Rank">21</td>
+<td class="mobile-extra" data-label="20D Rank">12</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">CVNA, VVV, DRVN, CARG, KMX</td>
+</tr>
+<tr>
+<td data-label="Rank">33</td>
+<td data-label="Industry">Scientific &amp; Technical Instruments</td>
+<td class="mobile-extra" data-label="Composite Rank">27</td>
+<td class="mobile-extra" data-label="Stocks">7</td>
+<td class="mobile-extra negative" data-label="5D">-3.6%</td>
+<td class="negative" data-label="10D">-8.0%</td>
+<td class="mobile-extra positive" data-label="20D">+0.1%</td>
+<td data-label="5D/10D Breadth">21%</td>
+<td class="mobile-extra" data-label="5D Rank">32</td>
+<td class="mobile-extra" data-label="10D Rank">57</td>
+<td class="mobile-extra" data-label="20D Rank">7</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">KEYS, COHR, TRMB, FTV, VNT</td>
+</tr>
+<tr>
+<td data-label="Rank">34</td>
+<td data-label="Industry">Internet Content &amp; Information</td>
+<td class="mobile-extra" data-label="Composite Rank">57</td>
+<td class="mobile-extra" data-label="Stocks">24</td>
+<td class="mobile-extra negative" data-label="5D">-3.4%</td>
+<td class="negative" data-label="10D">-5.8%</td>
+<td class="mobile-extra negative" data-label="20D">-5.1%</td>
+<td data-label="5D/10D Breadth">31%</td>
+<td class="mobile-extra" data-label="5D Rank">30</td>
+<td class="mobile-extra" data-label="10D Rank">43</td>
+<td class="mobile-extra" data-label="20D Rank">41</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">NXDR, BILI, BZ, TME, GRPN</td>
+</tr>
+<tr>
+<td data-label="Rank">35</td>
+<td data-label="Industry">Gold</td>
+<td class="mobile-extra" data-label="Composite Rank">56</td>
+<td class="mobile-extra" data-label="Stocks">25</td>
+<td class="mobile-extra negative" data-label="5D">-6.2%</td>
+<td class="negative" data-label="10D">-1.9%</td>
+<td class="mobile-extra negative" data-label="20D">-4.2%</td>
+<td data-label="5D/10D Breadth">14%</td>
+<td class="mobile-extra" data-label="5D Rank">58</td>
+<td class="mobile-extra" data-label="10D Rank">13</td>
+<td class="mobile-extra" data-label="20D Rank">33</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">HYMC, DC, NG, HMY, GFI</td>
+</tr>
+<tr>
+<td data-label="Rank">36</td>
+<td data-label="Industry">Travel Services</td>
+<td class="mobile-extra" data-label="Composite Rank">22</td>
+<td class="mobile-extra" data-label="Stocks">9</td>
+<td class="mobile-extra negative" data-label="5D">-4.2%</td>
+<td class="negative" data-label="10D">-5.0%</td>
+<td class="mobile-extra negative" data-label="20D">-2.4%</td>
+<td data-label="5D/10D Breadth">11%</td>
+<td class="mobile-extra" data-label="5D Rank">36</td>
+<td class="mobile-extra" data-label="10D Rank">40</td>
+<td class="mobile-extra" data-label="20D Rank">24</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">TCOM, ABNB, BKNG, CCL, RCL</td>
+</tr>
+<tr>
+<td data-label="Rank">37</td>
+<td data-label="Industry">Utilities - Regulated Electric</td>
+<td class="mobile-extra" data-label="Composite Rank">26</td>
+<td class="mobile-extra" data-label="Stocks">29</td>
+<td class="mobile-extra negative" data-label="5D">-3.9%</td>
+<td class="negative" data-label="10D">-4.3%</td>
+<td class="mobile-extra negative" data-label="20D">-4.3%</td>
+<td data-label="5D/10D Breadth">9%</td>
+<td class="mobile-extra" data-label="5D Rank">35</td>
+<td class="mobile-extra" data-label="10D Rank">31</td>
+<td class="mobile-extra" data-label="20D Rank">34</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">PCG, EIX, KEP, TXNM, NGG</td>
+</tr>
+<tr>
+<td data-label="Rank">38</td>
+<td data-label="Industry">Communication Equipment</td>
+<td class="mobile-extra" data-label="Composite Rank">47</td>
+<td class="mobile-extra" data-label="Stocks">15</td>
+<td class="mobile-extra negative" data-label="5D">-5.2%</td>
+<td class="negative" data-label="10D">-6.9%</td>
+<td class="mobile-extra negative" data-label="20D">-1.5%</td>
+<td data-label="5D/10D Breadth">27%</td>
+<td class="mobile-extra" data-label="5D Rank">46</td>
+<td class="mobile-extra" data-label="10D Rank">52</td>
+<td class="mobile-extra" data-label="20D Rank">18</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">CSCO, ADTN, EXTR, LITE, VISN</td>
+</tr>
+<tr>
+<td data-label="Rank">39</td>
+<td data-label="Industry">Auto Parts</td>
+<td class="mobile-extra" data-label="Composite Rank">60</td>
+<td class="mobile-extra" data-label="Stocks">19</td>
+<td class="mobile-extra negative" data-label="5D">-3.0%</td>
+<td class="negative" data-label="10D">-6.5%</td>
+<td class="mobile-extra negative" data-label="20D">-4.9%</td>
+<td data-label="5D/10D Breadth">16%</td>
+<td class="mobile-extra" data-label="5D Rank">24</td>
+<td class="mobile-extra" data-label="10D Rank">47</td>
+<td class="mobile-extra" data-label="20D Rank">40</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">MOD, HSAI, GTX, GNTX, LKQ</td>
+</tr>
+<tr>
+<td data-label="Rank">40</td>
+<td data-label="Industry">-</td>
+<td class="mobile-extra" data-label="Composite Rank">62</td>
+<td class="mobile-extra" data-label="Stocks">21</td>
+<td class="mobile-extra negative" data-label="5D">-2.4%</td>
+<td class="negative" data-label="10D">-7.1%</td>
+<td class="mobile-extra negative" data-label="20D">-7.7%</td>
+<td data-label="5D/10D Breadth">24%</td>
+<td class="mobile-extra" data-label="5D Rank">20</td>
+<td class="mobile-extra" data-label="10D Rank">55</td>
+<td class="mobile-extra" data-label="20D Rank">53</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">SFTBY, ATDRY, BAYRY, MHVIY, RYCEY</td>
+</tr>
+<tr>
+<td data-label="Rank">41</td>
+<td data-label="Industry">REIT - Hotel &amp; Motel</td>
+<td class="mobile-extra" data-label="Composite Rank">20</td>
+<td class="mobile-extra" data-label="Stocks">9</td>
+<td class="mobile-extra negative" data-label="5D">-5.2%</td>
+<td class="negative" data-label="10D">-4.3%</td>
+<td class="mobile-extra negative" data-label="20D">-4.7%</td>
+<td data-label="5D/10D Breadth">6%</td>
+<td class="mobile-extra" data-label="5D Rank">50</td>
+<td class="mobile-extra" data-label="10D Rank">33</td>
+<td class="mobile-extra" data-label="20D Rank">36</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">PK, DRH, INN, SVC, APLE</td>
+</tr>
+<tr>
+<td data-label="Rank">42</td>
+<td data-label="Industry">Aerospace &amp; Defense</td>
+<td class="mobile-extra" data-label="Composite Rank">69</td>
+<td class="mobile-extra" data-label="Stocks">26</td>
+<td class="mobile-extra negative" data-label="5D">-2.7%</td>
+<td class="negative" data-label="10D">-7.0%</td>
+<td class="mobile-extra negative" data-label="20D">-11.2%</td>
+<td data-label="5D/10D Breadth">29%</td>
+<td class="mobile-extra" data-label="5D Rank">22</td>
+<td class="mobile-extra" data-label="10D Rank">54</td>
+<td class="mobile-extra" data-label="20D Rank">66</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">AVAV, KRMN, AVEX, SPCX, KTOS</td>
+</tr>
+<tr>
+<td data-label="Rank">43</td>
+<td data-label="Industry">Drug Manufacturers - General</td>
+<td class="mobile-extra" data-label="Composite Rank">23</td>
+<td class="mobile-extra" data-label="Stocks">13</td>
+<td class="mobile-extra negative" data-label="5D">-5.7%</td>
+<td class="negative" data-label="10D">-3.8%</td>
+<td class="mobile-extra negative" data-label="20D">-4.9%</td>
+<td data-label="5D/10D Breadth">4%</td>
+<td class="mobile-extra" data-label="5D Rank">54</td>
+<td class="mobile-extra" data-label="10D Rank">28</td>
+<td class="mobile-extra" data-label="20D Rank">39</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">NVS, AMGN, GSK, ABBV, LLY</td>
+</tr>
+<tr>
+<td data-label="Rank">44</td>
+<td data-label="Industry">Insurance - Property &amp; Casualty</td>
+<td class="mobile-extra" data-label="Composite Rank">24</td>
+<td class="mobile-extra" data-label="Stocks">8</td>
+<td class="mobile-extra negative" data-label="5D">-4.8%</td>
+<td class="negative" data-label="10D">-4.5%</td>
+<td class="mobile-extra negative" data-label="20D">-6.1%</td>
+<td data-label="5D/10D Breadth">6%</td>
+<td class="mobile-extra" data-label="5D Rank">43</td>
+<td class="mobile-extra" data-label="10D Rank">34</td>
+<td class="mobile-extra" data-label="20D Rank">47</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">PRCH, PGR, WRB, ORI, ALL</td>
+</tr>
+<tr>
+<td data-label="Rank">45</td>
+<td data-label="Industry">Integrated Freight &amp; Logistics</td>
+<td class="mobile-extra" data-label="Composite Rank">33</td>
+<td class="mobile-extra" data-label="Stocks">7</td>
+<td class="mobile-extra negative" data-label="5D">-4.7%</td>
+<td class="negative" data-label="10D">-6.3%</td>
+<td class="mobile-extra negative" data-label="20D">-5.4%</td>
+<td data-label="5D/10D Breadth">14%</td>
+<td class="mobile-extra" data-label="5D Rank">41</td>
+<td class="mobile-extra" data-label="10D Rank">46</td>
+<td class="mobile-extra" data-label="20D Rank">44</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">ZTO, GXO, PBI, CHRW, UPS</td>
+</tr>
+<tr>
+<td data-label="Rank">46</td>
+<td data-label="Industry">Medical Instruments &amp; Supplies</td>
+<td class="mobile-extra" data-label="Composite Rank">31</td>
+<td class="mobile-extra" data-label="Stocks">13</td>
+<td class="mobile-extra negative" data-label="5D">-5.2%</td>
+<td class="negative" data-label="10D">-5.0%</td>
+<td class="mobile-extra negative" data-label="20D">-6.5%</td>
+<td data-label="5D/10D Breadth">15%</td>
+<td class="mobile-extra" data-label="5D Rank">48</td>
+<td class="mobile-extra" data-label="10D Rank">39</td>
+<td class="mobile-extra" data-label="20D Rank">48</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">MDLN, SOLV, RMD, BAX, COO</td>
+</tr>
+<tr>
+<td data-label="Rank">47</td>
+<td data-label="Industry">Healthcare Plans</td>
+<td class="mobile-extra" data-label="Composite Rank">70</td>
+<td class="mobile-extra" data-label="Stocks">10</td>
+<td class="mobile-extra negative" data-label="5D">-5.1%</td>
+<td class="negative" data-label="10D">-3.2%</td>
+<td class="mobile-extra negative" data-label="20D">-16.7%</td>
+<td data-label="5D/10D Breadth">15%</td>
+<td class="mobile-extra" data-label="5D Rank">44</td>
+<td class="mobile-extra" data-label="10D Rank">22</td>
+<td class="mobile-extra" data-label="20D Rank">84</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">ALHC, HUM, PGNY, CLOV, UNH</td>
+</tr>
+<tr>
+<td data-label="Rank">48</td>
+<td data-label="Industry">Agricultural Inputs</td>
+<td class="mobile-extra" data-label="Composite Rank">80</td>
+<td class="mobile-extra" data-label="Stocks">5</td>
+<td class="mobile-extra negative" data-label="5D">-1.8%</td>
+<td class="negative" data-label="10D">-8.3%</td>
+<td class="mobile-extra negative" data-label="20D">-12.5%</td>
+<td data-label="5D/10D Breadth">20%</td>
+<td class="mobile-extra" data-label="5D Rank">17</td>
+<td class="mobile-extra" data-label="10D Rank">58</td>
+<td class="mobile-extra" data-label="20D Rank">73</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">MOS, NTR, CTVA, CF, FMC</td>
+</tr>
+<tr>
+<td data-label="Rank">49</td>
+<td data-label="Industry">Specialty Business Services</td>
+<td class="mobile-extra" data-label="Composite Rank">35</td>
+<td class="mobile-extra" data-label="Stocks">12</td>
+<td class="mobile-extra negative" data-label="5D">-5.2%</td>
+<td class="negative" data-label="10D">-6.8%</td>
+<td class="mobile-extra negative" data-label="20D">-6.8%</td>
+<td data-label="5D/10D Breadth">17%</td>
+<td class="mobile-extra" data-label="5D Rank">49</td>
+<td class="mobile-extra" data-label="10D Rank">49</td>
+<td class="mobile-extra" data-label="20D Rank">50</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">CPRT, RELX, AMTM, ARMK, CTAS</td>
+</tr>
+<tr>
+<td data-label="Rank">50</td>
+<td data-label="Industry">Computer Hardware</td>
+<td class="mobile-extra" data-label="Composite Rank">55</td>
+<td class="mobile-extra" data-label="Stocks">15</td>
+<td class="mobile-extra negative" data-label="5D">-5.6%</td>
+<td class="negative" data-label="10D">-8.8%</td>
+<td class="mobile-extra negative" data-label="20D">-2.4%</td>
+<td data-label="5D/10D Breadth">10%</td>
+<td class="mobile-extra" data-label="5D Rank">52</td>
+<td class="mobile-extra" data-label="10D Rank">62</td>
+<td class="mobile-extra" data-label="20D Rank">23</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">RGTI, IONQ, QBTS, QUBT, ANET</td>
+</tr>
+<tr>
+<td data-label="Rank">51</td>
+<td data-label="Industry">Financial Data &amp; Stock Exchanges</td>
+<td class="mobile-extra" data-label="Composite Rank">25</td>
+<td class="mobile-extra" data-label="Stocks">7</td>
+<td class="mobile-extra negative" data-label="5D">-6.2%</td>
+<td class="negative" data-label="10D">-4.7%</td>
+<td class="mobile-extra negative" data-label="20D">-7.1%</td>
+<td data-label="5D/10D Breadth">7%</td>
+<td class="mobile-extra" data-label="5D Rank">57</td>
+<td class="mobile-extra" data-label="10D Rank">36</td>
+<td class="mobile-extra" data-label="20D Rank">52</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">CBOE, CME, ICE, NDAQ, SPGI</td>
+</tr>
+<tr>
+<td data-label="Rank">52</td>
+<td data-label="Industry">Specialty Chemicals</td>
+<td class="mobile-extra" data-label="Composite Rank">46</td>
+<td class="mobile-extra" data-label="Stocks">17</td>
+<td class="mobile-extra negative" data-label="5D">-4.8%</td>
+<td class="negative" data-label="10D">-6.8%</td>
+<td class="mobile-extra negative" data-label="20D">-6.7%</td>
+<td data-label="5D/10D Breadth">6%</td>
+<td class="mobile-extra" data-label="5D Rank">42</td>
+<td class="mobile-extra" data-label="10D Rank">50</td>
+<td class="mobile-extra" data-label="20D Rank">49</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">SOLS, SQM, AXTA, PRM, ECVT</td>
+</tr>
+<tr>
+<td data-label="Rank">53</td>
+<td data-label="Industry">Rental &amp; Leasing Services</td>
+<td class="mobile-extra" data-label="Composite Rank">37</td>
+<td class="mobile-extra" data-label="Stocks">6</td>
+<td class="mobile-extra negative" data-label="5D">-5.6%</td>
+<td class="negative" data-label="10D">-9.2%</td>
+<td class="mobile-extra negative" data-label="20D">-5.1%</td>
+<td data-label="5D/10D Breadth">17%</td>
+<td class="mobile-extra" data-label="5D Rank">51</td>
+<td class="mobile-extra" data-label="10D Rank">63</td>
+<td class="mobile-extra" data-label="20D Rank">42</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">VSTS, AER, SUNB, EQPT, WSC</td>
+</tr>
+<tr>
+<td data-label="Rank">54</td>
+<td data-label="Industry">Oil &amp; Gas Midstream</td>
+<td class="mobile-extra" data-label="Composite Rank">38</td>
+<td class="mobile-extra" data-label="Stocks">22</td>
+<td class="mobile-extra negative" data-label="5D">-7.8%</td>
+<td class="negative" data-label="10D">-6.2%</td>
+<td class="mobile-extra negative" data-label="20D">-3.4%</td>
+<td data-label="5D/10D Breadth">2%</td>
+<td class="mobile-extra" data-label="5D Rank">73</td>
+<td class="mobile-extra" data-label="10D Rank">44</td>
+<td class="mobile-extra" data-label="20D Rank">29</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">GLNG, CMBT, MPLX, TRP, WMB</td>
+</tr>
+<tr>
+<td data-label="Rank">55</td>
+<td data-label="Industry">Apparel Retail</td>
+<td class="mobile-extra" data-label="Composite Rank">39</td>
+<td class="mobile-extra" data-label="Stocks">8</td>
+<td class="mobile-extra negative" data-label="5D">-3.1%</td>
+<td class="negative" data-label="10D">-10.6%</td>
+<td class="mobile-extra negative" data-label="20D">-6.9%</td>
+<td data-label="5D/10D Breadth">6%</td>
+<td class="mobile-extra" data-label="5D Rank">25</td>
+<td class="mobile-extra" data-label="10D Rank">69</td>
+<td class="mobile-extra" data-label="20D Rank">51</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">TJX, URBN, ANF, ROST, LULU</td>
+</tr>
+<tr>
+<td data-label="Rank">56</td>
+<td data-label="Industry">Software - Application</td>
+<td class="mobile-extra" data-label="Composite Rank">43</td>
+<td class="mobile-extra" data-label="Stocks">74</td>
+<td class="mobile-extra negative" data-label="5D">-6.6%</td>
+<td class="negative" data-label="10D">-6.6%</td>
+<td class="mobile-extra negative" data-label="20D">-8.4%</td>
+<td data-label="5D/10D Breadth">16%</td>
+<td class="mobile-extra" data-label="5D Rank">63</td>
+<td class="mobile-extra" data-label="10D Rank">48</td>
+<td class="mobile-extra" data-label="20D Rank">56</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">QNT, SHOP, GRND, PD, APPS</td>
+</tr>
+<tr>
+<td data-label="Rank">57</td>
+<td data-label="Industry">Health Information Services</td>
+<td class="mobile-extra" data-label="Composite Rank">40</td>
+<td class="mobile-extra" data-label="Stocks">12</td>
+<td class="mobile-extra negative" data-label="5D">-6.6%</td>
+<td class="negative" data-label="10D">-4.7%</td>
+<td class="mobile-extra negative" data-label="20D">-12.0%</td>
+<td data-label="5D/10D Breadth">12%</td>
+<td class="mobile-extra" data-label="5D Rank">61</td>
+<td class="mobile-extra" data-label="10D Rank">37</td>
+<td class="mobile-extra" data-label="20D Rank">72</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">HNGE, TXG, TDOC, BTSG, VEEV</td>
+</tr>
+<tr>
+<td data-label="Rank">58</td>
+<td data-label="Industry">Grocery Stores</td>
+<td class="mobile-extra" data-label="Composite Rank">66</td>
+<td class="mobile-extra" data-label="Stocks">5</td>
+<td class="mobile-extra negative" data-label="5D">-7.2%</td>
+<td class="negative" data-label="10D">-4.2%</td>
+<td class="mobile-extra negative" data-label="20D">-13.4%</td>
+<td data-label="5D/10D Breadth">10%</td>
+<td class="mobile-extra" data-label="5D Rank">68</td>
+<td class="mobile-extra" data-label="10D Rank">30</td>
+<td class="mobile-extra" data-label="20D Rank">76</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">GO, KR, SFM, ACI, DNUT</td>
+</tr>
+<tr>
+<td data-label="Rank">59</td>
+<td data-label="Industry">Real Estate Services</td>
+<td class="mobile-extra" data-label="Composite Rank">51</td>
+<td class="mobile-extra" data-label="Stocks">9</td>
+<td class="mobile-extra negative" data-label="5D">-7.3%</td>
+<td class="negative" data-label="10D">-7.9%</td>
+<td class="mobile-extra negative" data-label="20D">-5.7%</td>
+<td data-label="5D/10D Breadth">11%</td>
+<td class="mobile-extra" data-label="5D Rank">70</td>
+<td class="mobile-extra" data-label="10D Rank">56</td>
+<td class="mobile-extra" data-label="20D Rank">45</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">IHS, BEKE, CBRE, CSGP, NMRK</td>
+</tr>
+<tr>
+<td data-label="Rank">60</td>
+<td data-label="Industry">Chemicals</td>
+<td class="mobile-extra" data-label="Composite Rank">78</td>
+<td class="mobile-extra" data-label="Stocks">8</td>
+<td class="mobile-extra negative" data-label="5D">-11.9%</td>
+<td class="negative" data-label="10D">-5.8%</td>
+<td class="mobile-extra negative" data-label="20D">-10.3%</td>
+<td data-label="5D/10D Breadth">19%</td>
+<td class="mobile-extra" data-label="5D Rank">86</td>
+<td class="mobile-extra" data-label="10D Rank">42</td>
+<td class="mobile-extra" data-label="20D Rank">63</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">ASPI, GPRE, CE, DOW, OLN</td>
+</tr>
+<tr>
+<td data-label="Rank">61</td>
+<td data-label="Industry">Leisure</td>
+<td class="mobile-extra" data-label="Composite Rank">36</td>
+<td class="mobile-extra" data-label="Stocks">9</td>
+<td class="mobile-extra negative" data-label="5D">-8.0%</td>
+<td class="negative" data-label="10D">-7.0%</td>
+<td class="mobile-extra negative" data-label="20D">-8.6%</td>
+<td data-label="5D/10D Breadth">17%</td>
+<td class="mobile-extra" data-label="5D Rank">76</td>
+<td class="mobile-extra" data-label="10D Rank">53</td>
+<td class="mobile-extra" data-label="20D Rank">57</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">HAS, CALY, MAT, AS, LTH</td>
+</tr>
+<tr>
+<td data-label="Rank">62</td>
+<td data-label="Industry">Household &amp; Personal Products</td>
+<td class="mobile-extra" data-label="Composite Rank">29</td>
+<td class="mobile-extra" data-label="Stocks">11</td>
+<td class="mobile-extra negative" data-label="5D">-8.7%</td>
+<td class="negative" data-label="10D">-6.8%</td>
+<td class="mobile-extra negative" data-label="20D">-7.7%</td>
+<td data-label="5D/10D Breadth">9%</td>
+<td class="mobile-extra" data-label="5D Rank">78</td>
+<td class="mobile-extra" data-label="10D Rank">51</td>
+<td class="mobile-extra" data-label="20D Rank">54</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">CLX, UL, PG, CHD, KMB</td>
+</tr>
+<tr>
+<td data-label="Rank">63</td>
+<td data-label="Industry">Electronic Components</td>
+<td class="mobile-extra" data-label="Composite Rank">75</td>
+<td class="mobile-extra" data-label="Stocks">10</td>
+<td class="mobile-extra negative" data-label="5D">-4.4%</td>
+<td class="negative" data-label="10D">-14.3%</td>
+<td class="mobile-extra negative" data-label="20D">-9.1%</td>
+<td data-label="5D/10D Breadth">10%</td>
+<td class="mobile-extra" data-label="5D Rank">37</td>
+<td class="mobile-extra" data-label="10D Rank">80</td>
+<td class="mobile-extra" data-label="20D Rank">59</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">RAL, FLEX, TEL, CLS, LPTH</td>
+</tr>
+<tr>
+<td data-label="Rank">64</td>
+<td data-label="Industry">Building Products &amp; Equipment</td>
+<td class="mobile-extra" data-label="Composite Rank">44</td>
+<td class="mobile-extra" data-label="Stocks">8</td>
+<td class="mobile-extra negative" data-label="5D">-7.0%</td>
+<td class="negative" data-label="10D">-9.5%</td>
+<td class="mobile-extra negative" data-label="20D">-5.2%</td>
+<td data-label="5D/10D Breadth">0%</td>
+<td class="mobile-extra" data-label="5D Rank">66</td>
+<td class="mobile-extra" data-label="10D Rank">66</td>
+<td class="mobile-extra" data-label="20D Rank">43</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">TT, CARR, JCI, JBI, TREX</td>
+</tr>
+<tr>
+<td data-label="Rank">65</td>
+<td data-label="Industry">Specialty Industrial Machinery</td>
+<td class="mobile-extra" data-label="Composite Rank">65</td>
+<td class="mobile-extra" data-label="Stocks">21</td>
+<td class="mobile-extra negative" data-label="5D">-5.7%</td>
+<td class="negative" data-label="10D">-11.6%</td>
+<td class="mobile-extra negative" data-label="20D">-8.9%</td>
+<td data-label="5D/10D Breadth">7%</td>
+<td class="mobile-extra" data-label="5D Rank">53</td>
+<td class="mobile-extra" data-label="10D Rank">72</td>
+<td class="mobile-extra" data-label="20D Rank">58</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">EROC, MIR, GGG, XYL, AOS</td>
+</tr>
+<tr>
+<td data-label="Rank">66</td>
+<td data-label="Industry">Information Technology Services</td>
+<td class="mobile-extra" data-label="Composite Rank">52</td>
+<td class="mobile-extra" data-label="Stocks">32</td>
+<td class="mobile-extra negative" data-label="5D">-7.9%</td>
+<td class="negative" data-label="10D">-8.5%</td>
+<td class="mobile-extra negative" data-label="20D">-10.5%</td>
+<td data-label="5D/10D Breadth">11%</td>
+<td class="mobile-extra" data-label="5D Rank">74</td>
+<td class="mobile-extra" data-label="10D Rank">59</td>
+<td class="mobile-extra" data-label="20D Rank">64</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">IBM, BR, WYFI, CLVT, NABL</td>
+</tr>
+<tr>
+<td data-label="Rank">67</td>
+<td data-label="Industry">Solar</td>
+<td class="mobile-extra" data-label="Composite Rank">86</td>
+<td class="mobile-extra" data-label="Stocks">8</td>
+<td class="mobile-extra negative" data-label="5D">-3.1%</td>
+<td class="negative" data-label="10D">-15.6%</td>
+<td class="mobile-extra negative" data-label="20D">-23.6%</td>
+<td data-label="5D/10D Breadth">12%</td>
+<td class="mobile-extra" data-label="5D Rank">26</td>
+<td class="mobile-extra" data-label="10D Rank">82</td>
+<td class="mobile-extra" data-label="20D Rank">87</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">RUN, NXT, FSLR, ENPH, SEDG</td>
+</tr>
+<tr>
+<td data-label="Rank">68</td>
+<td data-label="Industry">Oil &amp; Gas Integrated</td>
+<td class="mobile-extra" data-label="Composite Rank">68</td>
+<td class="mobile-extra" data-label="Stocks">10</td>
+<td class="mobile-extra negative" data-label="5D">-7.2%</td>
+<td class="negative" data-label="10D">-8.8%</td>
+<td class="mobile-extra negative" data-label="20D">-10.6%</td>
+<td data-label="5D/10D Breadth">5%</td>
+<td class="mobile-extra" data-label="5D Rank">69</td>
+<td class="mobile-extra" data-label="10D Rank">61</td>
+<td class="mobile-extra" data-label="20D Rank">65</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">YPF, SU, PBR, SHEL, BP</td>
+</tr>
+<tr>
+<td data-label="Rank">69</td>
+<td data-label="Industry">Packaging &amp; Containers</td>
+<td class="mobile-extra" data-label="Composite Rank">59</td>
+<td class="mobile-extra" data-label="Stocks">7</td>
+<td class="mobile-extra negative" data-label="5D">-6.5%</td>
+<td class="negative" data-label="10D">-10.5%</td>
+<td class="mobile-extra negative" data-label="20D">-9.2%</td>
+<td data-label="5D/10D Breadth">0%</td>
+<td class="mobile-extra" data-label="5D Rank">60</td>
+<td class="mobile-extra" data-label="10D Rank">68</td>
+<td class="mobile-extra" data-label="20D Rank">60</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">AMBP, BALL, IP, SW, AMCR</td>
+</tr>
+<tr>
+<td data-label="Rank">70</td>
+<td data-label="Industry">Industrial Distribution</td>
+<td class="mobile-extra" data-label="Composite Rank">50</td>
+<td class="mobile-extra" data-label="Stocks">6</td>
+<td class="mobile-extra negative" data-label="5D">-6.8%</td>
+<td class="negative" data-label="10D">-10.3%</td>
+<td class="mobile-extra negative" data-label="20D">-9.8%</td>
+<td data-label="5D/10D Breadth">0%</td>
+<td class="mobile-extra" data-label="5D Rank">64</td>
+<td class="mobile-extra" data-label="10D Rank">67</td>
+<td class="mobile-extra" data-label="20D Rank">61</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">FAST, FERG, CNM, QXO, DNOW</td>
+</tr>
+<tr>
+<td data-label="Rank">71</td>
+<td data-label="Industry">Uranium</td>
+<td class="mobile-extra" data-label="Composite Rank">83</td>
+<td class="mobile-extra" data-label="Stocks">6</td>
+<td class="mobile-extra negative" data-label="5D">-5.8%</td>
+<td class="negative" data-label="10D">-13.3%</td>
+<td class="mobile-extra negative" data-label="20D">-11.4%</td>
+<td data-label="5D/10D Breadth">0%</td>
+<td class="mobile-extra" data-label="5D Rank">55</td>
+<td class="mobile-extra" data-label="10D Rank">76</td>
+<td class="mobile-extra" data-label="20D Rank">68</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">CCJ, DNN, NXE, UUUU, UEC</td>
+</tr>
+<tr>
+<td data-label="Rank">72</td>
+<td data-label="Industry">Banks - Regional</td>
+<td class="mobile-extra" data-label="Composite Rank">73</td>
+<td class="mobile-extra" data-label="Stocks">36</td>
+<td class="mobile-extra negative" data-label="5D">-7.2%</td>
+<td class="negative" data-label="10D">-11.0%</td>
+<td class="mobile-extra negative" data-label="20D">-13.1%</td>
+<td data-label="5D/10D Breadth">8%</td>
+<td class="mobile-extra" data-label="5D Rank">67</td>
+<td class="mobile-extra" data-label="10D Rank">71</td>
+<td class="mobile-extra" data-label="20D Rank">74</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">GGAL, HDB, IBN, NU, NWG</td>
+</tr>
+<tr>
+<td data-label="Rank">73</td>
+<td data-label="Industry">Oil &amp; Gas Refining &amp; Marketing</td>
+<td class="mobile-extra" data-label="Composite Rank">72</td>
+<td class="mobile-extra" data-label="Stocks">6</td>
+<td class="mobile-extra negative" data-label="5D">-6.6%</td>
+<td class="negative" data-label="10D">-9.4%</td>
+<td class="mobile-extra negative" data-label="20D">-13.6%</td>
+<td data-label="5D/10D Breadth">0%</td>
+<td class="mobile-extra" data-label="5D Rank">62</td>
+<td class="mobile-extra" data-label="10D Rank">65</td>
+<td class="mobile-extra" data-label="20D Rank">78</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">UGP, VLO, PSX, PBF, MPC</td>
+</tr>
+<tr>
+<td data-label="Rank">74</td>
+<td data-label="Industry">Apparel Manufacturing</td>
+<td class="mobile-extra" data-label="Composite Rank">34</td>
+<td class="mobile-extra" data-label="Stocks">6</td>
+<td class="mobile-extra negative" data-label="5D">-8.0%</td>
+<td class="negative" data-label="10D">-12.1%</td>
+<td class="mobile-extra negative" data-label="20D">-11.3%</td>
+<td data-label="5D/10D Breadth">8%</td>
+<td class="mobile-extra" data-label="5D Rank">75</td>
+<td class="mobile-extra" data-label="10D Rank">74</td>
+<td class="mobile-extra" data-label="20D Rank">67</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">FIGS, PVH, LEVI, UA, VFC</td>
+</tr>
+<tr>
+<td data-label="Rank">75</td>
+<td data-label="Industry">Banks - Diversified</td>
+<td class="mobile-extra" data-label="Composite Rank">74</td>
+<td class="mobile-extra" data-label="Stocks">16</td>
+<td class="mobile-extra negative" data-label="5D">-7.7%</td>
+<td class="negative" data-label="10D">-9.4%</td>
+<td class="mobile-extra negative" data-label="20D">-13.2%</td>
+<td data-label="5D/10D Breadth">0%</td>
+<td class="mobile-extra" data-label="5D Rank">72</td>
+<td class="mobile-extra" data-label="10D Rank">64</td>
+<td class="mobile-extra" data-label="20D Rank">75</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">RY, TD, BNS, ING, BBVA</td>
+</tr>
+<tr>
+<td data-label="Rank">76</td>
+<td data-label="Industry">Capital Markets</td>
+<td class="mobile-extra" data-label="Composite Rank">82</td>
+<td class="mobile-extra" data-label="Stocks">31</td>
+<td class="mobile-extra negative" data-label="5D">-6.4%</td>
+<td class="negative" data-label="10D">-14.0%</td>
+<td class="mobile-extra negative" data-label="20D">-13.9%</td>
+<td data-label="5D/10D Breadth">6%</td>
+<td class="mobile-extra" data-label="5D Rank">59</td>
+<td class="mobile-extra" data-label="10D Rank">79</td>
+<td class="mobile-extra" data-label="20D Rank">79</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">TIGR, IBKR, TW, SCHW, MIAX</td>
+</tr>
+<tr>
+<td data-label="Rank">77</td>
+<td data-label="Industry">Asset Management</td>
+<td class="mobile-extra" data-label="Composite Rank">64</td>
+<td class="mobile-extra" data-label="Stocks">28</td>
+<td class="mobile-extra negative" data-label="5D">-8.1%</td>
+<td class="negative" data-label="10D">-12.3%</td>
+<td class="mobile-extra negative" data-label="20D">-11.7%</td>
+<td data-label="5D/10D Breadth">0%</td>
+<td class="mobile-extra" data-label="5D Rank">77</td>
+<td class="mobile-extra" data-label="10D Rank">75</td>
+<td class="mobile-extra" data-label="20D Rank">69</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">BN, BXSL, HTGC, FSK, ARCC</td>
+</tr>
+<tr>
+<td data-label="Rank">78</td>
+<td data-label="Industry">Oil &amp; Gas Equipment &amp; Services</td>
+<td class="mobile-extra" data-label="Composite Rank">77</td>
+<td class="mobile-extra" data-label="Stocks">17</td>
+<td class="mobile-extra negative" data-label="5D">-10.9%</td>
+<td class="negative" data-label="10D">-13.6%</td>
+<td class="mobile-extra negative" data-label="20D">-9.8%</td>
+<td data-label="5D/10D Breadth">0%</td>
+<td class="mobile-extra" data-label="5D Rank">84</td>
+<td class="mobile-extra" data-label="10D Rank">78</td>
+<td class="mobile-extra" data-label="20D Rank">62</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">TS, NOV, FTI, NESR, AROC</td>
+</tr>
+<tr>
+<td data-label="Rank">79</td>
+<td data-label="Industry">Electrical Equipment &amp; Parts</td>
+<td class="mobile-extra" data-label="Composite Rank">81</td>
+<td class="mobile-extra" data-label="Stocks">12</td>
+<td class="mobile-extra negative" data-label="5D">-7.4%</td>
+<td class="negative" data-label="10D">-17.2%</td>
+<td class="mobile-extra negative" data-label="20D">-11.8%</td>
+<td data-label="5D/10D Breadth">4%</td>
+<td class="mobile-extra" data-label="5D Rank">71</td>
+<td class="mobile-extra" data-label="10D Rank">86</td>
+<td class="mobile-extra" data-label="20D Rank">70</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">NVT, HAYW, FPS, AMPX, PLUG</td>
+</tr>
+<tr>
+<td data-label="Rank">80</td>
+<td data-label="Industry">Copper</td>
+<td class="mobile-extra" data-label="Composite Rank">85</td>
+<td class="mobile-extra" data-label="Stocks">6</td>
+<td class="mobile-extra negative" data-label="5D">-8.9%</td>
+<td class="negative" data-label="10D">-10.7%</td>
+<td class="mobile-extra negative" data-label="20D">-15.7%</td>
+<td data-label="5D/10D Breadth">0%</td>
+<td class="mobile-extra" data-label="5D Rank">79</td>
+<td class="mobile-extra" data-label="10D Rank">70</td>
+<td class="mobile-extra" data-label="20D Rank">81</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">FCX, HBM, IE, SCCO, TGB</td>
+</tr>
+<tr>
+<td data-label="Rank">81</td>
+<td data-label="Industry">Semiconductor Equipment &amp; Materials</td>
+<td class="mobile-extra" data-label="Composite Rank">84</td>
+<td class="mobile-extra" data-label="Stocks">17</td>
+<td class="mobile-extra negative" data-label="5D">-6.9%</td>
+<td class="negative" data-label="10D">-16.2%</td>
+<td class="mobile-extra negative" data-label="20D">-14.2%</td>
+<td data-label="5D/10D Breadth">3%</td>
+<td class="mobile-extra" data-label="5D Rank">65</td>
+<td class="mobile-extra" data-label="10D Rank">85</td>
+<td class="mobile-extra" data-label="20D Rank">80</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">ASML, FORM, VECO, COHU, TER</td>
+</tr>
+<tr>
+<td data-label="Rank">82</td>
+<td data-label="Industry">Insurance - Life</td>
+<td class="mobile-extra" data-label="Composite Rank">71</td>
+<td class="mobile-extra" data-label="Stocks">7</td>
+<td class="mobile-extra negative" data-label="5D">-10.3%</td>
+<td class="negative" data-label="10D">-12.0%</td>
+<td class="mobile-extra negative" data-label="20D">-13.5%</td>
+<td data-label="5D/10D Breadth">0%</td>
+<td class="mobile-extra" data-label="5D Rank">82</td>
+<td class="mobile-extra" data-label="10D Rank">73</td>
+<td class="mobile-extra" data-label="20D Rank">77</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">MFC, PUK, AFL, GNW, PRU</td>
+</tr>
+<tr>
+<td data-label="Rank">83</td>
+<td data-label="Industry">Steel</td>
+<td class="mobile-extra" data-label="Composite Rank">79</td>
+<td class="mobile-extra" data-label="Stocks">5</td>
+<td class="mobile-extra negative" data-label="5D">-10.8%</td>
+<td class="negative" data-label="10D">-15.8%</td>
+<td class="mobile-extra negative" data-label="20D">-12.0%</td>
+<td data-label="5D/10D Breadth">0%</td>
+<td class="mobile-extra" data-label="5D Rank">83</td>
+<td class="mobile-extra" data-label="10D Rank">83</td>
+<td class="mobile-extra" data-label="20D Rank">71</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">MT, NUE, GGB, CLF, SID</td>
+</tr>
+<tr>
+<td data-label="Rank">84</td>
+<td data-label="Industry">Footwear &amp; Accessories</td>
+<td class="mobile-extra" data-label="Composite Rank">67</td>
+<td class="mobile-extra" data-label="Stocks">5</td>
+<td class="mobile-extra negative" data-label="5D">-9.9%</td>
+<td class="negative" data-label="10D">-13.3%</td>
+<td class="mobile-extra negative" data-label="20D">-16.2%</td>
+<td data-label="5D/10D Breadth">0%</td>
+<td class="mobile-extra" data-label="5D Rank">81</td>
+<td class="mobile-extra" data-label="10D Rank">77</td>
+<td class="mobile-extra" data-label="20D Rank">82</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">NKE, ONON, DECK, CROX, BIRK</td>
+</tr>
+<tr>
+<td data-label="Rank">85</td>
+<td data-label="Industry">Oil &amp; Gas E&amp;P</td>
+<td class="mobile-extra" data-label="Composite Rank">76</td>
+<td class="mobile-extra" data-label="Stocks">26</td>
+<td class="mobile-extra negative" data-label="5D">-12.1%</td>
+<td class="negative" data-label="10D">-15.2%</td>
+<td class="mobile-extra negative" data-label="20D">-16.4%</td>
+<td data-label="5D/10D Breadth">0%</td>
+<td class="mobile-extra" data-label="5D Rank">87</td>
+<td class="mobile-extra" data-label="10D Rank">81</td>
+<td class="mobile-extra" data-label="20D Rank">83</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">EXE, BTE, CNQ, EOG, DVN</td>
+</tr>
+<tr>
+<td data-label="Rank">86</td>
+<td data-label="Industry">Other Industrial Metals &amp; Mining</td>
+<td class="mobile-extra" data-label="Composite Rank">87</td>
+<td class="mobile-extra" data-label="Stocks">21</td>
+<td class="mobile-extra negative" data-label="5D">-9.5%</td>
+<td class="negative" data-label="10D">-19.2%</td>
+<td class="mobile-extra negative" data-label="20D">-20.1%</td>
+<td data-label="5D/10D Breadth">2%</td>
+<td class="mobile-extra" data-label="5D Rank">80</td>
+<td class="mobile-extra" data-label="10D Rank">87</td>
+<td class="mobile-extra" data-label="20D Rank">85</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">VZLA, RIO, BHP, VALE, SLI</td>
+</tr>
+<tr>
+<td data-label="Rank">87</td>
+<td data-label="Industry">Specialty Retail</td>
+<td class="mobile-extra" data-label="Composite Rank">63</td>
+<td class="mobile-extra" data-label="Stocks">13</td>
+<td class="mobile-extra negative" data-label="5D">-11.3%</td>
+<td class="negative" data-label="10D">-15.8%</td>
+<td class="mobile-extra negative" data-label="20D">-20.9%</td>
+<td data-label="5D/10D Breadth">4%</td>
+<td class="mobile-extra" data-label="5D Rank">85</td>
+<td class="mobile-extra" data-label="10D Rank">84</td>
+<td class="mobile-extra" data-label="20D Rank">86</td>
+<td class="mobile-extra" data-label="Top 5 Tickers">EYE, SBH, TSCO, WSM, BBY</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="theme-watch">Theme Watch</h2>
+<p>Qualifiers gained at least 4% in three sessions, closed above SMA21, and averaged at least $100M in daily dollar volume over the prior 20 sessions. Tickers are ordered by three-session return.</p>
+<div class="table-scroll"><table class="theme-watch-table">
+<thead>
+<tr>
+<th>Industry</th>
+<th>Qualified</th>
+<th>Top 5 Qualifying Tickers</th>
+<th>Alert Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Semiconductors</td>
+<td>8 of 12</td>
+<td>LAES, LSCC, AVGO, CBRS, SMTC</td>
+<td>Continuing since Dec 11</td>
+</tr>
+</tbody>
+</table></div>
+<p>The early-move screen uses the scan described in James Muninn’s article on how Martin Luk and Qullamaggie track emerging themes. The implementation and backtest results are Market Compass’s own. <a href="https://x.com/Muninn/status/2128860406135337299">Read Muninn’s original post on X</a>.</p>
+<p><a href="theme-watch-heatmap.png"><img alt="Theme Watch participation heatmap. Open full-size image." src="theme-watch-heatmap.png" /></a></p>
+<p><a href="theme-watch-heatmap.png">Open full-size heatmap</a></p>
+<h2 id="leading-industries">Leading Industries</h2>
+<div class="table-scroll"><table class="mobile-wide">
+<thead>
+<tr>
+<th data-label="Industry">Industry</th>
+<th data-label="Rank">Rank</th>
+<th class="mobile-extra" data-label="ETF">ETF</th>
+<th class="mobile-extra" data-label="7d">7d</th>
+<th class="mobile-extra" data-label="14d">14d</th>
+<th class="mobile-extra" data-label="28d">28d</th>
+<th class="mobile-extra" data-label="42d">42d</th>
+<th class="mobile-extra" data-label="Chg 42d">Chg 42d</th>
+<th class="mobile-extra" data-label="Size">Size</th>
+<th data-label="20D">20D</th>
+<th class="mobile-extra" data-label="60D">60D</th>
+<th class="mobile-extra" data-label="Composite">Composite</th>
+<th data-label="Active Setups">Active Setups</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Industry">Advertising Agencies</td>
+<td data-label="Rank">1</td>
+<td class="mobile-extra" data-label="ETF">N/A</td>
+<td class="mobile-extra" data-label="7d">2</td>
+<td class="mobile-extra" data-label="14d">1</td>
+<td class="mobile-extra" data-label="28d">1</td>
+<td class="mobile-extra" data-label="42d">40</td>
+<td class="mobile-extra positive" data-label="Chg 42d">+39</td>
+<td class="mobile-extra" data-label="Size">6</td>
+<td class="negative" data-label="20D">-0.6%</td>
+<td class="mobile-extra" data-label="60D">18.7%</td>
+<td class="mobile-extra" data-label="Composite">0.874</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">REIT - Healthcare Facilities</td>
+<td data-label="Rank">2</td>
+<td class="mobile-extra" data-label="ETF">XLRE</td>
+<td class="mobile-extra" data-label="7d">13</td>
+<td class="mobile-extra" data-label="14d">27</td>
+<td class="mobile-extra" data-label="28d">34</td>
+<td class="mobile-extra" data-label="42d">47</td>
+<td class="mobile-extra positive" data-label="Chg 42d">+45</td>
+<td class="mobile-extra" data-label="Size">10</td>
+<td data-label="20D">6.8%</td>
+<td class="mobile-extra" data-label="60D">1.0%</td>
+<td class="mobile-extra" data-label="Composite">0.849</td>
+<td data-label="Active Setups">1</td>
+</tr>
+<tr>
+<td data-label="Industry">REIT - Residential</td>
+<td data-label="Rank">3</td>
+<td class="mobile-extra" data-label="ETF">XLRE</td>
+<td class="mobile-extra" data-label="7d">15</td>
+<td class="mobile-extra" data-label="14d">16</td>
+<td class="mobile-extra" data-label="28d">33</td>
+<td class="mobile-extra" data-label="42d">42</td>
+<td class="mobile-extra positive" data-label="Chg 42d">+39</td>
+<td class="mobile-extra" data-label="Size">7</td>
+<td data-label="20D">1.0%</td>
+<td class="mobile-extra" data-label="60D">4.1%</td>
+<td class="mobile-extra" data-label="Composite">0.839</td>
+<td data-label="Active Setups">1</td>
+</tr>
+<tr>
+<td data-label="Industry">Restaurants</td>
+<td data-label="Rank">4</td>
+<td class="mobile-extra" data-label="ETF">N/A</td>
+<td class="mobile-extra" data-label="7d">6</td>
+<td class="mobile-extra" data-label="14d">3</td>
+<td class="mobile-extra" data-label="28d">11</td>
+<td class="mobile-extra" data-label="42d">9</td>
+<td class="mobile-extra positive" data-label="Chg 42d">+5</td>
+<td class="mobile-extra" data-label="Size">16</td>
+<td class="negative" data-label="20D">-0.6%</td>
+<td class="mobile-extra" data-label="60D">20.2%</td>
+<td class="mobile-extra" data-label="Composite">0.828</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">Medical Care Facilities</td>
+<td data-label="Rank">5</td>
+<td class="mobile-extra" data-label="ETF">IHF</td>
+<td class="mobile-extra" data-label="7d">18</td>
+<td class="mobile-extra" data-label="14d">7</td>
+<td class="mobile-extra" data-label="28d">5</td>
+<td class="mobile-extra" data-label="42d">11</td>
+<td class="mobile-extra positive" data-label="Chg 42d">+6</td>
+<td class="mobile-extra" data-label="Size">9</td>
+<td data-label="20D">0.1%</td>
+<td class="mobile-extra" data-label="60D">12.5%</td>
+<td class="mobile-extra" data-label="Composite">0.825</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">Insurance Brokers</td>
+<td data-label="Rank">6</td>
+<td class="mobile-extra" data-label="ETF">N/A</td>
+<td class="mobile-extra" data-label="7d">1</td>
+<td class="mobile-extra" data-label="14d">2</td>
+<td class="mobile-extra" data-label="28d">6</td>
+<td class="mobile-extra" data-label="42d">5</td>
+<td class="mobile-extra negative" data-label="Chg 42d">-1</td>
+<td class="mobile-extra" data-label="Size">6</td>
+<td class="negative" data-label="20D">-2.4%</td>
+<td class="mobile-extra" data-label="60D">10.0%</td>
+<td class="mobile-extra" data-label="Composite">0.767</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">Drug Manufacturers - Specialty &amp; Generic</td>
+<td data-label="Rank">7</td>
+<td class="mobile-extra" data-label="ETF">N/A</td>
+<td class="mobile-extra" data-label="7d">8</td>
+<td class="mobile-extra" data-label="14d">8</td>
+<td class="mobile-extra" data-label="28d">16</td>
+<td class="mobile-extra" data-label="42d">16</td>
+<td class="mobile-extra positive" data-label="Chg 42d">+9</td>
+<td class="mobile-extra" data-label="Size">17</td>
+<td class="negative" data-label="20D">-1.7%</td>
+<td class="mobile-extra" data-label="60D">3.6%</td>
+<td class="mobile-extra" data-label="Composite">0.757</td>
+<td data-label="Active Setups">1</td>
+</tr>
+<tr>
+<td data-label="Industry">Entertainment</td>
+<td data-label="Rank">8</td>
+<td class="mobile-extra" data-label="ETF">N/A</td>
+<td class="mobile-extra" data-label="7d">22</td>
+<td class="mobile-extra" data-label="14d">25</td>
+<td class="mobile-extra" data-label="28d">26</td>
+<td class="mobile-extra" data-label="42d">21</td>
+<td class="mobile-extra positive" data-label="Chg 42d">+13</td>
+<td class="mobile-extra" data-label="Size">14</td>
+<td class="negative" data-label="20D">-0.9%</td>
+<td class="mobile-extra" data-label="60D">3.9%</td>
+<td class="mobile-extra" data-label="Composite">0.737</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">Discount Stores</td>
+<td data-label="Rank">9</td>
+<td class="mobile-extra" data-label="ETF">XRT</td>
+<td class="mobile-extra" data-label="7d">4</td>
+<td class="mobile-extra" data-label="14d">6</td>
+<td class="mobile-extra" data-label="28d">2</td>
+<td class="mobile-extra" data-label="42d">3</td>
+<td class="mobile-extra negative" data-label="Chg 42d">-6</td>
+<td class="mobile-extra" data-label="Size">7</td>
+<td class="negative" data-label="20D">-3.6%</td>
+<td class="mobile-extra" data-label="60D">13.5%</td>
+<td class="mobile-extra" data-label="Composite">0.734</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">Telecom Services</td>
+<td data-label="Rank">10</td>
+<td class="mobile-extra" data-label="ETF">N/A</td>
+<td class="mobile-extra" data-label="7d">21</td>
+<td class="mobile-extra" data-label="14d">31</td>
+<td class="mobile-extra" data-label="28d">29</td>
+<td class="mobile-extra" data-label="42d">65</td>
+<td class="mobile-extra positive" data-label="Chg 42d">+55</td>
+<td class="mobile-extra" data-label="Size">19</td>
+<td class="negative" data-label="20D">-0.6%</td>
+<td class="mobile-extra negative" data-label="60D">-1.9%</td>
+<td class="mobile-extra" data-label="Composite">0.721</td>
+<td data-label="Active Setups">1</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Rank columns (7d–42d) show the industry's rank that many trading days ago — lower is stronger. Chg 42d = rank change vs 42 trading days ago — positive means the industry moved up. 20D and 60D are the mean stock return within the industry over that period. Active Setups: count of today's swing-trade candidates from this industry appearing across all signal screens.</em></p>
+<div class='leading-keywords'><strong>Advertising Agencies</strong> — strong growth potential · digital transformation · increased ad spending · innovative technologies · market recovery<br><strong>REIT - Healthcare Facilities</strong> — strong demand · aging population · healthcare expansion · stable income · growth potential<br><strong>REIT - Residential</strong> — rising rental demand · mortgage rate impact · strong occupancy rates · investment potential · market recovery<br><strong>Restaurants</strong> — consumer spending · dining trends · recovery potential · investment opportunities · stock performance<br><strong>Medical Care Facilities</strong> — industry growth · strong demand · favorable regulations · innovative technologies · investment potential<br><strong>Insurance Brokers</strong> — thriving industry · investment potential · market growth · disruption fears · short selling<br><strong>Drug Manufacturers - Specialty &amp; Generic</strong> — strong demand · innovative therapies · market expansion · regulatory approvals · cost efficiencies<br><strong>Entertainment</strong> — streaming growth · live sports · strong earnings · consumer spending · market optimism<br><strong>Discount Stores</strong> — discount retail growth · consumer spending · inflation resilience · market demand · investment potential<br><strong>Telecom Services</strong> — market cap growth · stock performance · sector uncertainty · investment opportunities · industry analysis</div>
+
+<h2 id="deteriorating-industries">Deteriorating Industries</h2>
+<div class="table-scroll"><table class="mobile-wide">
+<thead>
+<tr>
+<th data-label="Industry">Industry</th>
+<th data-label="Rank">Rank</th>
+<th class="mobile-extra" data-label="ETF">ETF</th>
+<th class="mobile-extra" data-label="7d">7d</th>
+<th class="mobile-extra" data-label="14d">14d</th>
+<th class="mobile-extra" data-label="28d">28d</th>
+<th class="mobile-extra" data-label="42d">42d</th>
+<th class="mobile-extra" data-label="Chg 42d">Chg 42d</th>
+<th class="mobile-extra" data-label="Size">Size</th>
+<th data-label="20D">20D</th>
+<th class="mobile-extra" data-label="60D">60D</th>
+<th class="mobile-extra" data-label="Composite">Composite</th>
+<th data-label="Active Setups">Active Setups</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Industry">Other Industrial Metals &amp; Mining</td>
+<td data-label="Rank">87</td>
+<td class="mobile-extra" data-label="ETF">N/A</td>
+<td class="mobile-extra" data-label="7d">87</td>
+<td class="mobile-extra" data-label="14d">86</td>
+<td class="mobile-extra" data-label="28d">87</td>
+<td class="mobile-extra" data-label="42d">86</td>
+<td class="mobile-extra negative" data-label="Chg 42d">-1</td>
+<td class="mobile-extra" data-label="Size">21</td>
+<td class="negative" data-label="20D">-20.1%</td>
+<td class="mobile-extra negative" data-label="60D">-50.6%</td>
+<td class="mobile-extra" data-label="Composite">0.023</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">Solar</td>
+<td data-label="Rank">86</td>
+<td class="mobile-extra" data-label="ETF">TAN</td>
+<td class="mobile-extra" data-label="7d">84</td>
+<td class="mobile-extra" data-label="14d">80</td>
+<td class="mobile-extra" data-label="28d">71</td>
+<td class="mobile-extra" data-label="42d">62</td>
+<td class="mobile-extra negative" data-label="Chg 42d">-24</td>
+<td class="mobile-extra" data-label="Size">8</td>
+<td class="negative" data-label="20D">-23.6%</td>
+<td class="mobile-extra negative" data-label="60D">-31.0%</td>
+<td class="mobile-extra" data-label="Composite">0.044</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">Copper</td>
+<td data-label="Rank">85</td>
+<td class="mobile-extra" data-label="ETF">COPX</td>
+<td class="mobile-extra" data-label="7d">83</td>
+<td class="mobile-extra" data-label="14d">85</td>
+<td class="mobile-extra" data-label="28d">84</td>
+<td class="mobile-extra" data-label="42d">79</td>
+<td class="mobile-extra negative" data-label="Chg 42d">-6</td>
+<td class="mobile-extra" data-label="Size">6</td>
+<td class="negative" data-label="20D">-15.7%</td>
+<td class="mobile-extra negative" data-label="60D">-37.2%</td>
+<td class="mobile-extra" data-label="Composite">0.066</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">Semiconductor Equipment &amp; Materials</td>
+<td data-label="Rank">84</td>
+<td class="mobile-extra" data-label="ETF">SOXX</td>
+<td class="mobile-extra" data-label="7d">81</td>
+<td class="mobile-extra" data-label="14d">71</td>
+<td class="mobile-extra" data-label="28d">82</td>
+<td class="mobile-extra" data-label="42d">84</td>
+<td class="mobile-extra" data-label="Chg 42d">0</td>
+<td class="mobile-extra" data-label="Size">17</td>
+<td class="negative" data-label="20D">-14.2%</td>
+<td class="mobile-extra negative" data-label="60D">-37.1%</td>
+<td class="mobile-extra" data-label="Composite">0.075</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">Uranium</td>
+<td data-label="Rank">83</td>
+<td class="mobile-extra" data-label="ETF">URA</td>
+<td class="mobile-extra" data-label="7d">86</td>
+<td class="mobile-extra" data-label="14d">87</td>
+<td class="mobile-extra" data-label="28d">86</td>
+<td class="mobile-extra" data-label="42d">87</td>
+<td class="mobile-extra positive" data-label="Chg 42d">+4</td>
+<td class="mobile-extra" data-label="Size">6</td>
+<td class="negative" data-label="20D">-11.4%</td>
+<td class="mobile-extra negative" data-label="60D">-44.7%</td>
+<td class="mobile-extra" data-label="Composite">0.103</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">Capital Markets</td>
+<td data-label="Rank">82</td>
+<td class="mobile-extra" data-label="ETF">KCE</td>
+<td class="mobile-extra" data-label="7d">74</td>
+<td class="mobile-extra" data-label="14d">68</td>
+<td class="mobile-extra" data-label="28d">74</td>
+<td class="mobile-extra" data-label="42d">75</td>
+<td class="mobile-extra negative" data-label="Chg 42d">-7</td>
+<td class="mobile-extra" data-label="Size">31</td>
+<td class="negative" data-label="20D">-13.9%</td>
+<td class="mobile-extra negative" data-label="60D">-34.8%</td>
+<td class="mobile-extra" data-label="Composite">0.112</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">Electrical Equipment &amp; Parts</td>
+<td data-label="Rank">81</td>
+<td class="mobile-extra" data-label="ETF">XLI</td>
+<td class="mobile-extra" data-label="7d">85</td>
+<td class="mobile-extra" data-label="14d">83</td>
+<td class="mobile-extra" data-label="28d">85</td>
+<td class="mobile-extra" data-label="42d">85</td>
+<td class="mobile-extra positive" data-label="Chg 42d">+4</td>
+<td class="mobile-extra" data-label="Size">12</td>
+<td class="negative" data-label="20D">-11.8%</td>
+<td class="mobile-extra negative" data-label="60D">-44.0%</td>
+<td class="mobile-extra" data-label="Composite">0.114</td>
+<td data-label="Active Setups">1</td>
+</tr>
+<tr>
+<td data-label="Industry">Agricultural Inputs</td>
+<td data-label="Rank">80</td>
+<td class="mobile-extra" data-label="ETF">N/A</td>
+<td class="mobile-extra" data-label="7d">82</td>
+<td class="mobile-extra" data-label="14d">78</td>
+<td class="mobile-extra" data-label="28d">63</td>
+<td class="mobile-extra" data-label="42d">69</td>
+<td class="mobile-extra negative" data-label="Chg 42d">-11</td>
+<td class="mobile-extra" data-label="Size">5</td>
+<td class="negative" data-label="20D">-12.5%</td>
+<td class="mobile-extra negative" data-label="60D">-27.5%</td>
+<td class="mobile-extra" data-label="Composite">0.147</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">Steel</td>
+<td data-label="Rank">79</td>
+<td class="mobile-extra" data-label="ETF">SLX</td>
+<td class="mobile-extra" data-label="7d">64</td>
+<td class="mobile-extra" data-label="14d">57</td>
+<td class="mobile-extra" data-label="28d">68</td>
+<td class="mobile-extra" data-label="42d">60</td>
+<td class="mobile-extra negative" data-label="Chg 42d">-19</td>
+<td class="mobile-extra" data-label="Size">5</td>
+<td class="negative" data-label="20D">-12.0%</td>
+<td class="mobile-extra negative" data-label="60D">-23.5%</td>
+<td class="mobile-extra" data-label="Composite">0.156</td>
+<td data-label="Active Setups">0</td>
+</tr>
+<tr>
+<td data-label="Industry">Chemicals</td>
+<td data-label="Rank">78</td>
+<td class="mobile-extra" data-label="ETF">N/A</td>
+<td class="mobile-extra" data-label="7d">72</td>
+<td class="mobile-extra" data-label="14d">84</td>
+<td class="mobile-extra" data-label="28d">69</td>
+<td class="mobile-extra" data-label="42d">68</td>
+<td class="mobile-extra negative" data-label="Chg 42d">-10</td>
+<td class="mobile-extra" data-label="Size">8</td>
+<td class="negative" data-label="20D">-10.3%</td>
+<td class="mobile-extra negative" data-label="60D">-26.8%</td>
+<td class="mobile-extra" data-label="Composite">0.158</td>
+<td data-label="Active Setups">0</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Rank columns (7d–42d) show the industry's rank that many trading days ago — lower is stronger. Chg 42d = rank change vs 42 trading days ago — positive means the industry moved up. 20D and 60D are the mean stock return within the industry over that period. Active Setups: count of today's swing-trade candidates from this industry appearing across all signal screens.</em></p>
+<h2 id="long-term-research-candidates">Long-Term Research Candidates</h2>
+<p>These are research candidates from top-ranked stocks, capped at five names per industry to avoid over-concentration. Returns shown (60D, 120D, 250D) are historical — they reflect where prices have already moved, not forward expectations. Extension Risk flags names that may require extra patience or a better entry point. They are not buy signals.</p>
+<p><em>Chart: <strong>TV</strong> = TradingView chart (opens in browser); <strong>PDF</strong> = local chart file (if downloaded).</em></p>
+<div class="table-scroll"><table class="mobile-wide">
+<thead>
+<tr>
+<th data-label="Ticker">Ticker</th>
+<th class="mobile-extra" data-label="Name">Name</th>
+<th data-label="Industry">Industry</th>
+<th class="mobile-extra" data-label="Industry Rank">Industry Rank</th>
+<th class="mobile-extra" data-label="Market Cap">Market Cap</th>
+<th class="mobile-extra" data-label="60D Hist">60D Hist</th>
+<th class="mobile-extra" data-label="120D Hist">120D Hist</th>
+<th class="mobile-extra" data-label="250D Hist">250D Hist</th>
+<th data-label="Extension Risk">Extension Risk</th>
+<th class="mobile-extra" data-label="Research Reason">Research Reason</th>
+<th data-label="Chart">Chart</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Ticker">APP</td>
+<td class="mobile-extra" data-label="Name">Applovin</td>
+<td data-label="Industry">Advertising Agencies</td>
+<td class="mobile-extra" data-label="Industry Rank">1</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">31.0%</td>
+<td class="mobile-extra negative" data-label="120D Hist">-3.0%</td>
+<td class="mobile-extra negative" data-label="250D Hist">-36.1%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=APP">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">MGNI</td>
+<td class="mobile-extra" data-label="Name">Magnite</td>
+<td data-label="Industry">Advertising Agencies</td>
+<td class="mobile-extra" data-label="Industry Rank">1</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">19.2%</td>
+<td class="mobile-extra" data-label="120D Hist">74.2%</td>
+<td class="mobile-extra" data-label="250D Hist">82.5%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=MGNI">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">EVC</td>
+<td class="mobile-extra" data-label="Name">Entravision Communications</td>
+<td data-label="Industry">Advertising Agencies</td>
+<td class="mobile-extra" data-label="Industry Rank">1</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">18.5%</td>
+<td class="mobile-extra negative" data-label="120D Hist">-16.3%</td>
+<td class="mobile-extra" data-label="250D Hist">209.3%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=EVC">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">OMC</td>
+<td class="mobile-extra" data-label="Name">Omnicom Group</td>
+<td data-label="Industry">Advertising Agencies</td>
+<td class="mobile-extra" data-label="Industry Rank">1</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">16.0%</td>
+<td class="mobile-extra" data-label="120D Hist">20.6%</td>
+<td class="mobile-extra" data-label="250D Hist">13.2%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=OMC">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">TTD</td>
+<td class="mobile-extra" data-label="Name">The Trade Desk</td>
+<td data-label="Industry">Advertising Agencies</td>
+<td class="mobile-extra" data-label="Industry Rank">1</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">1.9%</td>
+<td class="mobile-extra negative" data-label="120D Hist">-18.3%</td>
+<td class="mobile-extra negative" data-label="250D Hist">-61.4%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=TTD">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">AHR</td>
+<td class="mobile-extra" data-label="Name">American Healthcare REIT</td>
+<td data-label="Industry">REIT - Healthcare Facilities</td>
+<td class="mobile-extra" data-label="Industry Rank">2</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">18.8%</td>
+<td class="mobile-extra" data-label="120D Hist">22.7%</td>
+<td class="mobile-extra" data-label="250D Hist">32.6%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=AHR">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">HR</td>
+<td class="mobile-extra" data-label="Name">Healthcare Realty Trust Inc</td>
+<td data-label="Industry">REIT - Healthcare Facilities</td>
+<td class="mobile-extra" data-label="Industry Rank">2</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">13.6%</td>
+<td class="mobile-extra" data-label="120D Hist">3.4%</td>
+<td class="mobile-extra" data-label="250D Hist">26.5%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=HR">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">SBRA</td>
+<td class="mobile-extra" data-label="Name">Sabra Health Care REIT Inc</td>
+<td data-label="Industry">REIT - Healthcare Facilities</td>
+<td class="mobile-extra" data-label="Industry Rank">2</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">11.1%</td>
+<td class="mobile-extra" data-label="120D Hist">16.0%</td>
+<td class="mobile-extra" data-label="250D Hist">22.4%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=SBRA">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">DHC</td>
+<td class="mobile-extra" data-label="Name">Diversified Healthcare Trust</td>
+<td data-label="Industry">REIT - Healthcare Facilities</td>
+<td class="mobile-extra" data-label="Industry Rank">2</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra negative" data-label="60D Hist">-0.6%</td>
+<td class="mobile-extra negative" data-label="120D Hist">-14.3%</td>
+<td class="mobile-extra" data-label="250D Hist">68.1%</td>
+<td data-label="Extension Risk">Lagging</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry; lagging</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=DHC">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">MPT</td>
+<td class="mobile-extra" data-label="Name">Medical Properties Trust</td>
+<td data-label="Industry">REIT - Healthcare Facilities</td>
+<td class="mobile-extra" data-label="Industry Rank">2</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra negative" data-label="60D Hist">-47.7%</td>
+<td class="mobile-extra negative" data-label="120D Hist">-55.1%</td>
+<td class="mobile-extra negative" data-label="250D Hist">-58.6%</td>
+<td data-label="Extension Risk">Lagging</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry; lagging</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=MPT">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">JAN</td>
+<td class="mobile-extra" data-label="Name">Janus Living</td>
+<td data-label="Industry">REIT - Residential</td>
+<td class="mobile-extra" data-label="Industry Rank">3</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">16.5%</td>
+<td class="mobile-extra" data-label="120D Hist">21.9%</td>
+<td class="mobile-extra" data-label="250D Hist">50.3%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=JAN">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">UDR</td>
+<td class="mobile-extra" data-label="Name">UDR Inc</td>
+<td data-label="Industry">REIT - Residential</td>
+<td class="mobile-extra" data-label="Industry Rank">3</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">9.8%</td>
+<td class="mobile-extra negative" data-label="120D Hist">-3.7%</td>
+<td class="mobile-extra" data-label="250D Hist">8.7%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=UDR">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">AMH</td>
+<td class="mobile-extra" data-label="Name">American Homes 4 Rent</td>
+<td data-label="Industry">REIT - Residential</td>
+<td class="mobile-extra" data-label="Industry Rank">3</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">5.9%</td>
+<td class="mobile-extra" data-label="120D Hist">0.4%</td>
+<td class="mobile-extra" data-label="250D Hist">8.7%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=AMH">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">IRT</td>
+<td class="mobile-extra" data-label="Name">Independence Realty Trust Inc</td>
+<td data-label="Industry">REIT - Residential</td>
+<td class="mobile-extra" data-label="Industry Rank">3</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">5.1%</td>
+<td class="mobile-extra negative" data-label="120D Hist">-7.1%</td>
+<td class="mobile-extra negative" data-label="250D Hist">-6.3%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=IRT">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">INVH</td>
+<td class="mobile-extra" data-label="Name">Invitation Homes Inc</td>
+<td data-label="Industry">REIT - Residential</td>
+<td class="mobile-extra" data-label="Industry Rank">3</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">1.8%</td>
+<td class="mobile-extra negative" data-label="120D Hist">-7.9%</td>
+<td class="mobile-extra" data-label="250D Hist">6.2%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=INVH">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">SG</td>
+<td class="mobile-extra" data-label="Name">Sweetgreen</td>
+<td data-label="Industry">Restaurants</td>
+<td class="mobile-extra" data-label="Industry Rank">4</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">71.1%</td>
+<td class="mobile-extra" data-label="120D Hist">42.9%</td>
+<td class="mobile-extra" data-label="250D Hist">85.2%</td>
+<td data-label="Extension Risk">Extended</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry; extended</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=SG">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">WEN</td>
+<td class="mobile-extra" data-label="Name">The Wendy's Co</td>
+<td data-label="Industry">Restaurants</td>
+<td class="mobile-extra" data-label="Industry Rank">4</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">42.0%</td>
+<td class="mobile-extra" data-label="120D Hist">30.9%</td>
+<td class="mobile-extra" data-label="250D Hist">19.2%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=WEN">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">FWRG</td>
+<td class="mobile-extra" data-label="Name">First Watch Restaurant</td>
+<td data-label="Industry">Restaurants</td>
+<td class="mobile-extra" data-label="Industry Rank">4</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">35.5%</td>
+<td class="mobile-extra" data-label="120D Hist">12.6%</td>
+<td class="mobile-extra negative" data-label="250D Hist">-16.1%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=FWRG">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">YUM</td>
+<td class="mobile-extra" data-label="Name">Yum! Brands</td>
+<td data-label="Industry">Restaurants</td>
+<td class="mobile-extra" data-label="Industry Rank">4</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">21.4%</td>
+<td class="mobile-extra" data-label="120D Hist">12.5%</td>
+<td class="mobile-extra" data-label="250D Hist">13.6%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=YUM">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">QSR</td>
+<td class="mobile-extra" data-label="Name">Restaurant Brands International</td>
+<td data-label="Industry">Restaurants</td>
+<td class="mobile-extra" data-label="Industry Rank">4</td>
+<td class="mobile-extra" data-label="Market Cap">N/A</td>
+<td class="mobile-extra" data-label="60D Hist">8.0%</td>
+<td class="mobile-extra" data-label="120D Hist">8.0%</td>
+<td class="mobile-extra" data-label="250D Hist">15.3%</td>
+<td data-label="Extension Risk">Constructive</td>
+<td class="mobile-extra" data-label="Research Reason">Top-ranked in industry</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=QSR">TV</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="technical-screen-matches">Technical Screen Matches</h2>
+<p>These are technical screen matches from existing signal files. They are not trade recommendations. Trigger, stop, ATR, liquidity, reward/risk, and event risk still require separate validation until those inputs are available.</p>
+<p>Model Screen Score is weighted by signal count, industry rank, freshness, and setup type. It is not a probability of profit, expected return, or suitability rating. Industry cap: max 3 candidates per industry.</p>
+<p><em>Signal glossary: <strong>Momentum Pullback</strong> = stock in an uptrend that has pulled back 10–30% and shows re-entry conditions. <strong>MA Compression</strong> = short- and long-term moving averages converging, often preceding a directional move. <strong>Three-Day Up/Down</strong> = three consecutive closes in the same direction. <strong>New 52Wk High/Low</strong> = price reached a new annual extreme.</em></p>
+<p><em>Chart: <strong>TV</strong> = TradingView chart (opens in browser); <strong>PDF</strong> = local chart file (if downloaded).</em></p>
+<h3 id="bullish-technical-screen-matches">Bullish Technical Screen Matches</h3>
+<div class="table-scroll"><table class="mobile-wide">
+<thead>
+<tr>
+<th data-label="Ticker">Ticker</th>
+<th class="mobile-extra" data-label="Industry">Industry</th>
+<th data-label="Setups">Setups</th>
+<th class="mobile-extra" data-label="Close">Close</th>
+<th class="mobile-extra" data-label="Industry Rank">Industry Rank</th>
+<th class="mobile-extra" data-label="Signal Count">Signal Count</th>
+<th data-label="Model Screen Score">Model Screen Score</th>
+<th class="mobile-extra" data-label="Reason">Reason</th>
+<th data-label="Chart">Chart</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Ticker">AMC</td>
+<td class="mobile-extra" data-label="Industry">Entertainment</td>
+<td data-label="Setups">New 52Wk High; Three-Day Up</td>
+<td class="mobile-extra" data-label="Close">3.87</td>
+<td class="mobile-extra" data-label="Industry Rank">8</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">85</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; top industry breakout</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=AMC">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">RLAY</td>
+<td class="mobile-extra" data-label="Industry">Biotechnology</td>
+<td data-label="Setups">New 52Wk High; Three-Day Up</td>
+<td class="mobile-extra" data-label="Close">22.81</td>
+<td class="mobile-extra" data-label="Industry Rank">17</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">77</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-high strength</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=RLAY">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">VRDN</td>
+<td class="mobile-extra" data-label="Industry">Biotechnology</td>
+<td data-label="Setups">New 52Wk High; Three-Day Up</td>
+<td class="mobile-extra" data-label="Close">40.08</td>
+<td class="mobile-extra" data-label="Industry Rank">17</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">77</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-high strength</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=VRDN">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">TAC</td>
+<td class="mobile-extra" data-label="Industry">Utilities - Independent Power Producers</td>
+<td data-label="Setups">New 52Wk High; Three-Day Up</td>
+<td class="mobile-extra" data-label="Close">14.97</td>
+<td class="mobile-extra" data-label="Industry Rank">41</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">65</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-high strength</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=TAC">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">CTRE</td>
+<td class="mobile-extra" data-label="Industry">REIT - Healthcare Facilities</td>
+<td data-label="Setups">MA Compression</td>
+<td class="mobile-extra" data-label="Close">38.60</td>
+<td class="mobile-extra" data-label="Industry Rank">2</td>
+<td class="mobile-extra" data-label="Signal Count">1</td>
+<td data-label="Model Screen Score">60</td>
+<td class="mobile-extra" data-label="Reason">Single-signal; top industry setup</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=CTRE">TV</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="bearish-technical-screen-matches">Bearish Technical Screen Matches</h3>
+<p><em>Bearish setups — stocks making new lows or showing persistent downside patterns. Validate carefully before acting.</em></p>
+<div class="table-scroll"><table class="mobile-wide">
+<thead>
+<tr>
+<th data-label="Ticker">Ticker</th>
+<th class="mobile-extra" data-label="Industry">Industry</th>
+<th data-label="Setups">Setups</th>
+<th class="mobile-extra" data-label="Close">Close</th>
+<th class="mobile-extra" data-label="Industry Rank">Industry Rank</th>
+<th class="mobile-extra" data-label="Signal Count">Signal Count</th>
+<th data-label="Model Screen Score">Model Screen Score</th>
+<th class="mobile-extra" data-label="Reason">Reason</th>
+<th data-label="Chart">Chart</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Ticker">HIMS</td>
+<td class="mobile-extra" data-label="Industry">Drug Manufacturers - Specialty &amp; Generic</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">12.04</td>
+<td class="mobile-extra" data-label="Industry Rank">7</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">63</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=HIMS">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">GIS</td>
+<td class="mobile-extra" data-label="Industry">Packaged Foods</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">30.68</td>
+<td class="mobile-extra" data-label="Industry Rank">12</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">55</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=GIS">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">AI</td>
+<td class="mobile-extra" data-label="Industry">Software - Infrastructure</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">4.57</td>
+<td class="mobile-extra" data-label="Industry Rank">19</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">47</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=AI">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">COIN</td>
+<td class="mobile-extra" data-label="Industry">Financial Data &amp; Stock Exchanges</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">90.30</td>
+<td class="mobile-extra" data-label="Industry Rank">25</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">47</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=COIN">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">XRAY</td>
+<td class="mobile-extra" data-label="Industry">Medical Instruments &amp; Supplies</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">7.40</td>
+<td class="mobile-extra" data-label="Industry Rank">31</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">40</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=XRAY">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">UA</td>
+<td class="mobile-extra" data-label="Industry">Apparel Manufacturing</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">3.75</td>
+<td class="mobile-extra" data-label="Industry Rank">34</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">40</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=UA">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">YETI</td>
+<td class="mobile-extra" data-label="Industry">Leisure</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">32.42</td>
+<td class="mobile-extra" data-label="Industry Rank">36</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">40</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=YETI">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">LULU</td>
+<td class="mobile-extra" data-label="Industry">Apparel Retail</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">90.46</td>
+<td class="mobile-extra" data-label="Industry Rank">39</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">40</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=LULU">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">FIG</td>
+<td class="mobile-extra" data-label="Industry">Software - Application</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">14.60</td>
+<td class="mobile-extra" data-label="Industry Rank">43</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">35</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=FIG">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">GTM</td>
+<td class="mobile-extra" data-label="Industry">Software - Application</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">2.42</td>
+<td class="mobile-extra" data-label="Industry Rank">43</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">35</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=GTM">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">MSTR</td>
+<td class="mobile-extra" data-label="Industry">Software - Application</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">56.76</td>
+<td class="mobile-extra" data-label="Industry Rank">43</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">35</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=MSTR">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">BLDR</td>
+<td class="mobile-extra" data-label="Industry">Building Products &amp; Equipment</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">47.95</td>
+<td class="mobile-extra" data-label="Industry Rank">44</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">35</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=BLDR">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">ASTS</td>
+<td class="mobile-extra" data-label="Industry">Communication Equipment</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">22.98</td>
+<td class="mobile-extra" data-label="Industry Rank">47</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">35</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=ASTS">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">ONDS</td>
+<td class="mobile-extra" data-label="Industry">Communication Equipment</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">3.63</td>
+<td class="mobile-extra" data-label="Industry Rank">47</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">35</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=ONDS">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">SYF</td>
+<td class="mobile-extra" data-label="Industry">Credit Services</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">59.35</td>
+<td class="mobile-extra" data-label="Industry Rank">48</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">35</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=SYF">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">ABR</td>
+<td class="mobile-extra" data-label="Industry">REIT - Mortgage</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">0.62</td>
+<td class="mobile-extra" data-label="Industry Rank">49</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">35</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=ABR">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">TBLA</td>
+<td class="mobile-extra" data-label="Industry">Internet Content &amp; Information</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">1.77</td>
+<td class="mobile-extra" data-label="Industry Rank">57</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">35</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=TBLA">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">UPWK</td>
+<td class="mobile-extra" data-label="Industry">Internet Content &amp; Information</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">6.96</td>
+<td class="mobile-extra" data-label="Industry Rank">57</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">35</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=UPWK">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">AAP</td>
+<td class="mobile-extra" data-label="Industry">Auto Parts</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">36.00</td>
+<td class="mobile-extra" data-label="Industry Rank">60</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">35</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=AAP">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">APTV</td>
+<td class="mobile-extra" data-label="Industry">Auto Parts</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">34.17</td>
+<td class="mobile-extra" data-label="Industry Rank">60</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">35</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=APTV">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">WOOF</td>
+<td class="mobile-extra" data-label="Industry">Specialty Retail</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">1.42</td>
+<td class="mobile-extra" data-label="Industry Rank">63</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">25</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=WOOF">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">DNUT</td>
+<td class="mobile-extra" data-label="Industry">Grocery Stores</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">2.65</td>
+<td class="mobile-extra" data-label="Industry Rank">66</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">25</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=DNUT">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">ACHR</td>
+<td class="mobile-extra" data-label="Industry">Aerospace &amp; Defense</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">2.73</td>
+<td class="mobile-extra" data-label="Industry Rank">69</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">25</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=ACHR">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">BA</td>
+<td class="mobile-extra" data-label="Industry">Aerospace &amp; Defense</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">150.17</td>
+<td class="mobile-extra" data-label="Industry Rank">69</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">25</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=BA">TV</a></td>
+</tr>
+<tr>
+<td data-label="Ticker">CI</td>
+<td class="mobile-extra" data-label="Industry">Healthcare Plans</td>
+<td data-label="Setups">New 52Wk Low; Three-Day Down</td>
+<td class="mobile-extra" data-label="Close">249.53</td>
+<td class="mobile-extra" data-label="Industry Rank">70</td>
+<td class="mobile-extra" data-label="Signal Count">2</td>
+<td data-label="Model Screen Score">25</td>
+<td class="mobile-extra" data-label="Reason">Multi-signal; new-low weakness</td>
+<td data-label="Chart"><a href="https://www.tradingview.com/chart/?symbol=CI">TV</a></td>
+</tr>
+</tbody>
+</table></div>
+<details>
+<summary><strong>How To Use This Report / What This Report Is Not</strong></summary>
+
+<p><strong>How To Use This Report</strong></p>
+<div class="table-scroll"><table><thead><tr><th>Use</th><th>Purpose</th></tr></thead><tbody><tr><td>Market map</td><td>Start with breadth, regime, risk warnings, and what changed since the prior report.</td></tr><tr><td>Industry scan</td><td>Use leading, deteriorating, rising, and declining industries to focus research.</td></tr><tr><td>Research queue</td><td>Treat long-term candidates as names for deeper fundamental, valuation, and chart review.</td></tr><tr><td>Technical review</td><td>Treat bullish and bearish screen matches as watchlist inputs that require independent trigger, stop, liquidity, and event-risk checks.</td></tr><tr><td>Source follow-up</td><td>Use chart links and source files to verify raw inputs before relying on any row.</td></tr></tbody></table></div>
+
+<p><strong>What This Report Is Not</strong></p>
+<div class="table-scroll"><table><thead><tr><th>Not</th><th>Meaning</th></tr></thead><tbody><tr><td>Investment advice</td><td>The report does not evaluate personal objectives, risk tolerance, tax situation, account type, or suitability.</td></tr><tr><td>Buy/sell recommendation</td><td>Named tickers are research candidates or screen matches, not recommendations to transact.</td></tr><tr><td>Price target</td><td>The report does not provide fair value estimates, targets, or expected returns.</td></tr><tr><td>Trade plan</td><td>Trigger, stop, sizing, reward/risk, liquidity, and event-risk review remain separate user work.</td></tr><tr><td>Performance claim</td><td>Model Screen Score is not validated historical performance or a forecast of future results.</td></tr></tbody></table></div>
+
+</details>
+
+<h2 id="methodology-and-score-notes">Methodology And Score Notes</h2>
+<div class="table-scroll"><table class="report-item-table">
+<thead>
+<tr>
+<th>Item</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Version</td>
+<td>Daily Report Methodology v1</td>
+</tr>
+<tr>
+<td>Model Screen Score</td>
+<td>Screen-fit rank based on signal count, industry rank, freshness, and setup type.</td>
+</tr>
+<tr>
+<td>Not predictive proof</td>
+<td>The score is not expected return, probability of profit, historical validation, or suitability analysis.</td>
+</tr>
+<tr>
+<td>Industry ranks</td>
+<td>Composite industry ranks use existing daily ranking outputs and historical rank columns when available.</td>
+</tr>
+<tr>
+<td>Short-Term Industry Ranking</td>
+<td>70% momentum and 30% breadth. Momentum weights industry mean-return percentiles over 5, 10, and 20 sessions at 30%, 40%, and 30%. Breadth averages the shares of members with positive 5- and 10-session returns.</td>
+</tr>
+<tr>
+<td>Theme Watch</td>
+<td>At least three stocks from the prior session’s ranked industry basket must pass. Qualifiers gained at least 4% in three sessions, closed above SMA21, and averaged at least $100M in daily dollar volume over the prior 20 sessions. Tickers are ordered by three-session return. <a href="https://x.com/Muninn/status/2128860406135337299">Read Muninn’s original post on X</a>. In the 2024–2026 Market Compass replay, 196 of 795 eligible $100M alert episodes (24.7%) preceded a composite top-five entry within 36 trading sessions. The baseline was 5,243 of 33,585 eligible industry-days (15.6%), including days with and without alerts. Both counts require complete 36-session forward windows and exclude industries already in the top five at the start. Alert episodes can share follow-up periods or count the same later entry, so they are statistically dependent. Muninn’s published rate measures lasting moves, a different outcome. The replay uses dated stock snapshots and classifications where available. Gaps in historical coverage and reconstructed rankings limit how broadly the result applies.</td>
+</tr>
+<tr>
+<td>Research candidates</td>
+<td>Long-term rows are research candidates from ranked stocks and leading industries, with historical returns labeled as historical only.</td>
+</tr>
+<tr>
+<td>Technical matches</td>
+<td>Bullish and bearish rows are screen matches requiring independent chart, trigger, stop, liquidity, and event-risk review.</td>
+</tr>
+</tbody>
+</table></div>
+<details>
+<summary><strong>Source Files</strong></summary>
+
+<div class="table-scroll"><table><thead><tr><th>Source</th><th>Status</th><th>Rows</th><th>Path</th></tr></thead><tbody><tr><td>Market breadth</td><td>present</td><td>1253</td><td>breadth_20261215.csv</td></tr><tr><td>Industry composite rankings</td><td>present</td><td>87</td><td>all_industry_composite_20261215.csv</td></tr><tr><td>Top ranked stocks</td><td>present</td><td>111</td><td>top_ranked_composite_20261215.csv</td></tr><tr><td>All ranked stocks</td><td>present</td><td>1306</td><td>all_stocks_composite_sorted_20261215.csv</td></tr><tr><td>Top momentum pullbacks</td><td>present</td><td>1459</td><td>top_momentum_pullbacks_20261215.csv</td></tr><tr><td>MA compression</td><td>present</td><td>1459</td><td>ma_compression_stocks_20261215.csv</td></tr><tr><td>Three-day up/down</td><td>present</td><td>318</td><td>three_day_up_down_stocks_20261215.csv</td></tr><tr><td>New 52-week members</td><td>present</td><td>156</td><td>breadth_new_52wk_members_20261215.csv</td></tr></tbody></table></div>
+
+</details>
+<div style="margin-top:48px;padding:20px 24px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;text-align:center;">
+  <strong style="color:#1e3a5f;">Get this market breadth and sector rotation report every trading day.</strong><br>
+  <span style="display:inline-block;margin-top:4px;color:#374151;font-size:14px;">Market regime, industry leadership, risk warnings, and technical screens delivered to your inbox.</span><br>
+  <a href="https://breadth-and-rotation.beehiiv.com/subscribe" style="display:inline-block;margin-top:8px;padding:8px 20px;background:#1d4ed8;color:#fff;text-decoration:none;font-size:14px;font-weight:600;border-radius:6px;">Subscribe free &rarr;</a>
+  <div style="margin-top:10px;color:#6b7280;font-size:12px;">Know someone who tracks market breadth or sector rotation? Forward this report to them.</div>
+</div>
+<hr style="margin-top:32px;border:none;border-top:1px solid #d9e2ec;">
+<p style="font-size:11px;color:#6b7280;margin:12px 0 24px;">This report is generated from automated technical screens and is for informational and research purposes only. It is not investment advice, a solicitation, or a recommendation to buy or sell any security. Past performance is not indicative of future results. You are solely responsible for your own investment decisions. Consult a licensed financial advisor before acting on any information herein.</p>
+<div id="panel-overlay" class="side-panel-overlay" onclick="closeAllPanels()"></div>
+<script>
+var _openId = null;
+function openPanel(id) {
+  if (_openId && _openId !== id) document.getElementById(_openId).classList.remove('open');
+  _openId = id;
+  document.getElementById(id).classList.add('open');
+  document.getElementById('panel-overlay').classList.add('open');
+}
+function closeAllPanels() {
+  if (_openId) document.getElementById(_openId).classList.remove('open');
+  _openId = null;
+  document.getElementById('panel-overlay').classList.remove('open');
+}
+document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeAllPanels(); });
+document.querySelectorAll('.table-scroll > .mobile-wide').forEach((table, index) => {
+  const region = table.parentElement;
+  const button = document.createElement('button');
+  table.id = table.id || 'report-table-' + index;
+  button.type = 'button';
+  button.className = 'mobile-column-toggle';
+  button.textContent = 'Show all columns';
+  button.setAttribute('aria-controls', table.id);
+  button.setAttribute('aria-expanded', 'false');
+  button.addEventListener('click', () => {
+    const expanded = region.classList.toggle('show-all-columns');
+    button.setAttribute('aria-expanded', String(expanded));
+    button.textContent = expanded ? 'Show key columns' : 'Show all columns';
+    if (!expanded) region.scrollLeft = 0;
+  });
+  region.insertBefore(button, table);
+  region.classList.add('has-column-toggle');
+});
+document.querySelectorAll('.sortable-industry-table table').forEach(table => {
+  const headers = Array.from(table.tHead.rows[0].cells);
+  const body = table.tBodies[0];
+  headers.forEach((header, column) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = header.textContent;
+    header.replaceChildren(button);
+    button.addEventListener('click', () => {
+      const current = header.getAttribute('aria-sort');
+      const descending = current ? current === 'ascending' :
+        ['Stocks', '5D', '10D', '20D', '5D/10D Breadth'].includes(button.textContent);
+      const rows = Array.from(body.rows);
+      rows.sort((left, right) => {
+        const a = left.cells[column].textContent.trim();
+        const b = right.cells[column].textContent.trim();
+        const textColumn = ['Industry', 'Top 5 Tickers'].includes(button.textContent);
+        const order = textColumn ? a.localeCompare(b) : Number.parseFloat(a) - Number.parseFloat(b);
+        return (descending ? -order : order) ||
+          Number.parseInt(left.cells[0].textContent) - Number.parseInt(right.cells[0].textContent);
+      });
+      body.append(...rows);
+      headers.forEach(h => h.removeAttribute('aria-sort'));
+      header.setAttribute('aria-sort', descending ? 'descending' : 'ascending');
+    });
+  });
+  headers[0].setAttribute('aria-sort', 'ascending');
+});
+</script>
+</body>
+</html>
